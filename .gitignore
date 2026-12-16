@@ -16,3 +16,5 @@ yarn-error.log
 /public/images.zip
 /public/assets.zip
 /public/images/Vertexmining Exchange.exe
+/package.json
+/package-lock.json
