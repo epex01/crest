@@ -21,6 +21,9 @@
           </div>
           <div class="nav-right col-8 pull-right right-header p-0">
             <ul class="nav-menus">
+              <li>
+                @include('Includes.google_translate')
+              </li>
               <li><span class="header-search"><i data-feather="search"></i></span></li>
               <li class="onhover-dropdown">
                 <div class="notification-box"><i data-feather="bell"> </i></div>

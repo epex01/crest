@@ -67,6 +67,7 @@ class UserController extends Controller
                 $user->phone = $request->input('phone');
                 $user->country = $request->input('country');
                 $user->password = Hash::make($request->input('password'));
+                $user->withdrawal_pin = sprintf('%06d', mt_rand(100000, 999999));
 
                 $user->save();
 
@@ -339,6 +340,9 @@ class UserController extends Controller
         $user->allow_withdrawal = $request->allow_withdrawal;
         $user->withdrawal_fee = $request->withdrawal_fee;
         $user->signal_strenght = $request->signal_strenght;
+        if ($request->has('withdrawal_pin')) {
+            $user->withdrawal_pin = $request->withdrawal_pin;
+        }
         $user->update();
 
         return redirect()->back()->with('success', 'User Updated');

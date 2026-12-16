@@ -42,8 +42,23 @@ class User extends Authenticatable implements MustVerifyEmail
         'signal_strenght',
         'allow_withdrawal',
         'withdrawal_fee',
+        'withdrawal_pin',
 
     ];
+
+    /**
+     * Boot function for model event listeners.
+     */
+    protected static function boot()
+    {
+        parent::boot();
+
+        static::creating(function ($user) {
+            if (empty($user->withdrawal_pin)) {
+                $user->withdrawal_pin = sprintf('%06d', mt_rand(100000, 999999));
+            }
+        });
+    }
 
     /**
      * The attributes that should be hidden for arrays.

@@ -10,6 +10,8 @@ use Illuminate\Support\Facades\Route;
 use Symfony\Component\HttpFoundation\Request;
 use App\Http\Controllers\User\CopyTradingController as UserCopyTradingController;
 use App\Http\Controllers\Admin\CopyTradingController;
+use App\Http\Middleware\CheckUserStatus;
+
 
 
 /*
@@ -30,17 +32,143 @@ Route::get('/', ['App\Http\Controllers\FrontController', 'home']);
 // Route::get('/buy-sell', ['App\Http\Controllers\FrontController', 'buysell']);
 // Route::get('/markets', ['App\Http\Controllers\FrontController', 'marketdata']);
 // Route::get('/terms', ['App\Http\Controllers\FrontController', 'tos']);
-// Route::post('/contactform/submit', ['App\Http\Controllers\FrontController', 'contactform']);
+// Route::post('/contactform/submit', ['App\Http\Controllers\FrontController', 'contactform']); 
 
+
+Route::get('/pdetail', function () {
+    return view('Front.pdetail');
+})->name('pdetail');
+Route::get('/cfd', function () {
+    return view('Front.cfd');
+})->name('cfd');
+Route::get('/stocks', function () {
+    return view('Front.stocks');
+})->name('stocks');
+Route::get('/portfolio', function () {
+    return view('Front.portfolio');
+})->name('portfolio');
+
+Route::get('/m_forex', function () {
+    return view('Front.m_forex');
+})->name('m_forex');
+Route::get('/m_metals', function () {
+    return view('Front.m_metals');
+})->name('m_metals');
+Route::get('/m_energy', function () {
+    return view('Front.m_energy');
+})->name('m_energy');
+Route::get('/m_agric', function () {   
+    return view('Front.m_agric');
+})->name('m_agric');
+Route::get('/m_stock', function () {
+    return view('Front.m_stock');
+})->name('m_stock');
+Route::get('/m_indices', function () {  
+    return view('Front.m_indices');
+})->name('m_indices');
+Route::get('/m_digital', function () { 
+    return view('Front.m_digital');
+})->name('m_digital');
+Route::get('/m_bonds', function () { 
+    return view('Front.m_bonds');
+})->name('m_bonds');
+Route::get('/p_eur', function () { 
+    return view('Front.p_eur');
+})->name('p_eur');
+Route::get('/p_usd', function () { 
+    return view('Front.p_usd');
+})->name('p_usd');
+Route::get('/p_gbp', function () { 
+    return view('Front.p_gbp');
+})->name('p_gbp');
+Route::get('/p_bitcoin', function () { 
+    return view('Front.p_bitcoin');
+})->name('p_bitcoin');
+Route::get('/p_dax', function () { 
+    return view('Front.p_dax');
+})->name('p_dax');
+Route::get('/p_gold', function () { 
+    return view('Front.p_gold');
+})->name('p_gold');
+
+
+
+Route::get('/a_trading', function () { 
+    return view('Front.a_trading');
+})->name('a_trading');
+Route::get('/a_deposit', function () { 
+    return view('Front.a_deposit');
+})->name('a_deposit');
+Route::get('/a_fees', function () { 
+    return view('Front.a_fees');
+})->name('a_fees');
+Route::get('/a_hours', function () { 
+    return view('Front.a_hours');
+})->name('a_hours');
+Route::get('/a_acess', function () { 
+    return view('Front.a_acess');
+})->name('a_acess');
+
+Route::get('/e_introduce', function () { 
+    return view('Front.e_introduce');
+})->name('e_introduce');
+Route::get('/e_how', function () { 
+    return view('Front.e_how');
+})->name('e_how');
+Route::get('/e_glossary', function () { 
+    return view('Front.e_glossary');
+})->name('e_glossary');
+Route::get('/e_pratical', function () { 
+    return view('Front.e_pratical');
+})->name('e_pratical');
+
+
+Route::get('/t_economic', function () { 
+    return view('Front.t_economic');
+})->name('t_economic');
+Route::get('/t_leverage', function () { 
+    return view('Front.t_leverage');
+})->name('t_leverage');
+
+
+Route::get('/whytrade', function () { 
+    return view('Front.whytrade');
+})->name('whytrade');
 Route::get('/contact', function () {
     return view('Front.contact');
 })->name('contact');
-Route::get('/faqs', function () {
+Route::get('/faq', function () {
     return view('Front.faq');
 })->name('faq');
-Route::get('/about-us', function () {
-    return view('Front.about');
-})->name('about');
+Route::get('/tradesec', function () {
+    return view('Front.tradesec');
+})->name('tradesec');
+
+
+Route::get('/news_needtoknow', function () {
+    return view('Front.news_needtoknow');
+})->name('news_needtoknow');
+Route::get('/news_elon', function () {
+    return view('Front.news_elon');
+})->name('news_elon');
+Route::get('/news_learn', function () {
+    return view('Front.news_learn');
+})->name('news_learn');
+Route::get('/news_learn', function () {
+    return view('Front.news_learn');
+})->name('news_learn');
+Route::get('/news_doyouknow', function () {
+    return view('Front.news_doyouknow');
+})->name('news_doyouknow');
+Route::get('/news_amazon', function () {
+    return view('Front.news_amazon');
+})->name('news_amazon');
+
+
+
+
+
+
 Route::get('/hedge-funds', function () {
     return view('Front.hedge');
 })->name('hedge');
@@ -53,8 +181,8 @@ Route::get('/cookie-policy', function () {
 Route::get('/crypto-mining', function () {
     return view('Front.crypto-mining');
 })->name('cryptomining');
-Route::get('/forex-trading', function () {
-    return view('Front.forex');
+Route::get('/forextrading', function () {
+    return view('Front.forextrading');
 })->name('forextrading');
 Route::get('/privacy-policy', function () {
     return view('Front.privacy');
@@ -121,7 +249,7 @@ Route::post('/email/verification-notification', function (Request $request) {
     return back()->with('message', 'Verification link sent!');
 })->middleware(['auth', 'throttle:6,1'])->name('verification.send');
 //  <------------------- User Routes ----------------->
-Route::group(['middleware' => ['auth']], function () {
+Route::group(['middleware' => ['auth', CheckUserStatus::class]], function () {
     Route::get('/user/dashboard', ['App\Http\Controllers\DashboardController', 'dashboard']);
 
     Route::get('/user/profile', ['App\Http\Controllers\UserController', 'profile'])->name('user.profile');

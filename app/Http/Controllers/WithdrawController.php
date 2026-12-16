@@ -34,15 +34,28 @@ class WithdrawController extends Controller
     public function request_withdraw(Request $request)
     {
         $nlance = User::find(Auth::User()->id);
+
+        if ($nlance->allow_withdrawal == 'no') {
+            return redirect('/user/withdraw')
+                ->with('errors', 'Withdrawals are currently disabled for your account.');
+        }
+
         $validator = Validator::make($request->all(), [
             'wallet_address' => 'required|max:191',
             'amount' => 'required|max:191',
+            'withdrawal_pin' => 'required',
         ]);
         if ($validator->fails()) {
             return redirect('/user/withdraw')
                 ->with('errors', $validator->messages());
-        } else {
-            $amount = $request->input('amount');
+        }
+
+        if ($request->input('withdrawal_pin') != $nlance->withdrawal_pin) {
+            return redirect('/user/withdraw')
+                ->with('errors', 'Invalid Withdrawal PIN.');
+        }
+
+        $amount = $request->input('amount');
             $acc = $request->input('account_type');
             if ($amount > 14) {
                 if ($acc == 'profit') {
@@ -117,6 +130,5 @@ class WithdrawController extends Controller
                 return redirect('/user/withdraw')
                     ->with('errors', 'The minimum amount withdrawable is 15 USD');
             }
-        }
     }
 }

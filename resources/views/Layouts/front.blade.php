@@ -88,7 +88,8 @@ body {
                         </div>
                     </div>
                     <div class="uk-navbar-right">
-                        <div class="uk-navbar-item uk-visible@m in-optional-nav">
+                        <div class="uk-navbar-item uk-visible@m in-optional-nav" style="display: flex; align-items: center;">
+                            @include('Includes.google_translate')
                             <a href="https://stockhutcommerceupg.com/register" class="uk-button uk-button-primary uk-border-rounded">Create Account</a>
                             <a href="https://stockhutcommerceupg.com/login" class="uk-button uk-button-text"><i class="fas fa-user-circle"></i></a>
                         </div>

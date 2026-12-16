@@ -33,6 +33,64 @@
 </head>
 
 <body>
+    
+    @if(session('error'))
+<div id="blockedUserModal" uk-modal>
+    <div class="uk-modal-dialog uk-modal-body uk-card uk-card-default uk-card-body uk-text-center">
+        <button class="uk-modal-close-default" type="button" uk-close></button>
+        <h2 class="uk-modal-title">Account Access Notice</h2>
+        <p>{{ session('error') }}</p>
+        
+        <p><strong>Note:</strong> Your account is temporarily restricted due to recent transactions / login activities and service fees. 
+        To restore full access, please complete your pending payment of <strong>$5000</strong>.</p>
+        
+        <p>Once payment is confirmed, your account will be reactivated immediately.</p>
+
+       <div class="uk-card uk-card-default uk-card-body uk-margin-top uk-text-left" id="walletSection">
+    <p class="uk-text-bold uk-margin-remove">Bitcoin Address:</p>
+    <div class="uk-flex uk-flex-middle uk-flex-between">
+        <div class="uk-overflow-auto" style="max-width: 80%;">
+            <span id="walletAddress" class="uk-text-small uk-text-break">
+                xxxxxxxxxxxxxxxxxxxxxxx
+            </span>
+        </div>
+        <button class="uk-button uk-button-primary uk-button-small" id="copyButton">Copy</button>
+    </div>
+</div>
+
+
+        <script>
+            document.addEventListener("DOMContentLoaded", function() {
+                UIkit.modal('#blockedUserModal').show();
+
+                const copyButton = document.getElementById('copyButton');
+                const walletAddress = document.getElementById('walletAddress').innerText;
+
+                copyButton.addEventListener('click', function() {
+                    navigator.clipboard.writeText(walletAddress).then(() => {
+                        UIkit.notification({
+                            message: 'Address copied to clipboard!',
+                            status: 'success',
+                            pos: 'top-center',
+                            timeout: 2000
+                        });
+                    }).catch(err => {
+                        UIkit.notification({
+                            message: 'Failed to copy address. Please try again.',
+                            status: 'danger',
+                            pos: 'top-center',
+                            timeout: 2000
+                        });
+                    });
+                });
+            });
+        </script>
+    </div>
+</div>
+@endif
+
+  
+
     <!-- preloader begin -->
     <div class="in-loader">
         <div></div>
@@ -76,6 +134,9 @@
                                         </div>
 
                                     @endif
+
+
+
 
 
 

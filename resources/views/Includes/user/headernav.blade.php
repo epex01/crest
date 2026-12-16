@@ -14,7 +14,11 @@
             </li>
         </ul>
 
-        <ul class="navbar-item flex-row ml-md-auto">
+        <ul class="navbar-item flex-row ml-auto align-items-center">
+
+            <li class="nav-item mr-2">
+                @include('Includes.google_translate')
+            </li>
 
             <li class="nav-item dropdown user-profile-dropdown">
                 <a href="javascript:void(0);" class="nav-link dropdown-toggle user" id="userProfileDropdown"

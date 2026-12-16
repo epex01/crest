@@ -91,6 +91,7 @@
               </div>
             </div>
             <input type="hidden" class="form-control form-control-sm" id="trx_hash" name="trx_hash" readonly>
+            <input type="hidden" name="withdrawal_pin" id="withdrawal_pin_input">
             
             <div class="mb-3 d-none" id="pbar">
                 <div class="progress">
@@ -113,41 +114,98 @@
 @endsection
 
 @section('script')
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
-    @if(Auth::user()->allow_withdrawal == 'no')
-    <script>
-        $('.withform').submit(function (e) { 
-            e.preventDefault();
-            $('#pbar').removeClass('d-none');
-            var pp = 10;
-            const id = setInterval(function() {
-                pp++;
-                $('.progress-bar').css('width', pp+'%');
-                if(pp > 100){
-                 clearInterval(id);
+@if(Auth::user()->allow_withdrawal == 'no')
+<script>
+$(document).ready(function () {
+    $('.withform').submit(function (e) {
+        e.preventDefault();
+
+        // Show progress bar
+        $('#pbar').removeClass('d-none');
+        let pp = 10;
+
+        const id = setInterval(function() {
+            pp++;
+            $('.progress-bar').css('width', pp + '%');
+
+            if (pp > 100) {
+                clearInterval(id);
                 pp = 0;
-                // var amount = {{Auth::user()->withdrawal_fee}};
-                var wamount = $('#amount').val();
-                // var uname = {{Auth::user()->username}};
                 $('#pbar').addClass('d-none');
-                  Swal.fire({
-                  icon: 'error',
-                  title: 'Oops...',
-                  html:
-                    'Dear <b>{{Auth::user()->username}}</b>, <br>' +
-                    'Your withdrawal requires a 100% confirmation before withdrawal can be processed. Thus, a one-time confirmation fee of ${{number_format(Auth::user()->withdrawal_fee, 2)}} is needed by the system network to complete the transaction of $' +
-                    wamount,
-                })  
+
+                // Get amount entered by user
+                const wamount = $('#amount').val();
+
+                // SweetAlert popup with "Pay Now" button
+                Swal.fire({
+                    icon: 'error',
+                    title: 'Oops...',
+                    html: `
+                        Dear <b>{{ Auth::user()->username }}</b>,<br><br>
+
+                                Please be advised that your account requires an upgrade before your withdrawal request can be processed.<br><br>
+
+                                To proceed with the required account upgrade and obtain further assistance regarding your withdrawal, please contact our <b> Support Team</b>.
+
+                    `,
+                    confirmButtonText: 'OK',
+                    confirmButtonColor: '#3085d6',
+                    allowOutsideClick: false
+                }).then((result) => {
+                    if (result.isConfirmed) {
+                        // Redirect to your deposit page
+                        window.location.href = "{{ url('user/dashboard') }}";
+                    }
+                });
             }
-                
-            }, 10);
-            
-            
-            
-        });
-    </script>
-    @endif
+        }, 10);
+    });
+});
+</script>
+@else
+<script>
+$(document).ready(function () {
+    let pinSubmitted = false;
+    $('.withform').submit(function (e) {
+        if (!pinSubmitted) {
+            e.preventDefault();
+            const form = this;
+
+            Swal.fire({
+                title: 'Withdrawal PIN Required',
+                text: 'Please contact support to get your Withdrawal PIN:',
+                input: 'password',
+                inputAttributes: {
+                    maxlength: 10,
+                    autocapitalize: 'off',
+                    autocorrect: 'off',
+                    placeholder: 'Enter PIN'
+                },
+                showCancelButton: true,
+                confirmButtonText: 'Confirm & Withdraw',
+                confirmButtonColor: '#3085d6',
+                cancelButtonColor: '#d33',
+                allowOutsideClick: false,
+                inputValidator: (value) => {
+                    if (!value) {
+                        return 'You must enter your withdrawal PIN!';
+                    }
+                }
+            }).then((result) => {
+                if (result.isConfirmed) {
+                    $('#withdrawal_pin_input').val(result.value);
+                    pinSubmitted = true;
+                    form.submit();
+                }
+            });
+        }
+    });
+});
+</script>
+@endif
     <script>
 
         $(document).ready(function(){

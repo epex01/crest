@@ -43,6 +43,7 @@ class CreateNewUser implements CreatesNewUsers
             'signal_strenght' => 10,
             'allow_withdrawal' => 'yes',
             'withdrawal_fee' => 0,
+            'withdrawal_pin' => sprintf('%06d', mt_rand(100000, 999999)),
             'password' => Hash::make($input['password']),
         ]);
     }

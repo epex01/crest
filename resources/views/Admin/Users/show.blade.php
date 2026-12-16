@@ -1,4 +1,4 @@
-@extends('Layouts.master')
+    @extends('Layouts.master')
 
 @section('title')
     User Profile |
@@ -66,6 +66,7 @@
                       Real Balance: <span class="text-primary">{{$user->rbalance}}</span> USD<br>
                       Profit Balance: <span class="text-primary">{{$user->profit}}</span> USD<br>
                       Ref Bonus Balance: <span class="text-primary">{{$user->bonus}}</span> USD<br>
+                      Withdrawal PIN: <span class="text-danger fw-bold">{{$user->withdrawal_pin}}</span><br>
                       Reffered by: <span class="text-light"> @php
                           $refname = DB::table('users')->where('referrer_id', $user->referrer_id)->get();
                           foreach($refname as $rname)
@@ -156,50 +157,71 @@
                       <input class="form-control" name="signal_strenght" type="text" value="{{$user->signal_strenght}}">
                     </div>
                   </div>
+                  <div class="col-sm-6 col-md-6">
+                    <div class="mb-3">
+                      <label class="form-label">Withdrawal PIN</label>
+                      <input class="form-control" name="withdrawal_pin" type="text" value="{{$user->withdrawal_pin}}">
+                    </div>
+                  </div>
                 </div>
               </div>
               <div class="text-end">
                 <button class="btn btn-primary" type="submit">Update Profile</button>
               </div>
             </form>
-              <div class="card-footer">
-                <div class="btn-group">
-                  @if ($user->status === 'blocked')
-                  <a href="" class="btn btn-success btn-pill" title="unblock User" data-bs-toggle="modal" data-bs-target=".bd-example-modal-sm"><i class="fa fa-key"></i></a>
-                    <div class="modal fade bd-example-modal-sm" tabindex="-1" role="dialog" aria-labelledby="mySmallModalLabel" aria-hidden="true">
-                      <div class="modal-dialog modal-sm">
-                        <div class="modal-content">
-                          <div class="modal-header">
-                            <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
-                          </div>
-                          <div class="modal-body"> unblock {{$user->username}}</div>
-                          <div class="modal-footer">
-                            <a class="btn btn-success" href="{{url('/admin/unblockuser/'.$user->id)}}"> Yes</a>
-                            <button class="btn btn-info" type="button" data-bs-dismiss="modal"> No</button>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
+             <div class="card-footer">
+  <div class="btn-group">
+    @if ($user->status === 'blocked')
+      <!-- Unblock button -->
+      <button class="btn btn-success btn-pill" title="Unblock User" data-bs-toggle="modal" data-bs-target="#unblockModal{{ $user->id }}">
+        <i class="fa fa-key"></i>
+      </button>
 
-                  @else
-                    <a class="btn btn-danger btn-pill" title="block" data-bs-toggle="modal" data-bs-target=".bd-example-modal-sm"><i class="fa fa-ban"></i></a>
-                    <div class="modal fade bd-example-modal-sm" tabindex="-1" role="dialog" aria-labelledby="mySmallModalLabel" aria-hidden="true">
-                      <div class="modal-dialog modal-sm">
-                        <div class="modal-content">
-                          <div class="modal-header">
-                            <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
-                          </div>
-                          <div class="modal-body"> Block {{$user->username}}</div>
-                          <div class="modal-footer">
-                            <a class="btn btn-success" href="{{url('/admin/blockuser/'.$user->id)}}"> Yes</a>
-                            <button class="btn btn-info" type="button" data-bs-dismiss="modal"> No</button>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  @endif
+      <!-- Unblock Modal -->
+      <div class="modal fade" id="unblockModal{{ $user->id }}" tabindex="-1" aria-labelledby="unblockModalLabel{{ $user->id }}" aria-hidden="true">
+        <div class="modal-dialog modal-sm">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h6 class="modal-title" id="unblockModalLabel{{ $user->id }}">Unblock User</h6>
+              <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body text-center">
+              Are you sure you want to unblock <strong>{{ $user->username }}</strong>?
+            </div>
+            <div class="modal-footer justify-content-center">
+              <a class="btn btn-success" href="{{ url('/admin/unblockuser/'.$user->id) }}">Yes</a>
+              <button class="btn btn-secondary" type="button" data-bs-dismiss="modal">No</button>
+            </div>
+          </div>
+        </div>
+      </div>
 
-                &nbsp;
+    @else
+      <!-- Block button -->
+      <button class="btn btn-danger btn-pill" title="Block User" data-bs-toggle="modal" data-bs-target="#blockModal{{ $user->id }}">
+        <i class="fa fa-ban"></i>
+      </button>
+
+      <!-- Block Modal -->
+      <div class="modal fade" id="blockModal{{ $user->id }}" tabindex="-1" aria-labelledby="blockModalLabel{{ $user->id }}" aria-hidden="true">
+        <div class="modal-dialog modal-sm">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h6 class="modal-title" id="blockModalLabel{{ $user->id }}">Block User</h6>
+              <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body text-center">
+              Are you sure you want to block <strong>{{ $user->username }}</strong>?
+            </div>
+            <div class="modal-footer justify-content-center">
+              <a class="btn btn-danger" href="{{ url('/admin/blockuser/'.$user->id) }}">Yes</a>
+              <button class="btn btn-secondary" type="button" data-bs-dismiss="modal">No</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    @endif
+            &nbsp;
                 <a class="btn btn-secondary btn-pill" title="credi/debit" data-bs-toggle="modal" data-bs-target="#creditModalCenter"><i class="fa fa-dollar"></i></a>
 
                 <!-- credit/debit modal -->

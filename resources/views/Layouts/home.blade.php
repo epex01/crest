@@ -950,10 +950,10 @@ function toggleDropdown() {
 
 // Function to change language
 function translateLanguage(lang) {
-    var select = document.querySelector("#google_translate_element select");
+    var select = document.querySelector("#google_translate_element select, select.goog-te-combo");
     if (select) {
         for (var i = 0; i < select.options.length; i++) {
-            if (select.options[i].value.indexOf(lang) > -1) {
+            if (select.options[i].value === lang || select.options[i].value.indexOf(lang) > -1) {
                 select.selectedIndex = i;
                 select.dispatchEvent(new Event("change"));
                 break;
