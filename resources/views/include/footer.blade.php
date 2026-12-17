@@ -42,7 +42,7 @@
         <div class="container">
             <div class="footer__content">
                                 <div class="footer__logo">
-                    <img src="images/logo_blue.svg" alt="crestlineedges">
+                    <img src="images/logo_blue.png" alt="crestlineedges">
                 </div>
                                 <div class="footer__text">
                     <p><span style="font-size: 18px;">Gain Power In Your Own Way</span></p>

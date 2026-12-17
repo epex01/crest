@@ -27,8 +27,8 @@
 
 <meta property="og:title" content="Trading and investing at crestlineedges | The investment center"><meta property="og:url" content="./"><meta property="og:site_name" content="crestlineedges"><meta property="og:description" content="crestlineedges is a place that leads forex traders and investors to success. We offer forex and multi-asset CFD trading, licensed portfolio management, concierge forex traders and mentoring"><meta property="fb:app_id" content="2894901207224376">
 
-<link rel="icon" type="image/png" href="images/favicon.svg">
-<link rel="shortcut icon" type="image/x-icon" href="images/favicon.svg">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="shortcut icon" type="image/x-icon" href="images/favicon.png">
 
 
 <meta property="og:image" itemprop="image" content="./storage/app/media/Logos/ogImage.jpg">
@@ -93,7 +93,7 @@ window.smartsupp||(function(d) {
         <div class="appbanner" style="display: none;">
     <div class="container appbanner-ios">
         <div class="icon">
-            <img src="{{ asset('assets/img/appbanner-logo.svg') }}  ">  
+            <img src="{{ asset('assets/img/appbanner-logo.png') }}  ">  
         </div>
         <div class="text">
             <div class="text-title">crestlineedges - stocks & trading</div>
@@ -112,7 +112,7 @@ window.smartsupp||(function(d) {
     </div>
     <div class="container appbanner-android">
         <div class="icon">
-            <img src="images/appbanner-logo.svg">
+            <img src="images/appbanner-logo.png">
         </div>
         <div class="text">
             <div class="text-title">crestlineedges - stocks & trading</div>
@@ -174,11 +174,11 @@ window.smartsupp||(function(d) {
     </div>
 
     <a href="/" class="header__logo header__logo_light">
-        <img class="header__logo-desktop" src="images/logo.svg" alt="crestlineedges">
-        <img class="header__logo-mobile" src="images/logo-small.svg" alt="crestlineedges">
+        <img class="header__logo-desktop" src="images/logo.png" alt="crestlineedges">
+        <img class="header__logo-mobile" src="images/logo-small.png" alt="crestlineedges">
     </a>
     <a href="https://crest.wasmer.app" class="header__logo header__logo_dark">
-        <img class="" src="images/logo-small-dark.svg" alt="crestlineedges">
+        <img class="" src="images/logo-small-dark.png" alt="crestlineedges">
     </a>
     <div class="header__content">
         <div class="header__menu-section">
