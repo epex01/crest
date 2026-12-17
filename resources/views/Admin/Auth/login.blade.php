@@ -9,7 +9,7 @@
     <meta name="keywords" content="">
     <meta name="author" content="pixelstrap">
     <link rel="icon" href="{{asset('strikepricetrading_icon.png')}}" type="image/x-icon">
-    <title>Admin Login | {{ env('APP_NAME') }}</title>
+    <title>Admin Login | Crestline Edge</title>
     <!-- Google font-->
     <link href="https://fonts.googleapis.com/css?family=Rubik:400,400i,500,500i,700,700i&amp;display=swap"
         rel="stylesheet">
@@ -43,9 +43,9 @@
                 <div class="login-card">
                     <div>
                         <div><a class="logo text-center" href="{{ url('/') }}"><img class="img-fluid for-light"
-                                    width="200px" height="100px" src="{{asset('strikepricetrading.png')}}"
-                                    alt="looginpage"><img class="img-fluid for-dark"
-                                    src="{{asset('strikepricetrading.png')}}" alt="logo"></a></div>
+                                    style="width: 200px; height: auto;" src="{{asset('strikepricetrading.png')}}"
+                                    alt="Crestline Edge"><img class="img-fluid for-dark"
+                                    style="width: 200px; height: auto;" src="{{asset('images/logo.png')}}" alt="Crestline Edge"></a></div>
                         <div class="login-main">
                             <form class="theme-form" action="{{ url('admin/login') }}" method="POST">
                                 @csrf
