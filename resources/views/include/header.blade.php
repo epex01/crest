@@ -23,7 +23,7 @@
 
         <meta charset="utf-8">
         
-<title>Trading and investing at crestlineedges | The investment center | crestlineedges - A Regulated Broker</title><meta name="description" content="crestlineedges is a place that leads forex traders and investors to success. We offer forex and multi-asset CFD trading, licensed portfolio management, concierge forex traders and mentoring"><meta name="keywords" content="crestlineedges, Maxigird, CySEC, MiFID"><link rel="canonical" href="https://crest.wasmer.app"><meta name="robots" content="index,follow">
+<title>Trading and investing at crestlineedges | The investment center | crestlineedges - A Regulated Broker</title><meta name="description" content="crestlineedges is a place that leads forex traders and investors to success. We offer forex and multi-asset CFD trading, licensed portfolio management, concierge forex traders and mentoring"><meta name="keywords" content="crestlineedges, Maxigird, CySEC, MiFID"><link rel="canonical" href="https://www.crestlineedge.com"><meta name="robots" content="index,follow">
 
 <meta property="og:title" content="Trading and investing at crestlineedges | The investment center"><meta property="og:url" content="./"><meta property="og:site_name" content="crestlineedges"><meta property="og:description" content="crestlineedges is a place that leads forex traders and investors to success. We offer forex and multi-asset CFD trading, licensed portfolio management, concierge forex traders and mentoring"><meta property="fb:app_id" content="2894901207224376">
 
@@ -177,7 +177,7 @@ window.smartsupp||(function(d) {
         <img class="header__logo-desktop" src="images/logo.png" alt="crestlineedges" style="height: 36px; width: auto; object-fit: contain;">
         <img class="header__logo-mobile" src="images/logo-small.png" alt="crestlineedges">
     </a>
-    <a href="https://crest.wasmer.app" class="header__logo header__logo_dark">
+    <a href="https://www.crestlineedge.com" class="header__logo header__logo_dark">
         <img class="" src="images/logo_dark.png" alt="crestlineedges" style="height: 36px; width: auto; object-fit: contain;">
     </a>
     <div class="header__content">
@@ -376,7 +376,7 @@ window.smartsupp||(function(d) {
                                                                                                 <div class="main-menu__inner-list-wrap">
                                     <ul class="main-menu__inner-list ">
                                                                                                                                     <li class="main-menu__inner-list-item ">
-                                                    <a href="https://crest.wasmer.app" target="_self" class="main-menu__inner-list-link">
+                                                    <a href="https://www.crestlineedge.com" target="_self" class="main-menu__inner-list-link">
                                                         MetaTrader 4
                                                     </a>
                                                 </li>
@@ -386,7 +386,7 @@ window.smartsupp||(function(d) {
                                                     </a>
                                                 </li>
                                                                                                                                                                                 <li class="main-menu__inner-list-item ">
-                                                    <a href="https://crest.wasmer.app/register" target="_self" class="main-menu__inner-list-link">
+                                                    <a href="https://www.crestlineedge.com/register" target="_self" class="main-menu__inner-list-link">
                                                         crestlineedges Trader
                                                     </a>
                                                 </li>
@@ -614,8 +614,8 @@ window.smartsupp||(function(d) {
         </div>
         
         <panda-forex-login show-logout="false"></panda-forex-login>
-        <a href="https://crest.wasmer.app/login" class="login-link">Login</a>
-        <a href="https://crest.wasmer.app/register" class="sign-up-btn">Sign up</a>
+        <a href="https://www.crestlineedge.com/login" class="login-link">Login</a>
+        <a href="https://www.crestlineedge.com/register" class="sign-up-btn">Sign up</a>
 
             </div>
 
@@ -643,11 +643,11 @@ window.smartsupp||(function(d) {
             </div>
         </div>
         <div class="header__mobile-menu-btns">
-            <a href="https://crest.wasmer.app/login" class="login-link">Login</a>
+            <a href="https://www.crestlineedge.com/login" class="login-link">Login</a>
 
             <!--            <panda-forex-login show-logout="false" redirect-after-login=""></panda-forex-login>-->
-            <a href="https://crest.wasmer.app/login" class="log-in-btn">Log In</a>
-            <a href="https://crest.wasmer.app/register" class="sign-up-btn">Sign up</a>
+            <a href="https://www.crestlineedge.com/login" class="log-in-btn">Log In</a>
+            <a href="https://www.crestlineedge.com/register" class="sign-up-btn">Sign up</a>
         </div>
 
         <ul class="main-menu main-menu_mobile">
@@ -844,17 +844,17 @@ window.smartsupp||(function(d) {
                                                                                                 <div class="main-menu__inner-list-wrap">
                                     <ul class="main-menu__inner-list ">
                                                                                                                                     <li class="main-menu__inner-list-item ">
-                                                    <a href="https://crest.wasmer.app" target="_self" class="main-menu__inner-list-link">
+                                                    <a href="https://www.crestlineedge.com" target="_self" class="main-menu__inner-list-link">
                                                         MetaTrader 4
                                                     </a>
                                                 </li>
                                                                                                                                                                                 <li class="main-menu__inner-list-item ">
-                                                    <a href="https://crest.wasmer.app" target="_self" class="main-menu__inner-list-link">
+                                                    <a href="https://www.crestlineedge.com" target="_self" class="main-menu__inner-list-link">
                                                         MetaTrader 5
                                                     </a>
                                                 </li>
                                                                                                                                                                                 <li class="main-menu__inner-list-item ">
-                                                    <a href="https://crest.wasmer.app/register" target="_self" class="main-menu__inner-list-link">
+                                                    <a href="https://www.crestlineedge.com/register" target="_self" class="main-menu__inner-list-link">
                                                         crestlineedges Trader
                                                     </a>
                                                 </li>

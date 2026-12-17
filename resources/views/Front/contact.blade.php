@@ -130,7 +130,7 @@ style="background-image: url(images/contact-banner-new2-min.png);"
 
                                                 <div class="contact-us__info-text text"><p>You can also get the help you need via email.</p>
 
-<p><a href="mailto:support@crest.wasmer.app"><strong>support@crest.wasmer.app</strong></a></p>
+<p><a href="mailto:support@www.crestlineedge.com"><strong>support@www.crestlineedge.com</strong></a></p>
 </div>
                         
                         <ul class="contact-us__info-list">
