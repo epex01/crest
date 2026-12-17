@@ -13,7 +13,7 @@
             <div class="banner__content-wrap">
                 <div class="banner__text" data-aos="fade-up" data-aos-delay="400"><p>Express your domination in the financial markets with Forex & CFD Trading, Licensed Portfolio Management, and <span style="color: #cbac63; font-weight: 500;">Shared Investments</span></p></div>
 
-                                    <a href="https://crestlineedge.com/register" class="btn btn-orange" data-aos="fade-up" data-aos-delay="600">Choose Now</a>
+                                    <a href="https://crest.wasmer.app/register" class="btn btn-orange" data-aos="fade-up" data-aos-delay="600">Choose Now</a>
 
                 <div class="warning-text">
                     <div data-aos="fade-left" data-aos-delay="300">
@@ -98,7 +98,7 @@
 
             <div>
             <div class="links-block__links" data-aos="fade-left" data-aos-delay="300">
-                                <a href="https://crestlineedge.com/login" class="btn btn-orange btn-big">Start Trading Your Way</a>
+                                <a href="https://crest.wasmer.app/login" class="btn btn-orange btn-big">Start Trading Your Way</a>
                 
                 
                 
@@ -278,7 +278,7 @@
                 
                                 <a href="whytrade" class="combined-links__item combined-links__right"><span>Learn More</span></a>
                 
-                                <a href="https://crestlineedge.com/login" class="combined-links__item combined-links__left"><span>Start Trading Your Way</span></a>
+                                <a href="https://crest.wasmer.app/login" class="combined-links__item combined-links__left"><span>Start Trading Your Way</span></a>
                 
                             </div>
         </div>
