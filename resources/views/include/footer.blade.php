@@ -208,32 +208,9 @@
         
     <script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.eu01.nr-data.net","licenseKey":"NRJS-f25a8f51b8a0a10e239","applicationID":"226556643","transactionName":"MhBSZQoZDxUHWhUIVgtacVIMEQ4ISXoMEmUmGVFCCx0SOiVUEiJWCwFCXhQUBBQmSxQP","queueTime":0,"applicationTime":942,"atts":"HldRE0IDHBs=","errorBeacon":"bam.eu01.nr-data.net","agent":""}</script>
     
-    <!--Start of Tawk.to Script-
-<script type="text/javascript">//
-var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();//
-(function(){//
-var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];//
-s1.async=true;//
-s1.src='https://embed.tawk.to/674730f64304e3196ae9623c/1idn1ehcv';//
-s1.charset='UTF-8';//
-s1.setAttribute('crossorigin','*');//
-s0.parentNode.insertBefore(s1,s0);//
-})();//
-</script>//
-<!--End of Tawk.to Script-->
+    
 
-<!-- Smartsupp Live Chat script -->
-<script type="text/javascript">
-var _smartsupp = _smartsupp || {};
-_smartsupp.key = '14e05ad5d46b0e2849023c0663c16019138bf443';
-window.smartsupp||(function(d) {
-  var s,c,o=smartsupp=function(){ o._.push(arguments)};o._=[];
-  s=d.getElementsByTagName('script')[0];c=d.createElement('script');
-  c.type='text/javascript';c.charset='utf-8';c.async=true;
-  c.src='https://www.smartsuppchat.com/loader.js?';s.parentNode.insertBefore(c,s);
-})(document);
-</script>
-<noscript>Powered by <a href="https://www.smartsupp.com" target="_blank">Smartsupp</a></noscript>
+
 
 
 

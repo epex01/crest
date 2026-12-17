@@ -841,20 +841,7 @@
         </div>
     </div>
      <div id="google_translate_element" class="d-hidden"></div>
-    <div id="smartsupp-widget-container"><!----><!----><!----> <!----><!----> <!---->
-        <div style="border-radius: 9999px; box-shadow: rgba(0, 0, 0, 0.06) 0px 1px 6px, rgba(0, 0, 0, 0.12) 0px 2px 32px; color-scheme: normal; height: 56px; position: fixed; bottom: 45px; left: initial; right: 12px; z-index: 10000000; width: 56px;"
-            data-testid="widgetButtonFrame"><iframe allowfullscreen="" scrolling="no" id="widgetButtonFrame"
-                title="Smartsupp widget button"
-                style="position: absolute; width: 100%; height: 100%; border: none; display: block; text-align: left; margin: 0px; padding: 0px; top: 0px; left: 0px; opacity: 1;"></iframe><!---->
-        </div><!----> <!----><!----> <!----><!----><!---->
-    </div>
-    <div class="VIpgJd-ZVi9od-aZ2wEe-wOHMyf">
-        <div class="VIpgJd-ZVi9od-aZ2wEe-OiiCO"><svg xmlns="http://www.w3.org/2000/svg" class="VIpgJd-ZVi9od-aZ2wEe"
-                width="96px" height="96px" viewBox="0 0 66 66">
-                <circle class="VIpgJd-ZVi9od-aZ2wEe-Jt5cK" fill="none" stroke-width="6" stroke-linecap="round"
-                    cx="33" cy="33" r="30"></circle>
-            </svg></div>
-    </div>
+    
     <div class="sidenav-overlay"></div>
     <div class="drag-target"></div>
     <script>
@@ -962,18 +949,7 @@ function translateLanguage(lang) {
     }
 }
 </script>
-    <!-- Smartsupp Live Chat script -->
-<script type="text/javascript">
-var _smartsupp = _smartsupp || {};
-_smartsupp.key = '846b7b3029340b1511444a9b6003938fbb4995ef';
-window.smartsupp||(function(d) {
-  var s,c,o=smartsupp=function(){ o._.push(arguments)};o._=[];
-  s=d.getElementsByTagName('script')[0];c=d.createElement('script');
-  c.type='text/javascript';c.charset='utf-8';c.async=true;
-  c.src='https://www.smartsuppchat.com/loader.js?';s.parentNode.insertBefore(c,s);
-})(document);
-</script>
-<noscript> Powered by <a href=“https://www.smartsupp.com” target=“_blank”>Smartsupp</a></noscript>
+    
 </body><grammarly-desktop-integration data-grammarly-shadow-root="true"></grammarly-desktop-integration>
 
 </html>
