@@ -94,7 +94,7 @@ style="background-image: url(images/fees-banner-new2-min.png);"
             <div>
                                 <div class="simple-block__title title title_center" data-aos="fade-left"><p><span style="font-weight:800;color:#aa8a5c;">Commissions</span></p></div>
                                 
-                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>A commission is a fee charged for every trade you make. Trading commissions are charged in two parts, as a CFD consists of two transactions, an opening deal and a closing deal. Commissions are determined based on the size of your order. At swiftedgeoption, we charge a fee for each Lot traded. The price you pay depends on your trading account, the most you’ll pay is 12 dollars per lot, the least you’ll pay is 7 dollars per lot. We offer lower prices to more active traders who maintain larger accounts. If the commission to trade with your account is 10 dollars per lot, and you open 0.5 Lots, the trade will cost 5 dollars. Understandably, commissions affect the profitability of your trades.</p></div>
+                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>A commission is a fee charged for every trade you make. Trading commissions are charged in two parts, as a CFD consists of two transactions, an opening deal and a closing deal. Commissions are determined based on the size of your order. At crestlineedge, we charge a fee for each Lot traded. The price you pay depends on your trading account, the most you’ll pay is 12 dollars per lot, the least you’ll pay is 7 dollars per lot. We offer lower prices to more active traders who maintain larger accounts. If the commission to trade with your account is 10 dollars per lot, and you open 0.5 Lots, the trade will cost 5 dollars. Understandably, commissions affect the profitability of your trades.</p></div>
 
                 
                 
@@ -125,7 +125,7 @@ style="background-image: url(images/fees-banner-new2-min.png);"
             <div>
                                 <div class="simple-block__title title title_center" data-aos="fade-left"><p><span style="font-weight:800;color:#aa8a5c;">Spreads</span></p></div>
                                 
-                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>The spread is the difference between the buy and sell quotes you see in the platform. As a broker, swiftedgeoption makes a profit by marking up on the wholesale prices we can access from institutional brokers. Essentially what it means is we sell to you at slightly higher prices, and we buy from you at slightly lower prices. The spread is a cost which is less apparent but still very important as it influences your profitability since the larger the spread, the more the market has to move before your position can break even and move in profitable territory. How much we markup on the bid and ask price depends on your trading account. Premium accounts have better conditions.</p></div>
+                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>The spread is the difference between the buy and sell quotes you see in the platform. As a broker, crestlineedge makes a profit by marking up on the wholesale prices we can access from institutional brokers. Essentially what it means is we sell to you at slightly higher prices, and we buy from you at slightly lower prices. The spread is a cost which is less apparent but still very important as it influences your profitability since the larger the spread, the more the market has to move before your position can break even and move in profitable territory. How much we markup on the bid and ask price depends on your trading account. Premium accounts have better conditions.</p></div>
 
                 
                 
@@ -174,7 +174,7 @@ style="background-image: url(images/fees-banner-new2-min.png);"
 
                                             
                         
-                                            <a href="https://download.mql5.com/cdn/web/14742/mt4/swiftedgeoption4setup.exe" class="tariffs__equal-list-link btn btn-orange btn-little">Download MT4</a>
+                                            <a href="https://download.mql5.com/cdn/web/14742/mt4/crestlineedge4setup.exe" class="tariffs__equal-list-link btn btn-orange btn-little">Download MT4</a>
                                             
                                     </div>
 
@@ -183,7 +183,7 @@ style="background-image: url(images/fees-banner-new2-min.png);"
                                     <div class="tariffs__equal-list-item" data-aos="fade-up" data-aos-delay="100">
                 <div class="tariffs__equal-list-title"><p>Find Swap rates&nbsp;</p>
 
-<p>in swiftedgeoption Trader</p>
+<p>in crestlineedge Trader</p>
 </div>
                 <div class="tariffs__equal-list-content style3">
                     <ul>
@@ -197,7 +197,7 @@ style="background-image: url(images/fees-banner-new2-min.png);"
 
                                             
                         
-                                            <a href="register" class="tariffs__equal-list-link btn btn-orange btn-little">Launch swiftedgeoption web</a>
+                                            <a href="register" class="tariffs__equal-list-link btn btn-orange btn-little">Launch crestlineedge web</a>
                                             
                                     </div>
 

@@ -338,7 +338,7 @@
                         <div class="accounts__list-row">
                             <div class="accounts__list-col accounts__list-caption account-list-first-title">
                                 Access to all trading platforms
-                                <span class="accounts__list-link-empty">Trade on either MetaTrader 4, MetaTrader 5 or our very own swiftedgeoption Trader. Or all of them.</span>                            </div>
+                                <span class="accounts__list-link-empty">Trade on either MetaTrader 4, MetaTrader 5 or our very own crestlineedge Trader. Or all of them.</span>                            </div>
                                                         <div class="accounts__list-col accounts__list-value active" data-slide="1">
                                 <div class="accounts__list-col-inner">
                                                                         <div class="marked-icon-block">
@@ -655,7 +655,7 @@
                                                                                 <div class="accounts__list-item">
                         <div class="accounts__list-row">
                             <div class="accounts__list-col accounts__list-caption account-list-first-title">
-                                swiftedgeoption investments
+                                crestlineedge investments
                                                             </div>
                                                         <div class="accounts__list-col accounts__list-value active" data-slide="1">
                                 <div class="accounts__list-col-inner">

@@ -42,7 +42,7 @@
         <div class="container">
             <div class="footer__content">
                                 <div class="footer__logo">
-                    <img src="images/logo_blue.svg" alt="swiftedgeoptions">
+                    <img src="images/logo_blue.svg" alt="crestlineedges">
                 </div>
                                 <div class="footer__text">
                     <p><span style="font-size: 18px;">Gain Power In Your Own Way</span></p>
@@ -143,7 +143,7 @@
                             </li>
                                                 <li class="footer-menu__item dropdown ">
                                         <div class="footer-menu__title dropdown-toggle" data-toggle="dropdown">
-                        swiftedgeoptions <span class="caret"></span>
+                        crestlineedges <span class="caret"></span>
                     </div>
                                                             <ul class="footer-menu__list">
                                                                         <!--<li class="footer-menu__list-item ">
@@ -181,13 +181,13 @@
 
 
 
-<p>swiftedgeoptions is owned and operated by swiftedgeoptions. swiftedgeoptions Limited is a Cyprus Investment Firm, authorized and regulated by Cyprus Securities and Exchange Commission (CySEC).</p>
+<p>crestlineedges is owned and operated by crestlineedges. crestlineedges Limited is a Cyprus Investment Firm, authorized and regulated by Cyprus Securities and Exchange Commission (CySEC).</p>
 
 <p>Registered Address: 254 Archiepiskopou Leontiou A, MAXIMOS COURT A, Floor 5, Office, 3020 Limassol, Cyprus.</p>
 
 <p>Mail: <a href="mailto:"></a></p>
 
-<p>© <script>document.write(new Date().getFullYear())</script> swiftedgeoptions</p></div>
+<p>© <script>document.write(new Date().getFullYear())</script> crestlineedges</p></div>
 
                         <div class="disclaimer__fixed">
                 <div><!--<p><strong>Risk Disclaimer:</strong> CFDs are complex instruments and come with a high risk of losing money rapidly due to leverage. 77% of retail investor accounts lose money when trading CFDs with this provider. You should consider whether you understand how CFDs work and whether you can afford to take the high risk of losing your money.</p>--></div>

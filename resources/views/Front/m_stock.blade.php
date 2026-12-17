@@ -12,17 +12,17 @@ style=""
     <div class="container">
                 <div class="simple-banner__content">
             <div class="simple-banner__content-wrap">
-                <div class="simple-banner__title" data-aos="fade-up"><h1>Trade Stocks CFDs with swiftedgeoption</h1></div>
+                <div class="simple-banner__title" data-aos="fade-up"><h1>Trade Stocks CFDs with crestlineedge</h1></div>
                                 <div class="simple-banner__subtitle" data-aos="fade-up" data-aos-delay="200"><p>The fastest and most convenient way to trade shares of the most important companies in the world.</p></div>
                 
                 <div class="simple-banner__desktop">
-                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p>with swiftedgeoption, you can trade the most popular stocks in the world via a convenient online trading platform.</p>
+                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p>with crestlineedge, you can trade the most popular stocks in the world via a convenient online trading platform.</p>
 
 <p>
 	<br>
 </p>
 
-<p><strong>Start trading stocks CFDs with swiftedgeoption</strong></p></div>
+<p><strong>Start trading stocks CFDs with crestlineedge</strong></p></div>
 
                     
                     
@@ -56,13 +56,13 @@ style=""
                 
         <div class="simple-banner__content simple-banner__mobile">
             <div class="simple-banner__content-wrap">
-                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p>with swiftedgeoption, you can trade the most popular stocks in the world via a convenient online trading platform.</p>
+                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p>with crestlineedge, you can trade the most popular stocks in the world via a convenient online trading platform.</p>
 
 <p>
 	<br>
 </p>
 
-<p><strong>Start trading stocks CFDs with swiftedgeoption</strong></p></div>
+<p><strong>Start trading stocks CFDs with crestlineedge</strong></p></div>
 
                             <!---->
                                 <div class="simple-banner__combined-links">
@@ -179,14 +179,14 @@ style=""
                                         <li class="simple-block__list-item style3" data-aos="fade-left" data-aos-delay="750">
                         <div class="simple-block__list-caption"><p><span style="color: rgb(110, 35, 10);">Low spreads &amp; commission</span></p>
 </div>
-                                                <div class="simple-block__list-text"><p>Trade stocks without paying fixed fees per trade. At swiftedgeoption, we charge a variable fee depending on the size of your order. If your trade is small, the fee should be small.</p>
+                                                <div class="simple-block__list-text"><p>Trade stocks without paying fixed fees per trade. At crestlineedge, we charge a variable fee depending on the size of your order. If your trade is small, the fee should be small.</p>
 </div>
                         
                                             </li>
                                         <li class="simple-block__list-item style3" data-aos="fade-left" data-aos-delay="900">
                         <div class="simple-block__list-caption"><p><span style="color: rgb(110, 35, 10);">Get expert insights and analysis</span></p>
 </div>
-                                                <div class="simple-block__list-text"><p>The news cycle regularly features information concerning the most important public companies; our analysts filter out the noise and distribute helpful insights to all clients of swiftedgeoption.</p>
+                                                <div class="simple-block__list-text"><p>The news cycle regularly features information concerning the most important public companies; our analysts filter out the noise and distribute helpful insights to all clients of crestlineedge.</p>
 </div>
                         
                                             </li>
@@ -207,7 +207,7 @@ style=""
 
     <div class="container">
                 <div class="tariffs__title title title_center" data-aos="fade-up"><p>Trading <span style="font-weight:800;color:#aa8a5c;">Accounts</span></p></div>
-                                <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>Choose the right trading account to match your investment goals. Whether you’re a day-trader looking to profit from short term price movements or a position trader, looking to benefit from the long-term appreciation or depreciation of precious metals, then swiftedgeoption probably has a suitable account for you.</p>
+                                <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>Choose the right trading account to match your investment goals. Whether you’re a day-trader looking to profit from short term price movements or a position trader, looking to benefit from the long-term appreciation or depreciation of precious metals, then crestlineedge probably has a suitable account for you.</p>
 
 <p><strong>Here are the four most popular trading accounts for precious metals traders.</strong></p></div>
         
@@ -215,7 +215,7 @@ style=""
         
                 <div class="tariffs__list">
                                     <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#B14421;">BRONZE</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#B14421;">BRONZE</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariff__bronze.jpg)"></div>
@@ -240,7 +240,7 @@ style=""
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#D8B177;">GOLD</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#D8B177;">GOLD</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/gold.jpg)"></div>
@@ -265,7 +265,7 @@ style=""
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#aaabad;">PREMIUM</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#aaabad;">PREMIUM</strong></p>
 </div>
                 <div class="tariffs__item-content style2">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariffs-premium-2.png)"></div>
@@ -290,7 +290,7 @@ style=""
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong>SILVER</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong>SILVER</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariff__silver.jpg)"></div>
@@ -327,13 +327,13 @@ style=""
 
 <p>If you can’t find the right trading account, don’t worry. We’ve got more options waiting for you.</p>
 
-<p><span style="color:#aa8a5c;"><strong>View all swiftedgeoption trading accounts</strong></span></p></div>
+<p><span style="color:#aa8a5c;"><strong>View all crestlineedge trading accounts</strong></span></p></div>
     </div>
 </div>        
             <div id="how-open-trading-account" class="numeral-links style2" style="background-image: url(images/stocks-benefits-min.jpg)">
     <div class="container">
                 <div class="numeral-links__title title title_center"  data-aos="fade-up"><p><span style="font-weight:800;color:#aa8a5c;">How To Open</span> A Trading Account?</p></div>
-                        <div class="numeral-links__text"  data-aos="fade-up"><p>Open your swiftedgeoption trading account in <strong>four simple steps.</strong></p></div>
+                        <div class="numeral-links__text"  data-aos="fade-up"><p>Open your crestlineedge trading account in <strong>four simple steps.</strong></p></div>
         
                 <div class="numeral-links__link" data-aos="fade-up" data-aos-delay="200">
             <a href="register"  class="btn btn-orange btn-little">Sign up</a>
@@ -368,7 +368,7 @@ style=""
                     <div class="numeral-links__item-number">03</div>
                     <div class="numeral-links__item-content">
                         <div class="numeral-links__item-title">Choose</div>
-                        <div class="numeral-links__item-subtitle">Once your swiftedgeoption trading account is verified, it’s time to choose your trading platform and your preferred trading account. </div>
+                        <div class="numeral-links__item-subtitle">Once your crestlineedge trading account is verified, it’s time to choose your trading platform and your preferred trading account. </div>
                     </div>
                 </a>
             </li>
@@ -408,8 +408,8 @@ style=""
 
     <div class="container">
                 <div class="tariffs__title title title_center" data-aos="fade-up"><p>Trade <span style="font-weight:800;color:#cbac63;">Stocks Online</span></p></div>
-                        <div class="tariffs__subtitle" data-aos="fade-up" data-aos-delay="100"><p>swiftedgeoption offers two premium online trading platforms to analyse and trade the world’s most active indices. Detailed charts can show years of historic price information for all available, including Facebook, Amazon, Netflix, Microsoft, PayPal and many more.</p></div>
-                        <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>We offer MetaTrader 4, the world’s most popular and advanced trading platform with endless capabilities, and our very own swiftedgeoption trading platform, which is ideal for beginners looking for a modern trading interface.</p></div>
+                        <div class="tariffs__subtitle" data-aos="fade-up" data-aos-delay="100"><p>crestlineedge offers two premium online trading platforms to analyse and trade the world’s most active indices. Detailed charts can show years of historic price information for all available, including Facebook, Amazon, Netflix, Microsoft, PayPal and many more.</p></div>
+                        <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>We offer MetaTrader 4, the world’s most popular and advanced trading platform with endless capabilities, and our very own crestlineedge trading platform, which is ideal for beginners looking for a modern trading interface.</p></div>
         
         
         
@@ -446,7 +446,7 @@ style=""
             </div>
 
                                     <div class="tariffs__equal-list-item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__equal-list-title"><p>swiftedgeoption Trader</p>
+                <div class="tariffs__equal-list-title"><p>crestlineedge Trader</p>
 </div>
                 <div class="tariffs__equal-list-content style2">
                     <ul>
@@ -501,7 +501,7 @@ style=""
                 
                 <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><div style="max-width: 557px;">
 
-	<p>There are thousands of publicly listed companies in the world, making it hard to know what to trade. At swiftedgeoption, our team of investment analysts have cherry-picked the top few hundred stocks from around the world. In our trading platform, you can find stocks from Europe, North America, South America, Asia and Australasia. </p>
+	<p>There are thousands of publicly listed companies in the world, making it hard to know what to trade. At crestlineedge, our team of investment analysts have cherry-picked the top few hundred stocks from around the world. In our trading platform, you can find stocks from Europe, North America, South America, Asia and Australasia. </p>
 
 	<p>In our applications, you can expect to see top shares from the U.S., such as Tesla and Intel, or leading companies from Europe, such as BMW and GlaxoSmithKline, and many more.</p>
 </div></div>

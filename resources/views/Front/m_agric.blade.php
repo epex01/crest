@@ -12,13 +12,13 @@ style=""
                 <div class="simple-banner__content">
             <div class="simple-banner__content-wrap">
                 <div class="simple-banner__title" data-aos="fade-up"><h1>Trade Soft Commodities
-	<br>CFDs with swiftedgeoption</h1></div>
+	<br>CFDs with crestlineedge</h1></div>
                                 <div class="simple-banner__subtitle" data-aos="fade-up" data-aos-delay="200"><p>Diversify your trading portfolio by incorporating a wide range of soft commodities products to your strategy.</p></div>
                 
                 <div class="simple-banner__desktop">
-                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p>With a swiftedgeoption CFD trading account, you can trade the <strong>most popular agricultural products & soft commodities in the world</strong> via a convenient online trading platform.</p>
+                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p>With a crestlineedge CFD trading account, you can trade the <strong>most popular agricultural products & soft commodities in the world</strong> via a convenient online trading platform.</p>
 
-<p><strong>Start trading commodities CFDs with swiftedgeoption</strong></p></div>
+<p><strong>Start trading commodities CFDs with crestlineedge</strong></p></div>
 
                     
                     
@@ -103,9 +103,9 @@ style=""
                 
         <div class="simple-banner__content simple-banner__mobile">
             <div class="simple-banner__content-wrap">
-                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p>With a swiftedgeoption CFD trading account, you can trade the <strong>most popular agricultural products & soft commodities in the world</strong> via a convenient online trading platform.</p>
+                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p>With a crestlineedge CFD trading account, you can trade the <strong>most popular agricultural products & soft commodities in the world</strong> via a convenient online trading platform.</p>
 
-<p><strong>Start trading commodities CFDs with swiftedgeoption</strong></p></div>
+<p><strong>Start trading commodities CFDs with crestlineedge</strong></p></div>
 
                             <!---->
                                 <div class="simple-banner__combined-links">
@@ -169,12 +169,12 @@ style=""
                                                 <div class="offer__enumeration-item">
                             <div class="offer__enumeration-icon"></div>
                             <div class="offer__enumeration-title">Accessible: No special membership needed</div>
-                            <div class="offer__enumeration-text">Commodities futures are traded on institutional exchanges which only cooperate with professional clients. swiftedgeoption offers CFDs to both professional and retail clients.</div>
+                            <div class="offer__enumeration-text">Commodities futures are traded on institutional exchanges which only cooperate with professional clients. crestlineedge offers CFDs to both professional and retail clients.</div>
                         </div>
                                                 <div class="offer__enumeration-item">
                             <div class="offer__enumeration-icon"></div>
                             <div class="offer__enumeration-title">Practical: Trade mini-lots and micro-lots</div>
-                            <div class="offer__enumeration-text">Futures contracts can only be traded in whole contracts. Whereas if you trade CFDs with swiftedgeoption, you can open positions as little as 0.01 of a Lot.</div>
+                            <div class="offer__enumeration-text">Futures contracts can only be traded in whole contracts. Whereas if you trade CFDs with crestlineedge, you can open positions as little as 0.01 of a Lot.</div>
                         </div>
                                             </div>
                                     </div>
@@ -233,7 +233,7 @@ style=""
                                         <li class="simple-block__list-item style3" data-aos="fade-left" data-aos-delay="900">
                         <div class="simple-block__list-caption"><p><span style="color: rgb(110, 35, 10);">Numerous asset classes to trade</span></p>
 </div>
-                                                <div class="simple-block__list-text"><p>Besides the agricultural products available to trade with swiftedgeoption, you can find many more CFD products inside our trading platforms.</p>
+                                                <div class="simple-block__list-text"><p>Besides the agricultural products available to trade with crestlineedge, you can find many more CFD products inside our trading platforms.</p>
 </div>
                         
                                             </li>
@@ -254,7 +254,7 @@ style=""
 
     <div class="container">
                 <div class="tariffs__title title title_center" data-aos="fade-up"><p>Trading <span style="font-weight:800;color:#aa8a5c;">Accounts</span></p></div>
-                                <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>Choose the right trading account to match your investment goals. Whether you’re a day-trader looking to profit from short term price movements or a position trader, looking to benefit from the long-term appreciation or depreciation of precious metals, then swiftedgeoption probably has a suitable account for you.</p>
+                                <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>Choose the right trading account to match your investment goals. Whether you’re a day-trader looking to profit from short term price movements or a position trader, looking to benefit from the long-term appreciation or depreciation of precious metals, then crestlineedge probably has a suitable account for you.</p>
 
 <p><strong>Here are the four most popular trading accounts for precious metals traders.</strong></p></div>
         
@@ -262,7 +262,7 @@ style=""
         
                 <div class="tariffs__list">
                                     <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#B14421;">BRONZE</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#B14421;">BRONZE</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariff__bronze.jpg)"></div>
@@ -287,7 +287,7 @@ style=""
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#D8B177;">GOLD</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#D8B177;">GOLD</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/gold.jpg)"></div>
@@ -312,7 +312,7 @@ style=""
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#aaabad;">PREMIUM</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#aaabad;">PREMIUM</strong></p>
 </div>
                 <div class="tariffs__item-content style2">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariffs-premium-2.png)"></div>
@@ -337,7 +337,7 @@ style=""
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong>SILVER</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong>SILVER</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariff__silver.jpg)"></div>
@@ -374,13 +374,13 @@ style=""
 
 <p>If you can’t find the right trading account, don’t worry. We’ve got more options waiting for you.</p>
 
-<p><span style="color:#aa8a5c;"><strong>View all swiftedgeoption trading accounts</strong></span></p></div>
+<p><span style="color:#aa8a5c;"><strong>View all crestlineedge trading accounts</strong></span></p></div>
     </div>
 </div>        
             <div id="how-open-trading-account" class="numeral-links style2" style="background-image: url(images/Rectangle%201000-min.png)">
     <div class="container">
                 <div class="numeral-links__title title title_center"  data-aos="fade-up"><p><span style="font-weight:800;color:#aa8a5c;">How To Open</span> A Trading Account?</p></div>
-                        <div class="numeral-links__text"  data-aos="fade-up"><p>Open your swiftedgeoption trading account in <strong>four simple steps.</strong></p></div>
+                        <div class="numeral-links__text"  data-aos="fade-up"><p>Open your crestlineedge trading account in <strong>four simple steps.</strong></p></div>
         
                 <div class="numeral-links__link" data-aos="fade-up" data-aos-delay="200">
             <a href="register"  class="btn btn-orange btn-little">Open a Trading Account</a>
@@ -415,7 +415,7 @@ style=""
                     <div class="numeral-links__item-number">03</div>
                     <div class="numeral-links__item-content">
                         <div class="numeral-links__item-title">Choose</div>
-                        <div class="numeral-links__item-subtitle">Once your swiftedgeoption trading account is verified, it’s time to choose your trading platform and your preferred trading account.</div>
+                        <div class="numeral-links__item-subtitle">Once your crestlineedge trading account is verified, it’s time to choose your trading platform and your preferred trading account.</div>
                     </div>
                 </a>
             </li>
@@ -455,9 +455,9 @@ style=""
 
     <div class="container">
                 <div class="tariffs__title title title_center" data-aos="fade-up"><p>Trade <span style="font-weight:800;color:#cbac63;">Commodity CFDs Online</span></p></div>
-                        <div class="tariffs__subtitle" data-aos="fade-up" data-aos-delay="100"><p>swiftedgeoption offers two premium online trading platforms to analyse and trade the world’s most active markets. Detailed charts can show years of historical price information for all available products, including cotton, cocoa, sugar and many more.</p>
+                        <div class="tariffs__subtitle" data-aos="fade-up" data-aos-delay="100"><p>crestlineedge offers two premium online trading platforms to analyse and trade the world’s most active markets. Detailed charts can show years of historical price information for all available products, including cotton, cocoa, sugar and many more.</p>
 
-<p>We offer MetaTrader 4, the world’s most popular and advanced trading platform with endless capabilities, and our very own swiftedgeoption trading platform, which is ideal for beginners looking for a modern trading interface.</p></div>
+<p>We offer MetaTrader 4, the world’s most popular and advanced trading platform with endless capabilities, and our very own crestlineedge trading platform, which is ideal for beginners looking for a modern trading interface.</p></div>
                 
         
         
@@ -494,7 +494,7 @@ style=""
             </div>
 
                                     <div class="tariffs__equal-list-item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__equal-list-title"><p>swiftedgeoption Trader</p>
+                <div class="tariffs__equal-list-title"><p>crestlineedge Trader</p>
 </div>
                 <div class="tariffs__equal-list-content style2">
                     <ul>

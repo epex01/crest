@@ -84,7 +84,7 @@ style="background-image: url(images/deposits-banner-new2-min.png);background-col
     <div class="container">
         <div class="list-with-icons-table__title title title_center" data-aos="fade-up"><p><span style="font-weight:800;color:#aa8a5c;">Reliable Payment Methods</span></p></div>
 
-                <div class="list-with-icons-table__text" data-aos="fade-up" data-aos-delay="100"><p style="text-align: center;">All deposits to your swiftedgeoption trading account are processed by fully licensed and authorised payment processors based in Europe and PCI compliant. You can initiate deposits and withdrawals from our reliable, user-friendly and absolutely secure client portal, which allows you to make swift account funding operations.</p></div>
+                <div class="list-with-icons-table__text" data-aos="fade-up" data-aos-delay="100"><p style="text-align: center;">All deposits to your crestlineedge trading account are processed by fully licensed and authorised payment processors based in Europe and PCI compliant. You can initiate deposits and withdrawals from our reliable, user-friendly and absolutely secure client portal, which allows you to make swift account funding operations.</p></div>
         
         
         
@@ -878,7 +878,7 @@ and method selected.</span></p></div>
                                         <li class="simple-block__list-item style4" data-aos="fade-left" data-aos-delay="450">
                         <div class="simple-block__list-caption">
 </div>
-                                                <div class="simple-block__list-text"><p>swiftedgeoption does not charge any fees for processing deposits or withdrawals. However, the payment provider you choose to use might set their own fees outside of our control. To be certain of the possible charges for depositing or withdrawing funds from your swiftedgeoption trading, check the terms of the payment method you intend to use.</p>
+                                                <div class="simple-block__list-text"><p>crestlineedge does not charge any fees for processing deposits or withdrawals. However, the payment provider you choose to use might set their own fees outside of our control. To be certain of the possible charges for depositing or withdrawing funds from your crestlineedge trading, check the terms of the payment method you intend to use.</p>
 </div>
                         
                                             </li>
@@ -899,7 +899,7 @@ and method selected.</span></p></div>
                                         <li class="simple-block__list-item style4" data-aos="fade-left" data-aos-delay="900">
                         <div class="simple-block__list-caption">
 </div>
-                                                <div class="simple-block__list-text"><p>We only accept deposits from bank accounts and credit/debit cards issued to our customers. swiftedgeoption does not accept funds from a third-party.</p>
+                                                <div class="simple-block__list-text"><p>We only accept deposits from bank accounts and credit/debit cards issued to our customers. crestlineedge does not accept funds from a third-party.</p>
 </div>
                         
                                             </li>
@@ -970,7 +970,7 @@ and method selected.</span></p></div>
                                         <li class="simple-block__list-item style4" data-aos="fade-left" data-aos-delay="900">
                         <div class="simple-block__list-caption">
 </div>
-                                                <div class="simple-block__list-text"><p>Confirmation of your withdrawal of funds from your swiftedgeoption trading account will always be sent to you via email.</p>
+                                                <div class="simple-block__list-text"><p>Confirmation of your withdrawal of funds from your crestlineedge trading account will always be sent to you via email.</p>
 </div>
                         
                                             </li>

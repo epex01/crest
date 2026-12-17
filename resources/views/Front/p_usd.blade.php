@@ -12,10 +12,10 @@ style=""
                 <div class="simple-banner__content">
             <div class="simple-banner__content-wrap">
                 <div class="simple-banner__title" data-aos="fade-up"><h1>Trade USD/JPY</h1></div>
-                                <div class="simple-banner__subtitle" data-aos="fade-up" data-aos-delay="200"><p>Trade Forex CFDs with swiftedgeoption</p></div>
+                                <div class="simple-banner__subtitle" data-aos="fade-up" data-aos-delay="200"><p>Trade Forex CFDs with crestlineedge</p></div>
                 
                 <div class="simple-banner__desktop">
-                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p><strong>When you open a CFD trading account with swiftedgeoption, you can trade the world’s most popular currency pairs, including the epic Japanese yen versus the US dollar.</strong></p></div>
+                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p><strong>When you open a CFD trading account with crestlineedge, you can trade the world’s most popular currency pairs, including the epic Japanese yen versus the US dollar.</strong></p></div>
 
                     
                     
@@ -49,7 +49,7 @@ style=""
                 
         <div class="simple-banner__content simple-banner__mobile">
             <div class="simple-banner__content-wrap">
-                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p><strong>When you open a CFD trading account with swiftedgeoption, you can trade the world’s most popular currency pairs, including the epic Japanese yen versus the US dollar.</strong></p></div>
+                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p><strong>When you open a CFD trading account with crestlineedge, you can trade the world’s most popular currency pairs, including the epic Japanese yen versus the US dollar.</strong></p></div>
 
                             <!---->
                                 <div class="simple-banner__combined-links">
@@ -121,7 +121,7 @@ style=""
 
 <p>An unusual characteristic of USD/JPY is it’s quoted with just three numbers after the decimal point, whereas most other currency pairs are quoted with five digits. Therefore the Pip position is the second digit after the decimal, unlike most other forex pairs where it is the fourth digit after the decimal point. The value of a Pip depends on the size of the trade. If the order is for 1 Lot, the Pip value will be ¥1,000. If the contract size were 0.01 Lots, the Pip value would be ¥10.</p>
 
-<p>One of the benefits of CFD trading is you can apply leverage to your positions. This reduces how much money is required to open a trade. swiftedgeoption offers up to 1:30 leverage for trading USD/JPY, which means you only need to provide 3.33% margin to open a position.</p>
+<p>One of the benefits of CFD trading is you can apply leverage to your positions. This reduces how much money is required to open a trade. crestlineedge offers up to 1:30 leverage for trading USD/JPY, which means you only need to provide 3.33% margin to open a position.</p>
 
 <p><span lang="en-US">Keep in mind that leverage is not free money that
 you should feel compelled to use and should only ever be used
@@ -299,7 +299,7 @@ profits.</span></p>
 
     
     <div class="container">
-                <div class="simple-text__text text" data-aos="fade-up"><p style="text-align: center;">With leverage, you’re able to open larger positions than your capital would otherwise permit. When you trade forex CFDs with swiftedgeoption, you can use leverage as high as 1:30; meaning you only need to provide margin to cover 3.33% of the position’s value.</p>
+                <div class="simple-text__text text" data-aos="fade-up"><p style="text-align: center;">With leverage, you’re able to open larger positions than your capital would otherwise permit. When you trade forex CFDs with crestlineedge, you can use leverage as high as 1:30; meaning you only need to provide margin to cover 3.33% of the position’s value.</p>
 
 <p style="text-align: center;"><img src="images/USDJPY-info2.png" class="fr-fic fr-dib" data-result="success"></p></div>
 
@@ -334,7 +334,7 @@ profits.</span></p>
             <div>
                                                 <div class="simple-block__subtitle" data-aos="fade-left"><p>Costs To Trade USD/JPY</p></div>
                 
-                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>There are different costs involved when trading CFDs with swiftedgeoption. There are three primary factors which influence how much you pay for your transactions; they are:</p></div>
+                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>There are different costs involved when trading CFDs with crestlineedge. There are three primary factors which influence how much you pay for your transactions; they are:</p></div>
 
                                 <ul class="simple-block__list">
                                         <li class="simple-block__list-item style2" data-aos="fade-left" data-aos-delay="450">
@@ -430,7 +430,7 @@ profits.</span></p>
 <p style="font-weight:800;color:#aa8a5c;">Popular Currency Pairs</p></div>
                 <div class="card-image__title title" data-aos="fade-up" data-aos-delay="200"></div>
                 -->
-                <div class="card-image__text" data-aos="fade-up" data-aos-delay="300"><p>swiftedgeoption offers the world’s most liquid currency pairs on two incredible trading platforms.</p></div>
+                <div class="card-image__text" data-aos="fade-up" data-aos-delay="300"><p>crestlineedge offers the world’s most liquid currency pairs on two incredible trading platforms.</p></div>
 
                 
                                 <div class="combined-links">

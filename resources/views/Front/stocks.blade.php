@@ -14,8 +14,8 @@ style=""
                 <div class="simple-banner__content">
             <div class="simple-banner__content-wrap">
                 <div class="simple-banner__title" data-aos="fade-up"><h1>Access the Stock Market
-	<br>with swiftedgeoption</h1></div>
-                                <div class="simple-banner__subtitle" data-aos="fade-up" data-aos-delay="200"><p>On the swiftedgeoption Metatrader 5 platform,
+	<br>with crestlineedge</h1></div>
+                                <div class="simple-banner__subtitle" data-aos="fade-up" data-aos-delay="200"><p>On the crestlineedge Metatrader 5 platform,
 	<br>you can access exchange-traded
 	<br>products from stock markets
 	<br>worldwide.</p></div>
@@ -83,16 +83,16 @@ style=""
             <div id="" class="text-center-block-big style1" style="background-image: url(images/stock-back-min.jpg)">
     <div class="container">
                 <div class="text-center-block-big__title title title_center" data-aos="fade-up"><p>Get Your Piece <span style="font-weight:800;color:#cbac63;">Of The Action&nbsp;</span></p></div>
-                        <div class="text-center-block-big__subtitle" data-aos="fade-up" data-aos-delay="100"><p>Invest in the world’s most influential companies with swiftedgeoption</p></div>
-                <div class="text-center-block-big__text" data-aos="fade-up" data-aos-delay="200"><p>&nbsp;A swiftedgeoption trading account is your gateway to a vast global network of financial
-	<br>markets. No matter where you are if you have a swiftedgeoption MT5 account you can access
+                        <div class="text-center-block-big__subtitle" data-aos="fade-up" data-aos-delay="100"><p>Invest in the world’s most influential companies with crestlineedge</p></div>
+                <div class="text-center-block-big__text" data-aos="fade-up" data-aos-delay="200"><p>&nbsp;A crestlineedge trading account is your gateway to a vast global network of financial
+	<br>markets. No matter where you are if you have a crestlineedge MT5 account you can access
 	<br>markets in your time zone and across the world.&nbsp;</p>
 
 <p>
 	<br>
 </p>
 
-<p style="text-align: center;"><strong>Trade more than 600 stocks with swiftedgeoption</strong></p></div>
+<p style="text-align: center;"><strong>Trade more than 600 stocks with crestlineedge</strong></p></div>
 
                 <br /><br />
         <div data-aos="fade-up" data-aos-delay="400">
@@ -111,9 +111,9 @@ style=""
     <div class="container">
         <div class="offer__block" data-aos="fade-up">
             <div class="offer__block-top">
-                <div class="offer__title title title_center"><p>Why Trade Stocks <strong style="color: #aa8a5c;">with swiftedgeoption?</strong></p></div>
+                <div class="offer__title title title_center"><p>Why Trade Stocks <strong style="color: #aa8a5c;">with crestlineedge?</strong></p></div>
                 <div class="offer__subtitle text"></div>
-                <div class="offer__text text"><p>As a retail broker, swiftedgeoption focuses on providing the best online trading experience to traders, investors and speculators. Most stockbrokers are part of larger investments firms or banks and cater to thousands of ultra-wealthy clients and overlook what’s important to the average investor. At swiftedgeoption, we’re committed to delivering a premium stock trading experience to anyone, regardless of your account size. We offer reliable trading platforms, reasonable fees, transparent pricing and outstanding customer support.</p></div>
+                <div class="offer__text text"><p>As a retail broker, crestlineedge focuses on providing the best online trading experience to traders, investors and speculators. Most stockbrokers are part of larger investments firms or banks and cater to thousands of ultra-wealthy clients and overlook what’s important to the average investor. At crestlineedge, we’re committed to delivering a premium stock trading experience to anyone, regardless of your account size. We offer reliable trading platforms, reasonable fees, transparent pricing and outstanding customer support.</p></div>
 
                 <div class="offer__list">
                                         <div class="offer__list-title"></div>
@@ -147,7 +147,7 @@ style=""
                                                 <div class="offer__enumeration-item">
                             <div class="offer__enumeration-icon"></div>
                             <div class="offer__enumeration-title">Hedge your positions</div>
-                            <div class="offer__enumeration-text">with a swiftedgeoption CFD trading account</div>
+                            <div class="offer__enumeration-text">with a crestlineedge CFD trading account</div>
                         </div>
                                                 <div class="offer__enumeration-item">
                             <div class="offer__enumeration-icon"></div>
@@ -156,7 +156,7 @@ style=""
                         </div>
                                             </div>
                                     </div>
-                                <div class="offer__bottom-text"><p><a href="#" style="color: #aa8a5c;"><strong>Learn more about stock trading with swiftedgeoption</strong></a></p></div>
+                                <div class="offer__bottom-text"><p><a href="#" style="color: #aa8a5c;"><strong>Learn more about stock trading with crestlineedge</strong></a></p></div>
                             </div>
 
             <div class="offer__block-bottom">
@@ -177,8 +177,8 @@ style=""
     <div class="container">
         <div class="simple-text__title title title_center" data-aos="fade-up"><p>Enjoy A Complete <span style="color: #aa8a5c;">Trading </span></p>
 
-<p style="color: #aa8a5c;">Experience with swiftedgeoption</p></div>        <div class="simple-text__subtitle" data-aos="fade-up"><p>Access thousands of stocks, across dozens of markets</p></div>
-        <div class="simple-text__text text" data-aos="fade-up"><p>swiftedgeoption can plug you into the world’s most active stock markets, allowing you to trade equities day and night. As one exchange closes, another opens so you can search for opportunities at any time of the day.</p></div>
+<p style="color: #aa8a5c;">Experience with crestlineedge</p></div>        <div class="simple-text__subtitle" data-aos="fade-up"><p>Access thousands of stocks, across dozens of markets</p></div>
+        <div class="simple-text__text text" data-aos="fade-up"><p>crestlineedge can plug you into the world’s most active stock markets, allowing you to trade equities day and night. As one exchange closes, another opens so you can search for opportunities at any time of the day.</p></div>
 
             <ul class="simple-text__list">
                                 <li class="simple-text__list-item">
@@ -216,7 +216,7 @@ The Markets You Know Best" data-aos="fade-right">
 
 <p><span style="font-weight:800;color:#aa8a5c;">The Markets You Know Best</span></p></div>
                                 
-                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>While you’re trading stocks, don’t worry about losing sight of what’s happening in other markets, with a couple of clicks, you can switch between your stock trading account and CFD trading account. Stay on top of correlations between different asset classes and instruments. At swiftedgeoption, we offer hundreds of other trading instruments as CFDs, such as forex, stock market indices, precious metals, commodities, and more.</p></div>
+                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>While you’re trading stocks, don’t worry about losing sight of what’s happening in other markets, with a couple of clicks, you can switch between your stock trading account and CFD trading account. Stay on top of correlations between different asset classes and instruments. At crestlineedge, we offer hundreds of other trading instruments as CFDs, such as forex, stock market indices, precious metals, commodities, and more.</p></div>
 
                 
                 
@@ -235,7 +235,7 @@ The Markets You Know Best" data-aos="fade-right">
             <div id="" class="text-center-block-big style1" style="background-image: url(images/comprehensive-bg-min.jpg)">
     <div class="container">
                 <div class="text-center-block-big__title title title_center" data-aos="fade-up"><p><span style="font-weight:800;color:#cbac63;">A Comprehensive&nbsp;</span> Trading Platform</p></div>
-                        <div class="text-center-block-big__text" data-aos="fade-up" data-aos-delay="200"><p>with swiftedgeoption, you can start trading stocks from the tried and tested MetaTrader 5 platform, designed explicitly to provide access to exchange-traded products. MT5 is used by hundreds of thousands of traders worldwide. If you’re new to investing and trading online, you’ll be happy to discover how easy it is to navigate and operate this powerful trading platform.</p></div>
+                        <div class="text-center-block-big__text" data-aos="fade-up" data-aos-delay="200"><p>with crestlineedge, you can start trading stocks from the tried and tested MetaTrader 5 platform, designed explicitly to provide access to exchange-traded products. MT5 is used by hundreds of thousands of traders worldwide. If you’re new to investing and trading online, you’ll be happy to discover how easy it is to navigate and operate this powerful trading platform.</p></div>
 
                 <br /><br />
         <div data-aos="fade-up" data-aos-delay="400">

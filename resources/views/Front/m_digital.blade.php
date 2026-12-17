@@ -11,14 +11,14 @@ style=""
     <div class="container">
                 <div class="simple-banner__content">
             <div class="simple-banner__content-wrap">
-                <div class="simple-banner__title" data-aos="fade-up"><h1>Trade Indices with swiftedgeoption</h1></div>
-                                <div class="simple-banner__subtitle" data-aos="fade-up" data-aos-delay="200"><p>Get exposure to the global stock market by trading the DOW30, NASDAQ100, FTSE100, DAX30 and other major indices with swiftedgeoption.</p></div>
+                <div class="simple-banner__title" data-aos="fade-up"><h1>Trade Indices with crestlineedge</h1></div>
+                                <div class="simple-banner__subtitle" data-aos="fade-up" data-aos-delay="200"><p>Get exposure to the global stock market by trading the DOW30, NASDAQ100, FTSE100, DAX30 and other major indices with crestlineedge.</p></div>
                 
                 <div class="simple-banner__desktop">
-                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p>with swiftedgeoption, you can trade the <strong>most
+                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p>with crestlineedge, you can trade the <strong>most
 popular global indices </strong>as CFDs via a convenient online trading platform.</p>
 
-<p><strong>Start trading precious metals with swiftedgeoption</strong></p></div>
+<p><strong>Start trading precious metals with crestlineedge</strong></p></div>
 
                     
                     
@@ -52,10 +52,10 @@ popular global indices </strong>as CFDs via a convenient online trading platform
                 
         <div class="simple-banner__content simple-banner__mobile">
             <div class="simple-banner__content-wrap">
-                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p>with swiftedgeoption, you can trade the <strong>most
+                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p>with crestlineedge, you can trade the <strong>most
 popular global indices </strong>as CFDs via a convenient online trading platform.</p>
 
-<p><strong>Start trading precious metals with swiftedgeoption</strong></p></div>
+<p><strong>Start trading precious metals with crestlineedge</strong></p></div>
 
                             <!---->
                                 <div class="simple-banner__combined-links">
@@ -84,7 +84,7 @@ popular global indices </strong>as CFDs via a convenient online trading platform
     <div class="container">
                 <div class="text-center-block-big__title title title_center" data-aos="fade-up"><p>Why <span style="font-weight:800;color:#cbac63;">Trade Indices?</span></p></div>
                         <div class="text-center-block-big__subtitle" data-aos="fade-up" data-aos-delay="100"><p>A stock market index is both a benchmarking tool and a financial instrument that derives its value from a collection of underlying stocks.</p></div>
-                <div class="text-center-block-big__text" data-aos="fade-up" data-aos-delay="200"><p>The companies which form an index are selected based on various criteria, such as market capitalisation, average daily trading volume and are categorised based on region, industry, and the exchange where shares are traded. How the value of an index is calculated varies depending on the rules set by the index creator. For example, the S&amp;P500 Index<span lang="en-US">,&nbsp;</span>was created by Standard and Poor’s measures the performance of 505 companies. The constituents<span lang="en-US">&nbsp;</span>are selected by a committee and are listed on exchanges in the U.S. The price of an index reflects the performance of an industry or an entire stock market. Indices are also tradable instruments offered by derivative brokers like swiftedgeoption.</p></div>
+                <div class="text-center-block-big__text" data-aos="fade-up" data-aos-delay="200"><p>The companies which form an index are selected based on various criteria, such as market capitalisation, average daily trading volume and are categorised based on region, industry, and the exchange where shares are traded. How the value of an index is calculated varies depending on the rules set by the index creator. For example, the S&amp;P500 Index<span lang="en-US">,&nbsp;</span>was created by Standard and Poor’s measures the performance of 505 companies. The constituents<span lang="en-US">&nbsp;</span>are selected by a committee and are listed on exchanges in the U.S. The price of an index reflects the performance of an industry or an entire stock market. Indices are also tradable instruments offered by derivative brokers like crestlineedge.</p></div>
 
             </div>
 </div>        
@@ -186,14 +186,14 @@ the world.</span></p>
                                         <li class="simple-block__list-item style3" data-aos="fade-left" data-aos-delay="750">
                         <div class="simple-block__list-caption"><p>Low spreads &amp; commission</p>
 </div>
-                                                <div class="simple-block__list-text"><p>Take advantage of low-cost access to global stock markets thanks to tight spreads and low commissions when you trade precious metals with swiftedgeoption.</p>
+                                                <div class="simple-block__list-text"><p>Take advantage of low-cost access to global stock markets thanks to tight spreads and low commissions when you trade precious metals with crestlineedge.</p>
 </div>
                         
                                             </li>
                                         <li class="simple-block__list-item style3" data-aos="fade-left" data-aos-delay="900">
                         <div class="simple-block__list-caption"><p>The best support and guidance</p>
 </div>
-                                                <div class="simple-block__list-text"><p>Every swiftedgeoption customer receives the same premium support from our specialists. Some accounts qualify for relationship managers and mentorship.</p>
+                                                <div class="simple-block__list-text"><p>Every crestlineedge customer receives the same premium support from our specialists. Some accounts qualify for relationship managers and mentorship.</p>
 </div>
                         
                                             </li>
@@ -214,7 +214,7 @@ the world.</span></p>
 
     <div class="container">
                 <div class="tariffs__title title title_center" data-aos="fade-up"><p>Trading <span style="font-weight:800;color:#aa8a5c;">Accounts</span></p></div>
-                                <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>Choose the right trading account to match your investment goals. Whether you’re a day-trader looking to profit from short term price movements or a position trader, looking to benefit from the long-term appreciation or depreciation of global indices, swiftedgeoption has a suitable account for you.</p>
+                                <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>Choose the right trading account to match your investment goals. Whether you’re a day-trader looking to profit from short term price movements or a position trader, looking to benefit from the long-term appreciation or depreciation of global indices, crestlineedge has a suitable account for you.</p>
 
 <p><strong>Here are the four most popular trading
 accounts for index CFD traders</strong></p></div>
@@ -223,7 +223,7 @@ accounts for index CFD traders</strong></p></div>
         
                 <div class="tariffs__list">
                                     <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#B14421;">BRONZE</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#B14421;">BRONZE</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariff__silver.jpg)"></div>
@@ -248,7 +248,7 @@ accounts for index CFD traders</strong></p></div>
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#aaabad;">PREMIUM</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#aaabad;">PREMIUM</strong></p>
 </div>
                 <div class="tariffs__item-content style2">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariffs-premium-2.png)"></div>
@@ -273,7 +273,7 @@ accounts for index CFD traders</strong></p></div>
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#D8B177;">GOLD</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#D8B177;">GOLD</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/gold.jpg)"></div>
@@ -298,7 +298,7 @@ accounts for index CFD traders</strong></p></div>
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong>SILVER</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong>SILVER</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariff__bronze.jpg)"></div>
@@ -335,13 +335,13 @@ accounts for index CFD traders</strong></p></div>
 
 <p>If you can’t find the right trading account, don’t worry. We’ve got more options waiting for you.</p>
 
-<p><span style="color:#aa8a5c;"><strong>View all swiftedgeoption trading accounts</strong></span></p></div>
+<p><span style="color:#aa8a5c;"><strong>View all crestlineedge trading accounts</strong></span></p></div>
     </div>
 </div>        
             <div id="how-open-trading-account" class="numeral-links style2" style="background-image: url(images/open-account-indices-min.jpg)">
     <div class="container">
                 <div class="numeral-links__title title title_center"  data-aos="fade-up"><p><span style="font-weight:800;color:#aa8a5c;">How To Open</span> A Trading Account?</p></div>
-                        <div class="numeral-links__text"  data-aos="fade-up"><p>Open your swiftedgeoption trading account in <strong>four simple steps.</strong></p></div>
+                        <div class="numeral-links__text"  data-aos="fade-up"><p>Open your crestlineedge trading account in <strong>four simple steps.</strong></p></div>
         
                 <div class="numeral-links__link" data-aos="fade-up" data-aos-delay="200">
             <a href="register"  class="btn btn-orange btn-little">Sign up</a>
@@ -376,7 +376,7 @@ accounts for index CFD traders</strong></p></div>
                     <div class="numeral-links__item-number">03</div>
                     <div class="numeral-links__item-content">
                         <div class="numeral-links__item-title">Choose</div>
-                        <div class="numeral-links__item-subtitle">Once your swiftedgeoption trading account is verified, it’s time to choose your trading platform and your preferred trading account. </div>
+                        <div class="numeral-links__item-subtitle">Once your crestlineedge trading account is verified, it’s time to choose your trading platform and your preferred trading account. </div>
                     </div>
                 </a>
             </li>
@@ -416,13 +416,13 @@ accounts for index CFD traders</strong></p></div>
 
     <div class="container">
                 <div class="tariffs__title title title_center" data-aos="fade-up"><p>Trade <span style="font-weight:800;color:#cbac63;">Indices Online</span></p></div>
-                        <div class="tariffs__subtitle" data-aos="fade-up" data-aos-delay="100"><p><span lang="en-US">swiftedgeoption offers two premium online trading platforms
+                        <div class="tariffs__subtitle" data-aos="fade-up" data-aos-delay="100"><p><span lang="en-US">crestlineedge offers two premium online trading platforms
 to analyse and trade the world’s most active indices. Detailed
 charts show years of historic price information for all available,
 including S&amp;P500, FTSE100, NIKKEI, DAX30, and NASDAQ100.</span></p></div>
                         <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p><span lang="en-US">We offer MetaTrader 4, the world’s most popular
 and advanced trading platform with endless capabilities. Our very own
-swiftedgeoption trading platform, which is ideal for beginners looking for a
+crestlineedge trading platform, which is ideal for beginners looking for a
 modern trading interface.</span></p></div>
         
         
@@ -460,7 +460,7 @@ modern trading interface.</span></p></div>
             </div>
 
                                     <div class="tariffs__equal-list-item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__equal-list-title"><p>swiftedgeoption Trader</p>
+                <div class="tariffs__equal-list-title"><p>crestlineedge Trader</p>
 </div>
                 <div class="tariffs__equal-list-content style2">
                     <ul>
@@ -541,7 +541,7 @@ modern trading interface.</span></p></div>
         <div class="simple-block__content">
             <div>
                                 
-                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>Trade the most popular stock market indices with swiftedgeoption.</p></div>
+                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>Trade the most popular stock market indices with crestlineedge.</p></div>
 
                                 <ul class="simple-block__list">
                                         <li class="simple-block__list-item style3" data-aos="fade-left" data-aos-delay="450">
@@ -622,9 +622,9 @@ modern trading interface.</span></p></div>
                 <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p><span lang="en-US">If you want to trade the NASDAQ100 or the FTSE100,
 then you’ve come to the right place. However, suppose you’re
 interested in diving deeper into the world of equities and investing.
-In that case, you might be pleased to know that swiftedgeoption also offers
+In that case, you might be pleased to know that crestlineedge also offers
 the ability to trade the shares of hundreds of publicly listed
-companies from around the world. with swiftedgeoption you can trade stocks
+companies from around the world. with crestlineedge you can trade stocks
 listed on the NYSE, NASDAQ, LSE and more.</span></p>
 
 <p><span class="simple-block__subtitle" style="color: rgb(110, 35, 10);">The home of investing</span></p>

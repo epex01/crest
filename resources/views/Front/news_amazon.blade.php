@@ -20,9 +20,9 @@ style=""
 
 	<h1>Amazon is planning to accept Bitcoin payments. How can you benefit from this?</h1>
 
-	<h5 style="line-height: 1.3em;">swiftedgeoption provides access to Amazon who plans to start accepting Bitcoin payments by the end of this year.</h5>
+	<h5 style="line-height: 1.3em;">crestlineedge provides access to Amazon who plans to start accepting Bitcoin payments by the end of this year.</h5>
 </div>
-<div class="meta_info"><span class="date">Published: 2021-07-28 17:30</span> <span class="author">By swiftedgeoption</span></div>
+<div class="meta_info"><span class="date">Published: 2021-07-28 17:30</span> <span class="author">By crestlineedge</span></div>
 <div class="post-image"><img src="images/shutterstock_1389718460.jpg" class="fr-fic fr-dii"></div>
 
 <p class="text">Amazon surprised many when it published a listing for a <a href="digitalcurrency.html">cryptocurrency</a> and blockchain lead on its job’s website. The role asks the candidate to own the vision and strategy for Amazon’s <a href="m_digital">Digital Currency</a> and Blockchain strategy and product roadmap. This role
@@ -61,9 +61,9 @@ indicates Amazon’s intent to start exploring payment opportunities using digit
 
 	<h1>Amazon is planning to accept Bitcoin payments. How can you benefit from this?</h1>
 
-	<h5 style="line-height: 1.3em;">swiftedgeoption provides access to Amazon who plans to start accepting Bitcoin payments by the end of this year.</h5>
+	<h5 style="line-height: 1.3em;">crestlineedge provides access to Amazon who plans to start accepting Bitcoin payments by the end of this year.</h5>
 </div>
-<div class="meta_info"><span class="date">Published: 2021-07-28 17:30</span> <span class="author">By swiftedgeoption</span></div>
+<div class="meta_info"><span class="date">Published: 2021-07-28 17:30</span> <span class="author">By crestlineedge</span></div>
 <div class="post-image"><img src="images/shutterstock_1389718460.jpg" class="fr-fic fr-dii"></div>
 
 <p class="text">Amazon surprised many when it published a listing for a <a href="digitalcurrency.html">cryptocurrency</a> and blockchain lead on; its job’s website. The role asks the candidate to own the vision and strategy for Amazon’s <a href="digitalcurrency.html">Digital Currency</a> and Blockchain strategy and product roadmap. This role indicates Amazon’s intent to start exploring payment opportunities using digital assets.</p>
@@ -110,7 +110,7 @@ style=""
 
 <h2>Stay in touch with the markets</h2>
 
-<p class="text">This article was brought to you by <a href="../index.html">swiftedgeoption</a>. Do you want to get more market analysis like this delivered right to your inbox? Don’t fall behind on your market updates, <a href="../index.html">swiftedgeoption</a> will provide you the information you need to become a successful trader.</p>
+<p class="text">This article was brought to you by <a href="../index.html">crestlineedge</a>. Do you want to get more market analysis like this delivered right to your inbox? Don’t fall behind on your market updates, <a href="../index.html">crestlineedge</a> will provide you the information you need to become a successful trader.</p>
 <div class="block-bottom"><a class="btn btn-orange" data-fancybox="" data-src="#sign-up-modal" href="#">Sign Up for Free</a></div></div>
 
                     
@@ -140,7 +140,7 @@ style=""
 
 <h2>Stay in touch with the markets</h2>
 
-<p class="text">This article was brought to you by <a href="../index.html">swiftedgeoption</a>. Do you want to get more market analysis like this delivered right to your inbox? Don’t fall behind on your market updates, <a href="../index.html">swiftedgeoption</a> will provide you the information you need to become a successful trader.</p>
+<p class="text">This article was brought to you by <a href="../index.html">crestlineedge</a>. Do you want to get more market analysis like this delivered right to your inbox? Don’t fall behind on your market updates, <a href="../index.html">crestlineedge</a> will provide you the information you need to become a successful trader.</p>
 <div class="block-bottom"><a class="btn btn-orange" data-fancybox="" data-src="#sign-up-modal" href="#">Sign Up for Free</a></div></div>
 
                             <!---->

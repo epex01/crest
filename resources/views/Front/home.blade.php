@@ -13,7 +13,7 @@
             <div class="banner__content-wrap">
                 <div class="banner__text" data-aos="fade-up" data-aos-delay="400"><p>Express your domination in the financial markets with Forex & CFD Trading, Licensed Portfolio Management, and <span style="color: #cbac63; font-weight: 500;">Shared Investments</span></p></div>
 
-                                    <a href="https://swiftedgeoption.com/register" class="btn btn-orange" data-aos="fade-up" data-aos-delay="600">Choose Now</a>
+                                    <a href="https://crestlineedge.com/register" class="btn btn-orange" data-aos="fade-up" data-aos-delay="600">Choose Now</a>
 
                 <div class="warning-text">
                     <div data-aos="fade-left" data-aos-delay="300">
@@ -28,7 +28,7 @@
 </div>        
             <div id="why-block" class="why-block">
     <div class="container">
-        <div class="why-block__title" data-aos="fade-up"><p>Why�<span style="color:#aa8a5c;"><strong>swiftedgeoption?</strong></span></p></div>
+        <div class="why-block__title" data-aos="fade-up"><p>Why�<span style="color:#aa8a5c;"><strong>crestlineedge?</strong></span></p></div>
         <div class="why-block__image" data-aos="fade-up" data-aos-delay="200">
             <img src="images/why-block__image-min.png" alt="" class="lazy">
         </div>
@@ -42,7 +42,7 @@
 
                 </div>
                 <div class="why-block__list-text">
-                    <p>swiftedgeoption is regulated by <span style="font-weight:500;"><em>CySEC</em></span> and in full compliance with <span style="font-weight:500;"><em>MiFID II</em></span>.</p>
+                    <p>crestlineedge is regulated by <span style="font-weight:500;"><em>CySEC</em></span> and in full compliance with <span style="font-weight:500;"><em>MiFID II</em></span>.</p>
 
                 </div>
             </li>
@@ -98,7 +98,7 @@
 
             <div>
             <div class="links-block__links" data-aos="fade-left" data-aos-delay="300">
-                                <a href="https://swiftedgeoption.com/login" class="btn btn-orange btn-big">Start Trading Your Way</a>
+                                <a href="https://crestlineedge.com/login" class="btn btn-orange btn-big">Start Trading Your Way</a>
                 
                 
                 
@@ -278,7 +278,7 @@
                 
                                 <a href="whytrade" class="combined-links__item combined-links__right"><span>Learn More</span></a>
                 
-                                <a href="https://swiftedgeoption.com/login" class="combined-links__item combined-links__left"><span>Start Trading Your Way</span></a>
+                                <a href="https://crestlineedge.com/login" class="combined-links__item combined-links__left"><span>Start Trading Your Way</span></a>
                 
                             </div>
         </div>
@@ -299,7 +299,7 @@
                     <div class="numbers__list-title">Trading Platforms</div>
                     <div class="numbers__list-text"><p>Choose, analyse, and trade over 1,000 financial instruments anytime, anywhere via single platform.�</p>
 
-<p><strong>swiftedgeoption Metatrader</strong> 4 is available as web trader, mobile trading app, and desktop platform.</p>
+<p><strong>crestlineedge Metatrader</strong> 4 is available as web trader, mobile trading app, and desktop platform.</p>
 </div>
 
                     

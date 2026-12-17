@@ -136,7 +136,7 @@ specific financial market or security.</span></p></div>
 
 <p>Besides price information, other attributes can provide valuable information about the past and potentially future behaviour of a financial market. Technical analysis indicators can show information about changes in trading volume and how quickly prices have moved over a period of time.</p>
 
-<p>Traders have dozens of technical analysis indicators at their disposal. The popular MetaTrader 4 platform has 30 technical analysis indicators, and the swiftedgeoptiontrading platform offers 48 indicators.</p>
+<p>Traders have dozens of technical analysis indicators at their disposal. The popular MetaTrader 4 platform has 30 technical analysis indicators, and the crestlineedgetrading platform offers 48 indicators.</p>
 
 <p>Successful forex traders have a carefully curated toolbox of preferred technical indicators and tools. Indicators can be used to confirm the direction of a trend, indicate when a trend might stop, start and change direction.</p>
 </div>
@@ -441,7 +441,7 @@ to a ratio of 1:4 risk-to-reward.</strong></span></p></div>
             <div>
                                 <div class="simple-block__title title " data-aos="fade-left"><p>Trading <span style="font-weight:800;color:#aa8a5c;">Portfolio</span></p></div>
                                 
-                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>Most online trading brokers (swiftedgeoptionincluded), offer dozens of currency pairs and hundreds of other financial instruments. Different instruments behave differently depending on the time of day, the week, or the season. Each instrument can have distinctive characteristics too.&nbsp;</p>
+                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>Most online trading brokers (crestlineedgeincluded), offer dozens of currency pairs and hundreds of other financial instruments. Different instruments behave differently depending on the time of day, the week, or the season. Each instrument can have distinctive characteristics too.&nbsp;</p>
 
 <p>For example, the characteristics of a stock market index like the S&amp;P500 could keep trending up indefinitely. A currency pair like EUR/USD is likely to trade within a certain range unless some catastrophic macroeconomic situation destabilised either the euro or the dollar.</p>
 

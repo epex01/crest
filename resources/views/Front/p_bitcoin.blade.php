@@ -12,10 +12,10 @@ style=""
                 <div class="simple-banner__content">
             <div class="simple-banner__content-wrap">
                 <div class="simple-banner__title" data-aos="fade-up"><h1>Trade Bitcoin</h1></div>
-                                <div class="simple-banner__subtitle" data-aos="fade-up" data-aos-delay="200"><p>Trade Bitcoin CFDs with swiftedgeoption</p></div>
+                                <div class="simple-banner__subtitle" data-aos="fade-up" data-aos-delay="200"><p>Trade Bitcoin CFDs with crestlineedge</p></div>
                 
                 <div class="simple-banner__desktop">
-                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p>When you open a CFD trading account with swiftedgeoption, you can trade the world’s most popular Digital assets, including the legendary Bitcoin.</p></div>
+                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p>When you open a CFD trading account with crestlineedge, you can trade the world’s most popular Digital assets, including the legendary Bitcoin.</p></div>
 
                     
                     
@@ -49,7 +49,7 @@ style=""
                 
         <div class="simple-banner__content simple-banner__mobile">
             <div class="simple-banner__content-wrap">
-                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p>When you open a CFD trading account with swiftedgeoption, you can trade the world’s most popular Digital assets, including the legendary Bitcoin.</p></div>
+                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p>When you open a CFD trading account with crestlineedge, you can trade the world’s most popular Digital assets, including the legendary Bitcoin.</p></div>
 
                             <!---->
                                 <div class="simple-banner__combined-links">
@@ -163,7 +163,7 @@ style=""
                                 <a href="register" class="combined-links__item combined-links__right"> Open CFD Account</a>
                 
                 
-                                <a  href="register" class="combined-links__item combined-links__left">Discover Bitcoin trading opportunities with swiftedgeoption</a>
+                                <a  href="register" class="combined-links__item combined-links__left">Discover Bitcoin trading opportunities with crestlineedge</a>
                 
                             </div>
         </div>
@@ -181,11 +181,11 @@ style=""
                                 <div class="simple-text-block__top-title title" data-aos="fade-up"><p>BTC/USD <span style="font-weight:800;color:#aa8a5c;">CFD Specifications</span></p></div>
                 
                 <div class="simple-text-block__text text" data-aos="fade-up" data-aos-delay="100">
-                    <p>At swiftedgeoption, we offer two BTC/USD CFD instruments. One is a standard contract, and the other is a mini contract. When you trade BTC/USD, the base asset is Bitcoin, and the quote asset is US dollars. The standard contract size, often referred to as the Lot size is one BTC; therefore, the smallest order size you can enter is 0.01 BTC. For some traders, that’s too much exposure; therefore, we offer a BTC/USD mini contract. The contract size is 0.01 BTC; hence a micro-Lot is 0.0001 BTC.</p>
+                    <p>At crestlineedge, we offer two BTC/USD CFD instruments. One is a standard contract, and the other is a mini contract. When you trade BTC/USD, the base asset is Bitcoin, and the quote asset is US dollars. The standard contract size, often referred to as the Lot size is one BTC; therefore, the smallest order size you can enter is 0.01 BTC. For some traders, that’s too much exposure; therefore, we offer a BTC/USD mini contract. The contract size is 0.01 BTC; hence a micro-Lot is 0.0001 BTC.</p>
 
 <p>BTC/USD is quoted with two decimal places. The second digit is known as the Pip. The value of a Pip depends on the size of the contract. If you open a position for 1 Lot of BTC/USD, the Pip value will be $10, whereas if you open a position for 1 Lot of BTC/USD mini, the Pip value would be $0.10.</p>
 
-<p>One of the benefits of CFD trading is you can trade with leverage to reduce how much capital needed to open a trade. swiftedgeoption offers up to 1:2 leverage for trading BTC/USD, which means you only need to provide a 50% margin to open a position.</p>
+<p>One of the benefits of CFD trading is you can trade with leverage to reduce how much capital needed to open a trade. crestlineedge offers up to 1:2 leverage for trading BTC/USD, which means you only need to provide a 50% margin to open a position.</p>
                 </div>
             </div>
             <div class="simple-text-block__content-col">
@@ -330,7 +330,7 @@ style=""
 	<br>
 </p>
 
-<p>With leverage, you’re able to open larger positions than your capital would otherwise permit. When you trade Digital Currency CFDs with swiftedgeoption, you’re able to access leverage as high as 1:2; it means you only need to provide the margin to cover 50% of the position’s value.</p>
+<p>With leverage, you’re able to open larger positions than your capital would otherwise permit. When you trade Digital Currency CFDs with crestlineedge, you’re able to access leverage as high as 1:2; it means you only need to provide the margin to cover 50% of the position’s value.</p>
 
 <p>
 	<br>
@@ -368,7 +368,7 @@ style=""
             <div>
                                                 <div class="simple-block__subtitle" data-aos="fade-left"><p>Costs to trade BTC/USD</p></div>
                 
-                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>There are different costs involved when trading CFDs with swiftedgeoption. There are three primary factors which influence how much you pay for your transactions; they are:</p></div>
+                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>There are different costs involved when trading CFDs with crestlineedge. There are three primary factors which influence how much you pay for your transactions; they are:</p></div>
 
                                 <ul class="simple-block__list">
                                         <li class="simple-block__list-item style2" data-aos="fade-left" data-aos-delay="450">
@@ -466,13 +466,13 @@ style=""
     <div class="container">
         <div class="card-image__content">
             <div class="card-image__block">
-                <div class="card-image__subtitle" data-aos="fade-up" data-aos-delay="100"><p>Digital Assets with swiftedgeoption</p></div>
+                <div class="card-image__subtitle" data-aos="fade-up" data-aos-delay="100"><p>Digital Assets with crestlineedge</p></div>
                 <div class="card-image__title title " data-aos="fade-up" data-aos-delay="200"><p>Discover the world of</p></div>
 
                 <!--                <div class="card-image__title" data-aos="fade-up" data-aos-delay="200"><p>Discover the world of</p></div>
-                <div class="card-image__subtitle title" data-aos="fade-up" data-aos-delay="100"><p>Digital Assets with swiftedgeoption</p></div>
+                <div class="card-image__subtitle title" data-aos="fade-up" data-aos-delay="100"><p>Digital Assets with crestlineedge</p></div>
                 -->
-                <div class="card-image__text" data-aos="fade-up" data-aos-delay="300"><p>Trade dozens of Digital Currencies in a professional and regulated trading environment by opening a CFD trading account with swiftedgeoption.</p></div>
+                <div class="card-image__text" data-aos="fade-up" data-aos-delay="300"><p>Trade dozens of Digital Currencies in a professional and regulated trading environment by opening a CFD trading account with crestlineedge.</p></div>
 
                 
                                 <div class="combined-links">

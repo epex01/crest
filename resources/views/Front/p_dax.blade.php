@@ -12,12 +12,12 @@ style=""
                 <div class="simple-banner__content">
             <div class="simple-banner__content-wrap">
                 <div class="simple-banner__title" data-aos="fade-up"><h1>Trade DAX</h1></div>
-                                <div class="simple-banner__subtitle" data-aos="fade-up" data-aos-delay="200"><p><span lang="en-US">When you open a CFD trading account with swiftedgeoption,
+                                <div class="simple-banner__subtitle" data-aos="fade-up" data-aos-delay="200"><p><span lang="en-US">When you open a CFD trading account with crestlineedge,
 you can trade the world’s most popular financial markets, including
 the renowned DAX index, a benchmark of the German stock market.</span></p></div>
                 
                 <div class="simple-banner__desktop">
-                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p><strong>Start trading DAX CFDs with swiftedgeoption</strong></p></div>
+                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p><strong>Start trading DAX CFDs with crestlineedge</strong></p></div>
 
                     
                     
@@ -51,7 +51,7 @@ the renowned DAX index, a benchmark of the German stock market.</span></p></div>
                 
         <div class="simple-banner__content simple-banner__mobile">
             <div class="simple-banner__content-wrap">
-                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p><strong>Start trading DAX CFDs with swiftedgeoption</strong></p></div>
+                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p><strong>Start trading DAX CFDs with crestlineedge</strong></p></div>
 
                             <!---->
                                 <div class="simple-banner__combined-links">
@@ -261,7 +261,7 @@ the renowned DAX index, a benchmark of the German stock market.</span></p></div>
                                     </ul>
                 
                 
-                                <div class="simple-block__bottom-text" data-aos="fade-up" data-aos-delay="400"><p><strong>Discover DAX CFD trading opportunities with swiftedgeoption</strong></p></div>
+                                <div class="simple-block__bottom-text" data-aos="fade-up" data-aos-delay="400"><p><strong>Discover DAX CFD trading opportunities with crestlineedge</strong></p></div>
                 
                                                                 
                                 <div class="simple-block__link simple-block__link_center" data-aos="fade-left" data-aos-delay="300">
@@ -285,11 +285,11 @@ the renowned DAX index, a benchmark of the German stock market.</span></p></div>
                                 <div class="simple-text-block__top-title title" data-aos="fade-up"><p>DAX CFD <span style="font-weight:800;color:#aa8a5c;">Specifications</span></p></div>
                 
                 <div class="simple-text-block__text text" data-aos="fade-up" data-aos-delay="100">
-                    <p>The symbol for the DAX index varies between brokers and investment firms. At swiftedgeoption, we refer to the German stock market index as DAX. Other firms may call it DE30 or GER30. The DAX is quoted against the euro. When you trade DAX CFDs, the base asset is the underlying index, and the quote asset is euros. The standard contract size, often referred to as the Lot size is one index. An important characteristic of trading with swiftedgeoption is the smallest order size you can enter is 0.01 Lots, which allows you to trade this volatile instrument with lower exposure.</p>
+                    <p>The symbol for the DAX index varies between brokers and investment firms. At crestlineedge, we refer to the German stock market index as DAX. Other firms may call it DE30 or GER30. The DAX is quoted against the euro. When you trade DAX CFDs, the base asset is the underlying index, and the quote asset is euros. The standard contract size, often referred to as the Lot size is one index. An important characteristic of trading with crestlineedge is the smallest order size you can enter is 0.01 Lots, which allows you to trade this volatile instrument with lower exposure.</p>
 
 <p>The Pip value of DAX is one euro. This means, if your order is for 2 Lots, if the price moves up or down by one Pip, the impact to your profit or loss would be €2. Similarly, if your order was for 0.5 Lots, and the price moves up or down by one Pip, the impact on your profit or loss would be €0.50.</p>
 
-<p>One of the benefits of CFD trading is you can use leverage to reduce how much capital required to open positions. swiftedgeoption offers up to 1:20 leverage for trading major stock market indices, such as the DAX; therefore, you only need to provide a 5% margin to open a position.</p>
+<p>One of the benefits of CFD trading is you can use leverage to reduce how much capital required to open positions. crestlineedge offers up to 1:20 leverage for trading major stock market indices, such as the DAX; therefore, you only need to provide a 5% margin to open a position.</p>
                 </div>
             </div>
             <div class="simple-text-block__content-col">
@@ -435,7 +435,7 @@ the renowned DAX index, a benchmark of the German stock market.</span></p></div>
 
     
     <div class="container">
-                <div class="simple-text__text text" data-aos="fade-up"><p style="text-align: center;">With leverage, you can open larger positions than your capital would otherwise permit. When you trade CFDs with swiftedgeoption, you can use leverage as high as 1:20; meaning you only need to provide margin to cover 5% of the position’s value.</p>
+                <div class="simple-text__text text" data-aos="fade-up"><p style="text-align: center;">With leverage, you can open larger positions than your capital would otherwise permit. When you trade CFDs with crestlineedge, you can use leverage as high as 1:20; meaning you only need to provide margin to cover 5% of the position’s value.</p>
 
 <p style="text-align: center;"><img src="images/dax-info2.png" style="width: auto;" class="fr-fic fr-dib" data-result="success"></p></div>
 
@@ -470,7 +470,7 @@ the renowned DAX index, a benchmark of the German stock market.</span></p></div>
             <div>
                                                 <div class="simple-block__subtitle" data-aos="fade-left"><p>Costs To Trade DAX</p></div>
                 
-                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>There are different costs associated with trading CFDs with swiftedgeoption. There are three primary factors which influence how much it costs to trade CFDs; they are:</p></div>
+                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>There are different costs associated with trading CFDs with crestlineedge. There are three primary factors which influence how much it costs to trade CFDs; they are:</p></div>
 
                                 <ul class="simple-block__list">
                                         <li class="simple-block__list-item style2" data-aos="fade-left" data-aos-delay="450">
@@ -556,7 +556,7 @@ the renowned DAX index, a benchmark of the German stock market.</span></p></div>
     <div class="container">
         <div class="card__block" style="background-image: url(images/4044078-min.png)">
             <div class="card__content">
-                                <div class="card__text" data-aos="fade-left"><p>Discover a wide range of opportunities across a variety of asset classes. See what else you can trade with swiftedgeoption.</p>
+                                <div class="card__text" data-aos="fade-left"><p>Discover a wide range of opportunities across a variety of asset classes. See what else you can trade with crestlineedge.</p>
 
 <p>
 	<br>

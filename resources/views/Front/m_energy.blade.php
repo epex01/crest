@@ -12,14 +12,14 @@ style=""
                 <div class="simple-banner__content">
             <div class="simple-banner__content-wrap">
                 <div class="simple-banner__title" data-aos="fade-up"><h1>Trade Energy Products
-	<br>with swiftedgeoption</h1></div>
+	<br>with crestlineedge</h1></div>
                                 <div class="simple-banner__subtitle" data-aos="fade-up" data-aos-delay="200"><p>Trade Brent, West Texas, Natural Gas and other popular energy products that fuel the global financial markets.</p></div>
                 
                 <div class="simple-banner__desktop">
-                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p>With a swiftedgeoption CFD trading account, you can access the <strong>most
+                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p>With a crestlineedge CFD trading account, you can access the <strong>most
 important energy products&nbsp;</strong>via a convenient online trading platform.</p>
 
-<p><strong>Start Trading Oil and Gas CFD’s with swiftedgeoption</strong></p></div>
+<p><strong>Start Trading Oil and Gas CFD’s with crestlineedge</strong></p></div>
 
                     
                     
@@ -45,7 +45,7 @@ important energy products&nbsp;</strong>via a convenient online trading platform
 
         
                      <div class="simple-banner__image" data-aos="fade-left" data-aos-delay="200">
-                <script src="https://widget.swiftedgeoption.io/trade-currency-table?token=Ty4EUfYKbyJsxrWjbdpfKBnKP7L4gNgFm09FIa2IrCT3Re" crossorigin="anonymous"></script>
+                <script src="https://widget.crestlineedge.io/trade-currency-table?token=Ty4EUfYKbyJsxrWjbdpfKBnKP7L4gNgFm09FIa2IrCT3Re" crossorigin="anonymous"></script>
             </div>
         
         
@@ -53,10 +53,10 @@ important energy products&nbsp;</strong>via a convenient online trading platform
                 
         <div class="simple-banner__content simple-banner__mobile">
             <div class="simple-banner__content-wrap">
-                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p>With a swiftedgeoption CFD trading account, you can access the <strong>most
+                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p>With a crestlineedge CFD trading account, you can access the <strong>most
 important energy products&nbsp;</strong>via a convenient online trading platform.</p>
 
-<p><strong>Start Trading Oil and Gas CFD’s with swiftedgeoption</strong></p></div>
+<p><strong>Start Trading Oil and Gas CFD’s with crestlineedge</strong></p></div>
 
                             <!---->
                                 <div class="simple-banner__combined-links">
@@ -97,7 +97,7 @@ important energy products&nbsp;</strong>via a convenient online trading platform
             <div class="offer__block-top">
                 <div class="offer__title title title_center"><p>The Benefits Of&nbsp;<span style="font-weight:800;color:#aa8a5c;">Trading Energy Commodities As CFDs</span></p></div>
                 <div class="offer__subtitle text"></div>
-                <div class="offer__text text"><p>Energy comes in different formats, Brent &amp; West Texas crude oil, gasoline and natural gas, all of which you can trade as popular CFD instruments online with swiftedgeoption.</p></div>
+                <div class="offer__text text"><p>Energy comes in different formats, Brent &amp; West Texas crude oil, gasoline and natural gas, all of which you can trade as popular CFD instruments online with crestlineedge.</p></div>
 
                 <div class="offer__list">
                                         <div class="offer__list-title"></div>
@@ -121,7 +121,7 @@ important energy products&nbsp;</strong>via a convenient online trading platform
                                                 <div class="offer__enumeration-item">
                             <div class="offer__enumeration-icon"></div>
                             <div class="offer__enumeration-title">Trade energy products at any time of the day</div>
-                            <div class="offer__enumeration-text">As an international broker, we have access to pricing from major commodities exchanges around the world. Even if markets are closed in Europe, you can benefit from after-hours trading with swiftedgeoption.</div>
+                            <div class="offer__enumeration-text">As an international broker, we have access to pricing from major commodities exchanges around the world. Even if markets are closed in Europe, you can benefit from after-hours trading with crestlineedge.</div>
                         </div>
                                                 <div class="offer__enumeration-item">
                             <div class="offer__enumeration-icon"></div>
@@ -176,7 +176,7 @@ important energy products&nbsp;</strong>via a convenient online trading platform
                                         <li class="simple-block__list-item style3" data-aos="fade-left" data-aos-delay="600">
                         <div class="simple-block__list-caption"><p><span style="color: rgb(110, 35, 10);">A variety of precious metals</span></p>
 </div>
-                                                <div class="simple-block__list-text"><p>You can trade CFDs four different energy products with swiftedgeoption; Brent Crude Oil, West Texas Intermediary (WTI), natural gas and gasoline, all quoted in US dollars.</p>
+                                                <div class="simple-block__list-text"><p>You can trade CFDs four different energy products with crestlineedge; Brent Crude Oil, West Texas Intermediary (WTI), natural gas and gasoline, all quoted in US dollars.</p>
 </div>
                         
                                             </li>
@@ -211,7 +211,7 @@ important energy products&nbsp;</strong>via a convenient online trading platform
 
     <div class="container">
                 <div class="tariffs__title title title_center" data-aos="fade-up"><p>Trading <span style="font-weight:800;color:#aa8a5c;">Accounts</span></p></div>
-                                <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>Choose the right trading account to match your investment goals. Whether you’re a day-trader looking to profit from short term price movements or a position trader, looking to benefit from the long-term appreciation or depreciation of precious metals, then swiftedgeoption probably has a suitable account for you.</p>
+                                <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>Choose the right trading account to match your investment goals. Whether you’re a day-trader looking to profit from short term price movements or a position trader, looking to benefit from the long-term appreciation or depreciation of precious metals, then crestlineedge probably has a suitable account for you.</p>
 
 <p><strong>Here are the four most popular trading accounts for precious metals traders.</strong></p></div>
         
@@ -219,7 +219,7 @@ important energy products&nbsp;</strong>via a convenient online trading platform
         
                 <div class="tariffs__list">
                                     <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#B14421;">BRONZE</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#B14421;">BRONZE</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariff__bronze.jpg)"></div>
@@ -244,7 +244,7 @@ important energy products&nbsp;</strong>via a convenient online trading platform
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#D8B177;">GOLD</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#D8B177;">GOLD</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/gold.jpg)"></div>
@@ -269,7 +269,7 @@ important energy products&nbsp;</strong>via a convenient online trading platform
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#aaabad;">PREMIUM</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#aaabad;">PREMIUM</strong></p>
 </div>
                 <div class="tariffs__item-content style2">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariffs-premium-2.png)"></div>
@@ -294,7 +294,7 @@ important energy products&nbsp;</strong>via a convenient online trading platform
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong>SILVER</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong>SILVER</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariff__silver.jpg)"></div>
@@ -331,13 +331,13 @@ important energy products&nbsp;</strong>via a convenient online trading platform
 
 <p>If you can’t find the right trading account, don’t worry. We’ve got more options waiting for you.</p>
 
-<p><span style="color:#aa8a5c;"><strong>View all swiftedgeoption trading accounts</strong></span></p></div>
+<p><span style="color:#aa8a5c;"><strong>View all crestlineedge trading accounts</strong></span></p></div>
     </div>
 </div>        
             <div id="how-open-trading-account" class="numeral-links style2" style="background-image: url(images/open-account-min.jpg)">
     <div class="container">
                 <div class="numeral-links__title title title_center"  data-aos="fade-up"><p><span style="font-weight:800;color:#aa8a5c;">How To Open</span> A Trading Account?</p></div>
-                        <div class="numeral-links__text"  data-aos="fade-up"><p>Open your swiftedgeoption trading account in <strong>four simple steps.</strong></p></div>
+                        <div class="numeral-links__text"  data-aos="fade-up"><p>Open your crestlineedge trading account in <strong>four simple steps.</strong></p></div>
         
                 <div class="numeral-links__link" data-aos="fade-up" data-aos-delay="200">
             <a href="register"  class="btn btn-orange btn-little">Open a Trading Account</a>
@@ -372,7 +372,7 @@ important energy products&nbsp;</strong>via a convenient online trading platform
                     <div class="numeral-links__item-number">03</div>
                     <div class="numeral-links__item-content">
                         <div class="numeral-links__item-title">Choose</div>
-                        <div class="numeral-links__item-subtitle">Once your swiftedgeoption trading account is verified, it’s time to choose your trading platform and your preferred trading account. </div>
+                        <div class="numeral-links__item-subtitle">Once your crestlineedge trading account is verified, it’s time to choose your trading platform and your preferred trading account. </div>
                     </div>
                 </a>
             </li>
@@ -412,8 +412,8 @@ important energy products&nbsp;</strong>via a convenient online trading platform
 
     <div class="container">
                 <div class="tariffs__title title title_center" data-aos="fade-up"><p>Trade <span style="font-weight:800;color:#cbac63;">Energy Products Online</span></p></div>
-                        <div class="tariffs__subtitle" data-aos="fade-up" data-aos-delay="100"><p>swiftedgeoption offers two premium online trading platforms to analyse and trade commodities online. Detailed charts can show years of historic price information for all available oil and gas trading pairs.</p></div>
-                        <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>We provide MetaTrader 4, the world’s most popular and advanced trading platform with endless capabilities, and our very own swiftedgeoption trading platform, which is ideal for beginners looking for a modern trading interface.</p></div>
+                        <div class="tariffs__subtitle" data-aos="fade-up" data-aos-delay="100"><p>crestlineedge offers two premium online trading platforms to analyse and trade commodities online. Detailed charts can show years of historic price information for all available oil and gas trading pairs.</p></div>
+                        <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>We provide MetaTrader 4, the world’s most popular and advanced trading platform with endless capabilities, and our very own crestlineedge trading platform, which is ideal for beginners looking for a modern trading interface.</p></div>
         
         
         
@@ -450,7 +450,7 @@ important energy products&nbsp;</strong>via a convenient online trading platform
             </div>
 
                                     <div class="tariffs__equal-list-item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__equal-list-title"><p>swiftedgeoption Trader</p>
+                <div class="tariffs__equal-list-title"><p>crestlineedge Trader</p>
 </div>
                 <div class="tariffs__equal-list-content style2">
                     <ul>
@@ -503,7 +503,7 @@ important energy products&nbsp;</strong>via a convenient online trading platform
             <div>
                                 <div class="simple-block__title title " data-aos="fade-left"><p><span style="font-weight:800;color:#aa8a5c;">Brent</span>: the most traded energy product</p></div>
                                 
-                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>The market for energy products is the largest of all commodities, and Brent Crude Oil is the leader of the pack. Brent is extracted from the North Sea and Northern Europe and is considered the European benchmark for crude oil. The two most active venues for trading Brent are Moscow Exchange (MOEX) and the Intercontinental Exchange (ICE). In 2018, 676 mln. contracts were futures traded. Sign up to start trading the most active energy products with swiftedgeoption.</p></div>
+                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>The market for energy products is the largest of all commodities, and Brent Crude Oil is the leader of the pack. Brent is extracted from the North Sea and Northern Europe and is considered the European benchmark for crude oil. The two most active venues for trading Brent are Moscow Exchange (MOEX) and the Intercontinental Exchange (ICE). In 2018, 676 mln. contracts were futures traded. Sign up to start trading the most active energy products with crestlineedge.</p></div>
 
                 
                 
@@ -540,7 +540,7 @@ important energy products&nbsp;</strong>via a convenient online trading platform
             <div>
                                                 <div class="simple-block__subtitle" data-aos="fade-left"><p><span style="color: rgb(110, 35, 10);">We Offer More Than Energy Products</span></p></div>
                 
-                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>If you want to trade CFDs and speculate on the price of popular oil and gas products, then you’ve found the right broker. However, if you’re interested in trading more than just energy products, we’ve still got you covered. When you sign in to your swiftedgeoption trading account, you’ll find dozens of other commodities, precious metals and the world’s most liquid currency pairs.</p>
+                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>If you want to trade CFDs and speculate on the price of popular oil and gas products, then you’ve found the right broker. However, if you’re interested in trading more than just energy products, we’ve still got you covered. When you sign in to your crestlineedge trading account, you’ll find dozens of other commodities, precious metals and the world’s most liquid currency pairs.</p>
 
 <h3><span style="color: rgb(110, 35, 10);">The Home of Investing</span></h3>
 

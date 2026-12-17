@@ -112,13 +112,13 @@ style="background-image: url(images/contact-banner-new2-min.png);"
                             </li>-->
                                                 </ul>
 
-                                                <div class="contact-us__info-bottom-text"><p>* Kindly note that swiftedgeoption does not have local offices in UK, US, or Germany</p>
+                                                <div class="contact-us__info-bottom-text"><p>* Kindly note that crestlineedge does not have local offices in UK, US, or Germany</p>
 </div>
                                             </div>
                                         <div class="contact-us__info-block">
                         <div class="contact-us__info-title">Connect With Us</div>
 
-                                                <div class="contact-us__info-text text"><p>Follow us to stay up to date of the latest company news, developments and exciting new features that help our clients thrive in the financial markets: <a href="https://www.instagram.com/swiftedgeoption?igsh=NTc4MTIwNjQ2YQ=="><strong>Instagram</strong></a></p>
+                                                <div class="contact-us__info-text text"><p>Follow us to stay up to date of the latest company news, developments and exciting new features that help our clients thrive in the financial markets: <a href="https://www.instagram.com/crestlineedge?igsh=NTc4MTIwNjQ2YQ=="><strong>Instagram</strong></a></p>
 </div>
                         
                         <ul class="contact-us__info-list">
@@ -130,7 +130,7 @@ style="background-image: url(images/contact-banner-new2-min.png);"
 
                                                 <div class="contact-us__info-text text"><p>You can also get the help you need via email.</p>
 
-<p><a href="mailto:support@swiftedgeoption.com"><strong>support@swiftedgeoption.com</strong></a></p>
+<p><a href="mailto:support@crestlineedge.com"><strong>support@crestlineedge.com</strong></a></p>
 </div>
                         
                         <ul class="contact-us__info-list">
@@ -140,9 +140,9 @@ style="background-image: url(images/contact-banner-new2-min.png);"
                                         <div class="contact-us__info-block">
                         <div class="contact-us__info-title">Write To Us</div>
 
-                                                <div class="contact-us__info-text text"><p>swiftedgeoption is headquartered in Salzburg Österreich, Austria, the epicentre of the online trading industry.&nbsp;</p>
+                                                <div class="contact-us__info-text text"><p>crestlineedge is headquartered in Salzburg Österreich, Austria, the epicentre of the online trading industry.&nbsp;</p>
 
-<p>swiftedgeoption Limited.</p>
+<p>crestlineedge Limited.</p>
 
 <p>&nbsp;</p>
 
@@ -228,7 +228,7 @@ style="background-image: url(images/contact-banner-new2-min.png);"
                 </a>
             </div>
                         <div class="social-links__item" data-aos="fade-up" data-aos-delay="500">
-                <a href="https://www.instagram.com/swiftedgeoption?igsh=NTc4MTIwNjQ2YQ==" class="social-links__link">
+                <a href="https://www.instagram.com/crestlineedge?igsh=NTc4MTIwNjQ2YQ==" class="social-links__link">
                     <images class="social-links__link-images social-links__link-images_main" src="images/social/instagram.svg" alt="">
                     <images class="social-links__link-images social-links__link-images_hover" src="images/social/instagram_hover.svg" alt="">
                 </a>

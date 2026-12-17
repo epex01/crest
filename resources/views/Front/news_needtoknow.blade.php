@@ -20,7 +20,7 @@ style=""
 
 	<h1>What you need to know before investing in stocks</h1>
 </div>
-<div class="meta_info"><span class="date">Published: 2021-03-20 17:30</span> <span class="author">By swiftedgeoption</span></div>
+<div class="meta_info"><span class="date">Published: 2021-03-20 17:30</span> <span class="author">By crestlineedge</span></div>
 <div class="post-image"><img src="images/before-investing-in-stocks3.png" class="fr-fic fr-dii"></div>
 
 <p class="text">Investing in financial markets can be life changing. The stock market, in particular, has proven successful at generating and preserving long term wealth for investors who picked the right stocks. Unfortunately, for many inexperienced traders, it can result in devastation.</p>
@@ -59,7 +59,7 @@ style=""
 
 	<h1>What you need to know before investing in stocks</h1>
 </div>
-<div class="meta_info"><span class="date">Published: 2021-03-20 17:30</span> <span class="author">By swiftedgeoption</span></div>
+<div class="meta_info"><span class="date">Published: 2021-03-20 17:30</span> <span class="author">By crestlineedge</span></div>
 <div class="post-image"><img src="images/before-investing-in-stocks3.png" class="fr-fic fr-dii"></div>
 
 <p class="text">Investing in financial markets can be life changing. The stock market, in particular, has proven successful at generating and preserving long term wealth for investors who picked the right stocks. Unfortunately, for many inexperienced traders, it can result in devastation.</p>
@@ -147,7 +147,7 @@ style=""
 
 <p class="text">Many traders find it beneficial to work with an investment advisor who can collaborate with you to develop a game plan, determine how to pick stocks for your portfolio, how to diversify the portfolio and with what sectors. Once all that is decided, the investment advisor will follow the trading strategy, find the best times to buy and sell and monitor the markets so you won’t have to.</p>
 
-<p class="text">swiftedgeoption, a <a href="../index">licensed</a> investment firm and <a href="portfoliomanagement">portfolio manager</a>, offers a <a href="stocks">concierge trading service</a> that helps traders invest their capital wisely and offers ongoing portfolio management to adjust to constantly changing market conditions.</p>
+<p class="text">crestlineedge, a <a href="../index">licensed</a> investment firm and <a href="portfoliomanagement">portfolio manager</a>, offers a <a href="stocks">concierge trading service</a> that helps traders invest their capital wisely and offers ongoing portfolio management to adjust to constantly changing market conditions.</p>
 <div class="before-end">
 	<a href="../index"><img src="../storage/app/media/Logos/logo_dark.svg" class="fr-fic fr-dii"></a>
 
@@ -209,7 +209,7 @@ style=""
 
 <p class="text">Many traders find it beneficial to work with an investment advisor who can collaborate with you to develop a game plan, determine how to pick stocks for your portfolio, how to diversify the portfolio and with what sectors. Once all that is decided, the investment advisor will follow the trading strategy, find the best times to buy and sell and monitor the markets so you won’t have to.</p>
 
-<p class="text">swiftedgeoption, a <a href="../index">licensed</a> investment firm and <a href="portfolio">portfolio manager</a>, offers a <a href="conciergeservice">concierge trading service</a> that helps traders invest their capital wisely and offers ongoing portfolio management to adjust to constantly changing market conditions.</p>
+<p class="text">crestlineedge, a <a href="../index">licensed</a> investment firm and <a href="portfolio">portfolio manager</a>, offers a <a href="conciergeservice">concierge trading service</a> that helps traders invest their capital wisely and offers ongoing portfolio management to adjust to constantly changing market conditions.</p>
 <div class="before-end">
 	<a href="../index"><img src="images/logo_dark.svg" class="fr-fic fr-dii"></a>
 

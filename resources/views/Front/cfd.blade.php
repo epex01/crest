@@ -161,7 +161,7 @@ style=""
             <div class="offer__block-top">
                 <div class="offer__title title title_center"><p>Why <span style="font-weight:800;color:#aa8a5c;">Trade CFDs</span>?</p></div>
                 <div class="offer__subtitle text"><p>The most flexible and accessible method for speculating on the global financial markets.</p></div>
-                <div class="offer__text text"><p>Global financial markets are where the wealth and riches of the world exchange hands. The beauty of trading CFDs comes from the ability to benefit on price changes in the markets without having to purchase any assets physically. swiftedgeoption is waiting to empower you with access to CFDs covering over 1,000 markets, all from a single trading account and within one trading platform. </p></div>
+                <div class="offer__text text"><p>Global financial markets are where the wealth and riches of the world exchange hands. The beauty of trading CFDs comes from the ability to benefit on price changes in the markets without having to purchase any assets physically. crestlineedge is waiting to empower you with access to CFDs covering over 1,000 markets, all from a single trading account and within one trading platform. </p></div>
 
                 <div class="offer__list">
                                         <div class="offer__list-title"></div>
@@ -207,9 +207,9 @@ style=""
      style="background-image: url(images/cfd-trading-with-min.jpg);     ">
 
     <div class="container">
-                <div class="tariffs__title title title_center" data-aos="fade-up"><p>CFD Trading <span style="font-weight:800;color:#cbac63;">with swiftedgeoption</span></p></div>
-                        <div class="tariffs__subtitle" data-aos="fade-up" data-aos-delay="100"><p>When you trade with swiftedgeoption, you can benefit from the insights of our market professionals and trade more effectively with our game-changing tools.</p></div>
-                        <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>When you trade CFDs with swiftedgeoption, you have full access to an education section which contains a wide range of tutorials that explain what CFD trading is, how CFD trading works, and the best CFD trading strategies. Combine your robust training with the swiftedgeoption Trader’s toolkit and make the most of the markets with advantageous CFD trading conditions.</p></div>
+                <div class="tariffs__title title title_center" data-aos="fade-up"><p>CFD Trading <span style="font-weight:800;color:#cbac63;">with crestlineedge</span></p></div>
+                        <div class="tariffs__subtitle" data-aos="fade-up" data-aos-delay="100"><p>When you trade with crestlineedge, you can benefit from the insights of our market professionals and trade more effectively with our game-changing tools.</p></div>
+                        <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>When you trade CFDs with crestlineedge, you have full access to an education section which contains a wide range of tutorials that explain what CFD trading is, how CFD trading works, and the best CFD trading strategies. Combine your robust training with the crestlineedge Trader’s toolkit and make the most of the markets with advantageous CFD trading conditions.</p></div>
         
                 <div class="tariffs__button" data-aos="fade-up" data-aos-delay="200">
             <a href="register"  class="btn btn-big btn-white-bright-red">Open account</a>
@@ -227,7 +227,7 @@ style=""
                 <div class="tariffs__equal-list-content style1">
                     <div class="tariffs__equal-list-content-title"><p>Professional support</p>
 </div>
-                    <div class="tariffs__equal-list-content-text"><p>swiftedgeoption market professionals and support team is ready to guide you day-or-night in multiple languages via chat, phone, and e-mail.</p>
+                    <div class="tariffs__equal-list-content-text"><p>crestlineedge market professionals and support team is ready to guide you day-or-night in multiple languages via chat, phone, and e-mail.</p>
 </div>
                 </div>
             </div>
@@ -235,7 +235,7 @@ style=""
                 <div class="tariffs__equal-list-content style1">
                     <div class="tariffs__equal-list-content-title"><p>Safe trading</p>
 </div>
-                    <div class="tariffs__equal-list-content-text"><p>swiftedgeoption is licensed and regulated by the Cyprus Securities and Exchange Commission and in full compliance with MiFID II regulation.</p>
+                    <div class="tariffs__equal-list-content-text"><p>crestlineedge is licensed and regulated by the Cyprus Securities and Exchange Commission and in full compliance with MiFID II regulation.</p>
 </div>
                 </div>
             </div>
@@ -243,7 +243,7 @@ style=""
                 <div class="tariffs__equal-list-content style1">
                     <div class="tariffs__equal-list-content-title"><p>Security first</p>
 </div>
-                    <div class="tariffs__equal-list-content-text"><p>swiftedgeoption keeps your funds in segregated accounts and utilises advanced encryption technologies to secure all your personal and financial information.</p>
+                    <div class="tariffs__equal-list-content-text"><p>crestlineedge keeps your funds in segregated accounts and utilises advanced encryption technologies to secure all your personal and financial information.</p>
 </div>
                 </div>
             </div>
@@ -262,7 +262,7 @@ style=""
         <div class="trade-currency__table" data-aos="fade-up">
             <script src="https://widget.bm-tech.co/trade-currency-table?token=yAzuswUOKfRn46ofvCSkal1HYhwclV3mYODeHXOYTA5mGX" crossorigin="anonymous"></script>
         </div>
-                <div class="trade-currency__bottom-text" data-aos="fade-up" data-aos-delay="200"><p>* Based on swiftedgeoption Gold Account for Professional Traders following MiFID II regulation.</p></div>
+                <div class="trade-currency__bottom-text" data-aos="fade-up" data-aos-delay="200"><p>* Based on crestlineedge Gold Account for Professional Traders following MiFID II regulation.</p></div>
         
         
                 <div class="combined-links-container">
@@ -289,7 +289,7 @@ style=""
 
     
     <div class="container">
-        <div class="simple-text__title title title_center" data-aos="fade-up"><p>Best CFD <span style="font-weight:800;color:#aa8a5c;">Trading Tools</span></p></div>        <div class="simple-text__text text" data-aos="fade-up"><p style="text-align: center;">The action never stops in the global financial markets. Whether markets rise or fall, there is always an opportunity waiting. swiftedgeoption prepares you to trade with mission-oriented platforms, state-of-the-art tools, and tailor-made courses. Explore the swiftedgeoption Trader’s toolbox now!</p></div>
+        <div class="simple-text__title title title_center" data-aos="fade-up"><p>Best CFD <span style="font-weight:800;color:#aa8a5c;">Trading Tools</span></p></div>        <div class="simple-text__text text" data-aos="fade-up"><p style="text-align: center;">The action never stops in the global financial markets. Whether markets rise or fall, there is always an opportunity waiting. crestlineedge prepares you to trade with mission-oriented platforms, state-of-the-art tools, and tailor-made courses. Explore the crestlineedge Trader’s toolbox now!</p></div>
 
         
             </div>
@@ -309,21 +309,21 @@ style=""
             <div>
                                                 <div class="simple-block__subtitle" data-aos="fade-left"><p><strong style="color: #aa8a5c;">Trading Platforms</strong></p></div>
                 
-                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>A full-featured trading terminal is a necessity for a successful CFD trading experience. swiftedgeoption Traders enjoy the versatility of the world-renowned trading platform MetaTrader 4.</p></div>
+                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>A full-featured trading terminal is a necessity for a successful CFD trading experience. crestlineedge Traders enjoy the versatility of the world-renowned trading platform MetaTrader 4.</p></div>
 
                                 <ul class="simple-block__list">
                                         <li class="simple-block__list-item style2" data-aos="fade-left" data-aos-delay="450">
-                        <div class="simple-block__list-caption"><p>swiftedgeoption MT4 Web Trading: <span style="font-weight: normal;">Desktop versatility infused into web browser accessibility.</span></p>
+                        <div class="simple-block__list-caption"><p>crestlineedge MT4 Web Trading: <span style="font-weight: normal;">Desktop versatility infused into web browser accessibility.</span></p>
 </div>
                         
                                             </li>
                                         <li class="simple-block__list-item style2" data-aos="fade-left" data-aos-delay="600">
-                        <div class="simple-block__list-caption"><p>swiftedgeoption MT4 Desktop: <span style="font-weight: normal;">The most favoured platform for traders who seek enhanced tools and customisation.</span></p>
+                        <div class="simple-block__list-caption"><p>crestlineedge MT4 Desktop: <span style="font-weight: normal;">The most favoured platform for traders who seek enhanced tools and customisation.</span></p>
 </div>
                         
                                             </li>
                                         <li class="simple-block__list-item style2" data-aos="fade-left" data-aos-delay="750">
-                        <div class="simple-block__list-caption"><p>swiftedgeoption MT4 Mobile: <span style="font-weight: normal;">Trade on the go, access the markets wherever you are, whenever you want.</span></p>
+                        <div class="simple-block__list-caption"><p>crestlineedge MT4 Mobile: <span style="font-weight: normal;">Trade on the go, access the markets wherever you are, whenever you want.</span></p>
 </div>
                         
                                             </li>
@@ -403,7 +403,7 @@ style=""
             <div class="offer__block-top">
                 <div class="offer__title title title_center"><p>Trading <span style="font-weight:800;color:#aa8a5c;">Education</span></p></div>
                 <div class="offer__subtitle text"></div>
-                <div class="offer__text text"><p>Assets may differ according to their classification, but not so much when it comes to analysing and trading. Visit the swiftedgeoption education section to start learning the basics of CFD trading. Follow our trading curriculum to transform into a knowledgeable trader.</p></div>
+                <div class="offer__text text"><p>Assets may differ according to their classification, but not so much when it comes to analysing and trading. Visit the crestlineedge education section to start learning the basics of CFD trading. Follow our trading curriculum to transform into a knowledgeable trader.</p></div>
 
                 <div class="offer__list">
                                         <div class="offer__list-title">Full Courses</div>
@@ -463,7 +463,7 @@ style=""
      style="background-image: url(images/licensed-blocks-bg-min.png);">
     <div class="container">
         <div class="licenced-blocks__title title title_center" data-aos="fade-up"><p>Licensed
-	<br><span style="font-weight:800;color:#aa8a5c;">Portfolio Management</span></p></div>        <div class="licenced-blocks__text" data-aos="fade-up"><p style="text-align: center;">Do you want to trade or invest in the financial markets but don’t have enough time? The swiftedgeoption portfolio management service might be the solution you’re looking for.</p></div>    </div>
+	<br><span style="font-weight:800;color:#aa8a5c;">Portfolio Management</span></p></div>        <div class="licenced-blocks__text" data-aos="fade-up"><p style="text-align: center;">Do you want to trade or invest in the financial markets but don’t have enough time? The crestlineedge portfolio management service might be the solution you’re looking for.</p></div>    </div>
 
         <ul class="licensed-blocks__list">
                 <li class="licensed-blocks__list-item style1" data-aos="fade-left" data-aos-delay="450">
@@ -471,7 +471,7 @@ style=""
                 <div class="licensed-blocks__list-wrap">
                     <div class="licensed-blocks__list-caption"><p>What is <span style="color:#aa8a5c;">Licensed Portfolio Management (LPM)?</span></p>
 </div>
-                                        <div class="licensed-blocks__list-text"><p>swiftedgeoption Licensed Portfolio Management is a unique VIP trading service with a limited number of participants. The LPM service allows you to recruit a professional portfolio manager from the team of market professionals and swiftedgeoption to manage your trading portfolio.</p>
+                                        <div class="licensed-blocks__list-text"><p>crestlineedge Licensed Portfolio Management is a unique VIP trading service with a limited number of participants. The LPM service allows you to recruit a professional portfolio manager from the team of market professionals and crestlineedge to manage your trading portfolio.</p>
 </div>
                                     </div>
             </div>
@@ -498,7 +498,7 @@ style=""
     </div>        
             <div id="how-can-you-join-the-dualix-LPM-service" class="arrows style2 disable_hover  " style="background-image: url(images/arrow-bg.png)">
     <div class="container">
-        <div class="arrows__title title title_center" data-aos="fade-up"><p>How Can You <span style="font-weight:800;color:#aa8a5c;">Join The swiftedgeoption<br>LPM Service?</span></p></div>
+        <div class="arrows__title title title_center" data-aos="fade-up"><p>How Can You <span style="font-weight:800;color:#aa8a5c;">Join The crestlineedge<br>LPM Service?</span></p></div>
 
         <ul class="arrows__list">
                     <li class="arrows__item" data-aos="fade-left" data-aos-delay="450" style="z-index: 5">
@@ -600,7 +600,7 @@ style=""
                                         <li class="simple-block__list-item style3" data-aos="fade-left" data-aos-delay="900">
                         <div class="simple-block__list-caption"><p>How to trade CFDs?</p>
 </div>
-                                                <div class="simple-block__list-text"><p>CFD trading is possible through online brokers who offer this service. As a leading online broker, swiftedgeoption offers CFD trading in forex currency pairs; commodities like metals, oil, and agriculture products, stocks and indices from the U.S., Europe, and Asia and Digital Currencies like Bitcoin and Ethereum. swiftedgeoption also provides leverage when trading CFDs, which allows you to open large positions while allocating only a small portion of the required capital.</p>
+                                                <div class="simple-block__list-text"><p>CFD trading is possible through online brokers who offer this service. As a leading online broker, crestlineedge offers CFD trading in forex currency pairs; commodities like metals, oil, and agriculture products, stocks and indices from the U.S., Europe, and Asia and Digital Currencies like Bitcoin and Ethereum. crestlineedge also provides leverage when trading CFDs, which allows you to open large positions while allocating only a small portion of the required capital.</p>
 </div>
                         
                                             </li>
@@ -625,7 +625,7 @@ style=""
             
 <div id="cfd-dualix-forex-trading-faq"  class="faq " style="">
     <div class="container">
-                <div class="faq__title title title_center" data-aos="fade-up"><p><span style="font-weight:800;color:#aa8a5c;">swiftedgeoption forex trading</span> FAQ</p></div>
+                <div class="faq__title title title_center" data-aos="fade-up"><p><span style="font-weight:800;color:#aa8a5c;">crestlineedge forex trading</span> FAQ</p></div>
                         <div class="faq__text" data-aos="fade-up" data-aos-delay="200"><p>This is when the forex market sleeps.</p></div>
                 <div class="accordion faq__list" data-aos="fade-up" data-aos-delay="400">
                             <div class="accordion__item faq__list-item">
@@ -724,7 +724,7 @@ style=""
                         <div class="faq__list-header-icon"></div>
                     </div>
                     <div class="accordion__item-body-wrapper faq__list-body">
-                        <div class="accordion__item-body text"><p>Spread is the difference between the selling price and the buying price of a currency pair. In Forex trading platforms, each pair would have two prices: Bid is the selling price and Ask is the buying price. Spread is calculated in pips and often represents some of the broker’s commission. It is charged automatically when a position is opened, and many traders often don’t notice it. One of the ways swiftedgeoption makes money is based on the spreads from traders’ transactions.</p>
+                        <div class="accordion__item-body text"><p>Spread is the difference between the selling price and the buying price of a currency pair. In Forex trading platforms, each pair would have two prices: Bid is the selling price and Ask is the buying price. Spread is calculated in pips and often represents some of the broker’s commission. It is charged automatically when a position is opened, and many traders often don’t notice it. One of the ways crestlineedge makes money is based on the spreads from traders’ transactions.</p>
 </div>
                     </div>
                 </div>
@@ -734,7 +734,7 @@ style=""
                         <div class="faq__list-header-icon"></div>
                     </div>
                     <div class="accordion__item-body-wrapper faq__list-body">
-                        <div class="accordion__item-body text"><p>Our vision at swiftedgeoption is to enable everyone to obtain the power to reach economic independence, and we believe CFD trading is the most viable financial solution for the majority of people. In alignment with our goals, we’ve created a comprehensive education platform for trading how to trade CFDs. Discover how CFD trading works, the tips and tricks of CFD trading, popular trading strategies, and easy-to-use market analysis methods.</p>
+                        <div class="accordion__item-body text"><p>Our vision at crestlineedge is to enable everyone to obtain the power to reach economic independence, and we believe CFD trading is the most viable financial solution for the majority of people. In alignment with our goals, we’ve created a comprehensive education platform for trading how to trade CFDs. Discover how CFD trading works, the tips and tricks of CFD trading, popular trading strategies, and easy-to-use market analysis methods.</p>
 </div>
                     </div>
                 </div>

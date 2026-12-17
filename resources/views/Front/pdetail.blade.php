@@ -169,7 +169,7 @@
             </div>
         </div>
 
-                <div class="number-block__bottom-text" data-aos="fade-up" data-aos-delay="400"><p>&nbsp;* Based on swiftedgeoption Gold Account for Professional Traders in accordance with MiFID II regulation.</p></div>
+                <div class="number-block__bottom-text" data-aos="fade-up" data-aos-delay="400"><p>&nbsp;* Based on crestlineedge Gold Account for Professional Traders in accordance with MiFID II regulation.</p></div>
         
                 <div class="number-block__link">
             <a href="forextrading.html" class="btn btn-big btn-white" data-aos="fade-up" data-aos-delay="600">Learn More</a>
@@ -258,7 +258,7 @@
             </div>
         </div>
 
-                <div class="number-block__bottom-text" data-aos="fade-up" data-aos-delay="400"><p>* Based on swiftedgeoption Gold Account for Professional Traders in accordance with MiFID II regulation.</p></div>
+                <div class="number-block__bottom-text" data-aos="fade-up" data-aos-delay="400"><p>* Based on crestlineedge Gold Account for Professional Traders in accordance with MiFID II regulation.</p></div>
         
                 <div class="number-block__link">
             <a href="cfdtrading.html" class="btn btn-big btn-white" data-aos="fade-up" data-aos-delay="600">Learn More</a>
@@ -372,7 +372,7 @@
                     </div>
 
         <div class="number-block__card" style="background-image:url(images/number-block__card-bg.jpg)"  data-aos="fade-up" data-aos-delay="400">
-            <div class="number-block__card-text"><p>Learn More About <span style="color:#cbac63;font-weight:800;">Portfolio Management</span> in swiftedgeoption</p></div>
+            <div class="number-block__card-text"><p>Learn More About <span style="color:#cbac63;font-weight:800;">Portfolio Management</span> in crestlineedge</p></div>
 
             
                         <a href="portfoliomanagement.html" class="btn btn-big btn-white-red">Learn More</a>
@@ -524,8 +524,8 @@
         </div>
         <div class="product-text-block__content">
             <div class="product-text-block__card" data-aos="fade-up" data-aos-delay="200">
-                <div class="product-text-block__title title"><p>Join <span style="color:#aa8a5c;"><strong>swiftedgeoption</strong></span></p></div>
-                <div class="product-text-block__text"><p><span style="color:#aa8a5c;"><strong>swiftedgeoption</strong></span> is the <strong>Leading Global Broker</strong>, offering a variety of products and services to trade and invest in the financial markets. We are committed to provide solutions that will enable individuals to <strong>Gain Power</strong> by trading in the markets in their own way.</p>
+                <div class="product-text-block__title title"><p>Join <span style="color:#aa8a5c;"><strong>crestlineedge</strong></span></p></div>
+                <div class="product-text-block__text"><p><span style="color:#aa8a5c;"><strong>crestlineedge</strong></span> is the <strong>Leading Global Broker</strong>, offering a variety of products and services to trade and invest in the financial markets. We are committed to provide solutions that will enable individuals to <strong>Gain Power</strong> by trading in the markets in their own way.</p>
 
 <p>Let’s create a personalised trading experience for you together!</p></div>
 
@@ -537,7 +537,7 @@
 </div>        
             <div id="product-why-list" class="why-list">
     <div class="container">
-        <div class="why-list__title title title_center" data-aos="fade-up"><p>Why <span style="color:#aa8a5c;"><strong>swiftedgeoption?</strong></span></p></div>
+        <div class="why-list__title title title_center" data-aos="fade-up"><p>Why <span style="color:#aa8a5c;"><strong>crestlineedge?</strong></span></p></div>
 
         <ul class="why-list__list">
                                         <li class="why-list__list-item-wrapper" data-aos="fade-right">
@@ -545,7 +545,7 @@
                         <div class="why-list__list-dark-block why-list__list-hidden"></div>
                         <div class="why-list__list-content why-list__list-hidden">
                             <div class="why-list__list-title">Security</div>
-                            <div class="why-list__list-text"><p>swiftedgeoption is regulated by <strong>CySEC</strong>. We gladly comply the strictest regulations for best customer practices including policies for order execution, data protection, financial safety.</p>
+                            <div class="why-list__list-text"><p>crestlineedge is regulated by <strong>CySEC</strong>. We gladly comply the strictest regulations for best customer practices including policies for order execution, data protection, financial safety.</p>
 </div>
                         </div>
                     </div>
@@ -605,7 +605,7 @@
                         <div class="why-list__list-dark-block why-list__list-hidden"></div>
                         <div class="why-list__list-content why-list__list-hidden">
                             <div class="why-list__list-title">CFD Trading</div>
-                            <div class="why-list__list-text"><p>swiftedgeoption Traders enjoy the profit potential both when their favourite assets rise and fall, with significantly reduced margin requirements and no strings attached.</p>
+                            <div class="why-list__list-text"><p>crestlineedge Traders enjoy the profit potential both when their favourite assets rise and fall, with significantly reduced margin requirements and no strings attached.</p>
 </div>
                         </div>
                     </div>
@@ -615,7 +615,7 @@
                         <div class="why-list__list-dark-block why-list__list-hidden"></div>
                         <div class="why-list__list-content why-list__list-hidden">
                             <div class="why-list__list-title">Accessibility</div>
-                            <div class="why-list__list-text"><p>You can access your swiftedgeoption trading platform directly from a web browser as well as from your Android or iOS mobile phones and tables. If you prefer, you can also use swiftedgeoption Metatrader 4 trading platform on your desktop.</p>
+                            <div class="why-list__list-text"><p>You can access your crestlineedge trading platform directly from a web browser as well as from your Android or iOS mobile phones and tables. If you prefer, you can also use crestlineedge Metatrader 4 trading platform on your desktop.</p>
 </div>
                         </div>
                     </div>

@@ -11,7 +11,7 @@ style=""
     <div class="container">
                 <div class="simple-banner__content">
             <div class="simple-banner__content-wrap">
-                <div class="simple-banner__title" data-aos="fade-up"><h1 style="color: #17181D;font-weight:400;">Discover Why <span style="font-weight:800;color:#aa8a5c;">Traders <br>Choose swiftedgeoption</span></h1></div>
+                <div class="simple-banner__title" data-aos="fade-up"><h1 style="color: #17181D;font-weight:400;">Discover Why <span style="font-weight:800;color:#aa8a5c;">Traders <br>Choose crestlineedge</span></h1></div>
                 
                 <div class="simple-banner__desktop">
                     <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p>We offer compelling solutions for active and passive investors.</p></div>
@@ -78,7 +78,7 @@ style=""
                 <div class="text-center-block__title title title_center" data-aos="fade-up"><p>What <strong>We Offer</strong></p></div>
                 <div class="text-center-block__text text" data-aos="fade-up" data-aos-delay="100"><div style="max-width: 570px;margin:0 auto;">
 
-	<p>Whether you want to actively speculate on the world’s financial markets or you desire passive investment opportunities where professionals make the tough decisions for you, swiftedgeoption has options for you.</p>
+	<p>Whether you want to actively speculate on the world’s financial markets or you desire passive investment opportunities where professionals make the tough decisions for you, crestlineedge has options for you.</p>
 </div></div>
 
         
@@ -92,14 +92,14 @@ style=""
         <div class="simple-block__media" data-sticky-container>
                             
                 <div class="simple-block__image">
-                    <img src="images/why-about-min.jpg" alt="Why swiftedgeoption?" data-aos="fade-right">
+                    <img src="images/why-about-min.jpg" alt="Why crestlineedge?" data-aos="fade-right">
                 </div>
                         
                     </div>
 
         <div class="simple-block__content">
             <div>
-                                <div class="simple-block__title title " data-aos="fade-left"><p>Why <span style="font-weight:800;color:#aa8a5c;">swiftedgeoption</span>?</p></div>
+                                <div class="simple-block__title title " data-aos="fade-left"><p>Why <span style="font-weight:800;color:#aa8a5c;">crestlineedge</span>?</p></div>
                                 
                 <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"></div>
 
@@ -107,7 +107,7 @@ style=""
                                         <li class="simple-block__list-item style2" data-aos="fade-left" data-aos-delay="450">
                         <div class="simple-block__list-caption"><p>Trader security</p>
 </div>
-                                                <div class="simple-block__list-text"><p>swiftedgeoption is regulated by CySEC. We gladly comply with the most stringent regulations to ensure our clients benefit from a <strong>transparent trading environment.</strong></p>
+                                                <div class="simple-block__list-text"><p>crestlineedge is regulated by CySEC. We gladly comply with the most stringent regulations to ensure our clients benefit from a <strong>transparent trading environment.</strong></p>
 </div>
                         
                                             </li>
@@ -142,7 +142,7 @@ style=""
                                         <li class="simple-block__list-item style2" data-aos="fade-left" data-aos-delay="1200">
                         <div class="simple-block__list-caption"><p>Trading platforms</p>
 </div>
-                                                <div class="simple-block__list-text"><p>You can access your<a href="register">&nbsp;swiftedgeoption trading platform</a> directly from a web browser as well as from your Android or iOS mobile phones and tablets. If you prefer, you can use the swiftedgeoption <a href="../index">MetaTrader 4</a> platform on your desktop.</p>
+                                                <div class="simple-block__list-text"><p>You can access your<a href="register">&nbsp;crestlineedge trading platform</a> directly from a web browser as well as from your Android or iOS mobile phones and tablets. If you prefer, you can use the crestlineedge <a href="../index">MetaTrader 4</a> platform on your desktop.</p>
 </div>
                         
                                             </li>
@@ -170,7 +170,7 @@ style=""
 
     
     <div class="container">
-        <div class="simple-text__title title title_center" data-aos="fade-up"><p><span style="font-weight:800;color:#aa8a5c;">Passive Investment</span></p></div>        <div class="simple-text__text text" data-aos="fade-up"><p style="text-align: center;">Most brokers aren’t allowed to give their traders advice. swiftedgeoption isn’t like most brokers. swiftedgeoption is a licensed investment firm authorised to provide portfolio management services as well as investment advice; therefore, we can offer much more than just advice. Our clients benefit dramatically from our portfolio management offer and our concierge trading service. Most people interested in investing aren’t able to sacrifice the serious amount of time needed to trade or invest effectively. Thankfully, our financial markets professionals have the time to seek out opportunities in the market and have the skills to manage a portfolio according to the best practices.</p></div>
+        <div class="simple-text__title title title_center" data-aos="fade-up"><p><span style="font-weight:800;color:#aa8a5c;">Passive Investment</span></p></div>        <div class="simple-text__text text" data-aos="fade-up"><p style="text-align: center;">Most brokers aren’t allowed to give their traders advice. crestlineedge isn’t like most brokers. crestlineedge is a licensed investment firm authorised to provide portfolio management services as well as investment advice; therefore, we can offer much more than just advice. Our clients benefit dramatically from our portfolio management offer and our concierge trading service. Most people interested in investing aren’t able to sacrifice the serious amount of time needed to trade or invest effectively. Thankfully, our financial markets professionals have the time to seek out opportunities in the market and have the skills to manage a portfolio according to the best practices.</p></div>
 
         
             </div>
@@ -268,7 +268,7 @@ style=""
             <div>
                                 <div class="simple-block__title title title_center" data-aos="fade-left"><p><span style="font-weight:800;color:#aa8a5c;">Active trading</span></p></div>
                                 
-                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>swiftedgeoption has become a favourite destination from active forex and CFD traders who crave the simplicity of our swiftedgeoption web trading platform or appreciate the wide range of markets offered on the well known MetaTrader 4 platform. With a swiftedgeoption CFD trading account, you can speculate on trade the world’s most popular currency pairs on the forex market, hard &amp; soft commodities, stocks and indices from around the globe, and Digital Currencies quoted against various major currencies.</p></div>
+                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>crestlineedge has become a favourite destination from active forex and CFD traders who crave the simplicity of our crestlineedge web trading platform or appreciate the wide range of markets offered on the well known MetaTrader 4 platform. With a crestlineedge CFD trading account, you can speculate on trade the world’s most popular currency pairs on the forex market, hard &amp; soft commodities, stocks and indices from around the globe, and Digital Currencies quoted against various major currencies.</p></div>
 
                 
                 

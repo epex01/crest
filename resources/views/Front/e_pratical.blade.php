@@ -229,7 +229,7 @@ style="background-image: url(images/block1_bg_big.jpg);"
                 <div class="numbers__list-number"><img src="images/number1.png" alt=""></div>
                 <div class="numbers__list-content">
                     <div class="numbers__list-title">Here is the Finishing Line</div>
-                    <div class="numbers__list-text"><p>swiftedgeoption provides trading with some of the most prominent currency pairs. Trading has never been as exciting. Join us today.</p>
+                    <div class="numbers__list-text"><p>crestlineedge provides trading with some of the most prominent currency pairs. Trading has never been as exciting. Join us today.</p>
 </div>
 
                     
@@ -247,7 +247,7 @@ style="background-image: url(images/block1_bg_big.jpg);"
                     </div>
                     <div class="numbers__list-content">
                         <div class="numbers__list-title">Seize the Market Opportunities</div>
-                        <div class="numbers__list-text"><p>With over $6 Trillion traded daily on the Foreign Exchange Markets, swiftedgeoption Invites you to join the excitement and trade with professionals.</p>
+                        <div class="numbers__list-text"><p>With over $6 Trillion traded daily on the Foreign Exchange Markets, crestlineedge Invites you to join the excitement and trade with professionals.</p>
 </div>
     
                             
@@ -282,7 +282,7 @@ style="background-image: url(images/block1_bg_big.jpg);"
                 <div class="numbers__list-number"><img src="images/number3.png" alt=""></div>
                 <div class="numbers__list-content">
                     <div class="numbers__list-title">Your rules at your pace!</div>
-                    <div class="numbers__list-text"><p>The convenience of being able to focus on your strategy, makes swiftedgeoption a reasonable option. We support your growth. Trade the way you want, our strategy, tools, and content are at your disposal 24/5.</p>
+                    <div class="numbers__list-text"><p>The convenience of being able to focus on your strategy, makes crestlineedge a reasonable option. We support your growth. Trade the way you want, our strategy, tools, and content are at your disposal 24/5.</p>
 </div>
 
                     
@@ -324,7 +324,7 @@ style="background-image: url(images/block1_bg_big.jpg);"
 
                 </div>
                 <div class="why-block__list-text">
-                    <p>swiftedgeoption gives you plenty of options, with currencies, commodities and</p>
+                    <p>crestlineedge gives you plenty of options, with currencies, commodities and</p>
 
 <p>digital currencies, ready to trade. From Energy Products and Agriculture to indices - you control what you trade. We are talking about full control.</p>
 
@@ -339,7 +339,7 @@ style="background-image: url(images/block1_bg_big.jpg);"
 
                 </div>
                 <div class="why-block__list-text">
-                    <p>Start trading now with deposit of only €250. The possibility to trade at the best prices is what swiftedgeoption is about. Invest and become a part of our community.</p>
+                    <p>Start trading now with deposit of only €250. The possibility to trade at the best prices is what crestlineedge is about. Invest and become a part of our community.</p>
 
 <p>
 	<br>
@@ -355,11 +355,11 @@ style="background-image: url(images/block1_bg_big.jpg);"
     <div id="security-particles" class="security__particles"></div>
     <div class="container">
         <div class="security__image">
-            <img src="images/security-home-min.png" alt="Achieve Your Financial Goals, sign up with swiftedgeoption!">
+            <img src="images/security-home-min.png" alt="Achieve Your Financial Goals, sign up with crestlineedge!">
         </div>
         <div class="security__content">
             <div class="security__subtitle" data-aos="fade-up"></div>
-            <div class="security__title" data-aos="fade-up" data-aos-delay="200"><p>Achieve Your Financial Goals, sign up <strong>with swiftedgeoption!</strong></p></div>
+            <div class="security__title" data-aos="fade-up" data-aos-delay="200"><p>Achieve Your Financial Goals, sign up <strong>with crestlineedge!</strong></p></div>
             <div class="security__text" data-aos="fade-up" data-aos-delay="400"><div class="line_bottom">
 	<div class="line_block">
 		<div class="block_icon"><img src="images/mark_icon_security.png" class="fr-fic fr-dii"></div>

@@ -5,9 +5,9 @@
             <div id="banner" class="simple-block-top" >
     <div class="container">
         <div class="simple-block-top__content">
-                        <div class="simple-block-top__title title" data-aos="fade-left"><h1>Margin Requirements <span style="font-weight:800;color:#aa8a5c;">with swiftedgeoption</span></h1></div>
+                        <div class="simple-block-top__title title" data-aos="fade-left"><h1>Margin Requirements <span style="font-weight:800;color:#aa8a5c;">with crestlineedge</span></h1></div>
             
-                        <div class="simple-block-top__subtitle" data-aos="fade-left"><p>Understand Leverage &amp; Margin Requirements when trading with swiftedgeoption</p></div>
+                        <div class="simple-block-top__subtitle" data-aos="fade-left"><p>Understand Leverage &amp; Margin Requirements when trading with crestlineedge</p></div>
             
             <div class="simple-block-top__text text" data-aos="fade-left" data-aos-delay="100"><p>One of the most distinctive characteristics of trading forex and CFDs is applying leverage to get exposure to financial products across numerous asset classes. However, the greater exposure you have to the market, the greater your risks are. Therefore, leverage should be used responsibly and only by those who understand the principles of leveraging positions and the associated risks involved.</p>
 
@@ -41,7 +41,7 @@
         <div class="simple-block-top__media">
             <div class="simple-block-top__image">
                 <div data-aos="fade-right">
-                    <img src="images/intro-banner-min.png" alt="Margin Requirements with swiftedgeoption">
+                    <img src="images/intro-banner-min.png" alt="Margin Requirements with crestlineedge">
                 </div>
             </div>
         </div>
@@ -169,7 +169,7 @@
                                 <div class="simple-block__title title " data-aos="fade-left"><p>ESMA Product
 	<br><span style="font-weight:800;color:#aa8a5c;">Intervention Measures</span></p></div>
                                 
-                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>As a European investment firm regulated by the Cyprus Securities and Exchange Commission (CySEC), swiftedgeoption follows MiFID II and the rules established by the European Securities and Markets Authority (ESMA), as well as CySEC. Since 1st of August 2018, ESMA has required all EU licensed CFD providers to follow strict conditions concerning how much leverage may be offered to non-professional clients.</p></div>
+                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>As a European investment firm regulated by the Cyprus Securities and Exchange Commission (CySEC), crestlineedge follows MiFID II and the rules established by the European Securities and Markets Authority (ESMA), as well as CySEC. Since 1st of August 2018, ESMA has required all EU licensed CFD providers to follow strict conditions concerning how much leverage may be offered to non-professional clients.</p></div>
 
                 
                                 <table class="simple-block__table">

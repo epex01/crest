@@ -11,7 +11,7 @@ style="background-image: url(images/access_stock_bg.jpg);"
     <div class="container">
                 <div class="simple-banner__content">
             <div class="simple-banner__content-wrap">
-                <div class="simple-banner__title" data-aos="fade-up"><p>Access the Stock Market with&nbsp;<strong>swiftedgeoption</strong></p></div>
+                <div class="simple-banner__title" data-aos="fade-up"><p>Access the Stock Market with&nbsp;<strong>crestlineedge</strong></p></div>
                 
                 <div class="simple-banner__desktop">
                     <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p>Invest in some of the most influential companies</p></div>
@@ -55,7 +55,7 @@ style=""
                 <div class="simple-banner__title" data-aos="fade-up"></div>
                 
                 <div class="simple-banner__desktop">
-                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p>At swiftedgeoption, we’re committed to delivering a premium stock trading experience to anyone, regardless of your account size. We offer reliable trading platforms, reasonable fees, transparent pricing, and outstanding customer support.</p>
+                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p>At crestlineedge, we’re committed to delivering a premium stock trading experience to anyone, regardless of your account size. We offer reliable trading platforms, reasonable fees, transparent pricing, and outstanding customer support.</p>
 
 <h2>Access more than 600 stocks</h2>
 
@@ -96,7 +96,7 @@ style=""
                 
         <div class="simple-banner__content simple-banner__mobile">
             <div class="simple-banner__content-wrap">
-                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p>At swiftedgeoption, we’re committed to delivering a premium stock trading experience to anyone, regardless of your account size. We offer reliable trading platforms, reasonable fees, transparent pricing, and outstanding customer support.</p>
+                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p>At crestlineedge, we’re committed to delivering a premium stock trading experience to anyone, regardless of your account size. We offer reliable trading platforms, reasonable fees, transparent pricing, and outstanding customer support.</p>
 
 <h2>Access more than 600 stocks</h2>
 

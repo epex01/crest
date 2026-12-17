@@ -19,7 +19,7 @@ style=""
 
 	<p><strong>Do you want to invest in the financial markets, but don’t know where, or how to start? We have a solution for you.</strong></p>
 
-	<p>swiftedgeoption provides a licensed portfolio management service for anyone who has the capital but lacks the time and expertise to trade for themselves.</p>
+	<p>crestlineedge provides a licensed portfolio management service for anyone who has the capital but lacks the time and expertise to trade for themselves.</p>
 
 	<p>Join today and meet your dedicated portfolio manager who will build a personalised investment strategy according to your expectations and risk tolerance.&nbsp;</p>
 </div></div>
@@ -60,7 +60,7 @@ style=""
 
 	<p><strong>Do you want to invest in the financial markets, but don’t know where, or how to start? We have a solution for you.</strong></p>
 
-	<p>swiftedgeoption provides a licensed portfolio management service for anyone who has the capital but lacks the time and expertise to trade for themselves.</p>
+	<p>crestlineedge provides a licensed portfolio management service for anyone who has the capital but lacks the time and expertise to trade for themselves.</p>
 
 	<p>Join today and meet your dedicated portfolio manager who will build a personalised investment strategy according to your expectations and risk tolerance.&nbsp;</p>
 </div></div>
@@ -122,7 +122,7 @@ style=""
             <div id="portfolio-time-is-money" class="text-with-numbers" style="background-image: url(images/portfolio-time-is-money-min.jpg)">
     <div class="container">
         <div class="text-with-numbers__title title" data-aos="fade-up"><p>Time is money. <span style="color:#cbac63;font-weight:800;">Invest it wisely.</span></p></div>
-        <div class="text-with-numbers__subtitle" data-aos="fade-up" data-aos-delay="100"><p>Here’s how swiftedgeoption portfolio management helps you invest time wisely.</p></div>
+        <div class="text-with-numbers__subtitle" data-aos="fade-up" data-aos-delay="100"><p>Here’s how crestlineedge portfolio management helps you invest time wisely.</p></div>
         <div class="text-with-numbers__text" data-aos="fade-up" data-aos-delay="200"><p>Your time is an invaluable asset. Successful trading requires investing as much time as it does capital to:</p></div>
 
         <ul class="text-with-numbers__list">
@@ -156,7 +156,7 @@ style=""
 <div id="portfolio-overview" class="overview ">
     <div class="container">
         <div class="overview__content">
-            <div class="overview__title title" data-aos="fade-up"><p>swiftedgeoption Licensed Portfolio Management Overview</p></div>
+            <div class="overview__title title" data-aos="fade-up"><p>crestlineedge Licensed Portfolio Management Overview</p></div>
             <div class="overview__text" data-aos="fade-up" data-aos-delay="200"><p>We add incredible value to our clients by offering a licensed portfolio management service that allows you to delegate your everyday trading activities to professional market analysts and investment professionals.</p></div>
         </div>
         <div class="overview__list-wrap">
@@ -165,7 +165,7 @@ style=""
                     <div class="overview__list-block" data-aos="fade-left" data-aos-delay="450">
                         <div class="overview__list-title">Popular Service</div>
                         <div class="overview__list-text"><p>One-in-three traders that
-	<br>join swiftedgeoption sign up for the perks of a portfolio management service.</p>
+	<br>join crestlineedge sign up for the perks of a portfolio management service.</p>
 </div>
                     </div>
                 </li>
@@ -233,7 +233,7 @@ style=""
                                 
                 <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>A successful trader is achieved through persistent learning, constantly analysing the markets, vigorously monitoring trades and risks and testing numerous techniques and strategies. All of which is tiresome and endless work. No matter how wealthy you become, one thing you can never buy back is your time.</p>
 
-<p>Knowing the personal dedication required, swiftedgeoption has designed <strong>the most efficient investment solution</strong> that will add ‘time’ to the list of your returns on investments. Our team of licensed portfolio managers will skillfully handle all your trading activities. The objective is not merely to reduce the time you allocate to investing, but to enhance the yield of your investments.&nbsp;</p>
+<p>Knowing the personal dedication required, crestlineedge has designed <strong>the most efficient investment solution</strong> that will add ‘time’ to the list of your returns on investments. Our team of licensed portfolio managers will skillfully handle all your trading activities. The objective is not merely to reduce the time you allocate to investing, but to enhance the yield of your investments.&nbsp;</p>
 
 <p>Portfolio management services allow you to delegate the management of your financial assets to a seasoned professional and thus freeing up your valuable time while still ensuring that your capital continues to work for you.</p></div>
 
@@ -281,8 +281,8 @@ style=""
 </div>        
             <div id="what-dualix" class="text-center-block " style="background-image: url(images/portfolio-time-is-money-min.jpg)">
     <div class="container">
-                <div class="text-center-block__title title title_center" data-aos="fade-up"><p>What <span style="font-weight:800;color:#cbac63;">swiftedgeoption can offer you</span></p></div>
-                <div class="text-center-block__text text" data-aos="fade-up" data-aos-delay="100"><p>Our secret sauce is the professional we employ to manage our client’s investment portfolios. Each member of the swiftedgeoption portfolio management team is passionate about financial markets and brings something slightly different to ensure we have a diverse range of knowledge, skills and experience at our disposal.</p></div>
+                <div class="text-center-block__title title title_center" data-aos="fade-up"><p>What <span style="font-weight:800;color:#cbac63;">crestlineedge can offer you</span></p></div>
+                <div class="text-center-block__text text" data-aos="fade-up" data-aos-delay="100"><p>Our secret sauce is the professional we employ to manage our client’s investment portfolios. Each member of the crestlineedge portfolio management team is passionate about financial markets and brings something slightly different to ensure we have a diverse range of knowledge, skills and experience at our disposal.</p></div>
 
                 <div class="text-center-block__subtitle" data-aos="fade-up" data-aos-delay="200">
             <div class="typed-strings">
@@ -319,8 +319,8 @@ style=""
 		<br>
 	</p>
 
-	<p><strong>Four ways to trade with swiftedgeoption.</strong>
-		<br>As a leading investment broker, swiftedgeoption has developed competitive solutions to help clients trade and invest in the financial markets. You can choose how much you’re willing to allocate to
+	<p><strong>Four ways to trade with crestlineedge.</strong>
+		<br>As a leading investment broker, crestlineedge has developed competitive solutions to help clients trade and invest in the financial markets. You can choose how much you’re willing to allocate to
 		<br><span style="font-weight:800;color:#aa8a5c;">your investment strategy.</span></p>
 </div></div>
         
@@ -328,7 +328,7 @@ style=""
         
                 <div class="tariffs__list">
                                     <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#C06C33;">BRONZE</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#C06C33;">BRONZE</strong></p>
 </div>
                 <div class="tariffs__item-content ">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariff__bronze.jpg)"></div>
@@ -368,7 +368,7 @@ style=""
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#D8B177;">GOLD</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#D8B177;">GOLD</strong></p>
 </div>
                 <div class="tariffs__item-content ">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariff__gold.jpg)"></div>
@@ -405,7 +405,7 @@ style=""
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#979797;">PREMIUM</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#979797;">PREMIUM</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariffs-premium.png)"></div>
@@ -442,7 +442,7 @@ style=""
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong>SILVER</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong>SILVER</strong></p>
 </div>
                 <div class="tariffs__item-content ">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariff__silver.jpg)"></div>
@@ -539,7 +539,7 @@ style=""
             <div>
                                 <div class="simple-block__title title " data-aos="fade-left"><p>How you can <span style="font-weight:800;color:#aa8a5c;">define the risk&nbsp;</span>of your investments.</p></div>
                                 
-                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>Risk is an unavoidable feature of investing. Without risk, there is no reward. When you sign up with swiftedgeoption, your financial profile and knowledge will be assessed by experienced professionals to define your risk appetite. Later, you’ll be able to discuss your investment objectives with a licensed portfolio manager so they can tailor an investment strategy around you. When an investment is rated as low risk in the world of finance, it generally means a lower reward will be produced. In contrast, an investment classified as high risk is typically associated with being able to achieve higher reward. However, if the risk is too high, it can mean no reward at all and can ultimately result in loss of some or all of the initial capital. It is essential to define investment objectives when onboarding with your portfolio manager accurately.</p>
+                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>Risk is an unavoidable feature of investing. Without risk, there is no reward. When you sign up with crestlineedge, your financial profile and knowledge will be assessed by experienced professionals to define your risk appetite. Later, you’ll be able to discuss your investment objectives with a licensed portfolio manager so they can tailor an investment strategy around you. When an investment is rated as low risk in the world of finance, it generally means a lower reward will be produced. In contrast, an investment classified as high risk is typically associated with being able to achieve higher reward. However, if the risk is too high, it can mean no reward at all and can ultimately result in loss of some or all of the initial capital. It is essential to define investment objectives when onboarding with your portfolio manager accurately.</p>
 
 <p>Risk can be defined as either low, medium, high and very high. Here are some textbook examples of different types of investment portfolios.</p></div>
 

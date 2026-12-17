@@ -12,15 +12,15 @@ style=""
                 <div class="simple-banner__content">
             <div class="simple-banner__content-wrap">
                 <div class="simple-banner__title" data-aos="fade-up"><h1>Trade Bonds as CFDs
-	<br>with swiftedgeoption</h1></div>
+	<br>with crestlineedge</h1></div>
                                 <div class="simple-banner__subtitle" data-aos="fade-up" data-aos-delay="200"><p>Get quick and efficient access to speculate on the price of government bonds over a short term horizon.</p></div>
                 
                 <div class="simple-banner__desktop">
                     <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><div style="max-width: 477px;">
 
-	<p><span class="fr-tmp fr-sm">F</span>With a swiftedgeoption CFD trading account, you can trade the <strong>most stable government-issued bonds</strong> via a convenient online trading platform.</p>
+	<p><span class="fr-tmp fr-sm">F</span>With a crestlineedge CFD trading account, you can trade the <strong>most stable government-issued bonds</strong> via a convenient online trading platform.</p>
 
-	<p><strong>Start trading bonds CFDs with swiftedgeoption<span class="fr-tmp fr-em">F</span></strong></p>
+	<p><strong>Start trading bonds CFDs with crestlineedge<span class="fr-tmp fr-em">F</span></strong></p>
 </div></div>
 
                     
@@ -57,9 +57,9 @@ style=""
             <div class="simple-banner__content-wrap">
                 <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><div style="max-width: 477px;">
 
-	<p><span class="fr-tmp fr-sm">F</span>With a swiftedgeoption CFD trading account, you can trade the <strong>most stable government-issued bonds</strong> via a convenient online trading platform.</p>
+	<p><span class="fr-tmp fr-sm">F</span>With a crestlineedge CFD trading account, you can trade the <strong>most stable government-issued bonds</strong> via a convenient online trading platform.</p>
 
-	<p><strong>Start trading bonds CFDs with swiftedgeoption<span class="fr-tmp fr-em">F</span></strong></p>
+	<p><strong>Start trading bonds CFDs with crestlineedge<span class="fr-tmp fr-em">F</span></strong></p>
 </div></div>
 
                             <!---->
@@ -132,7 +132,7 @@ style=""
                                         <li class="simple-block__list-item style2" data-aos="fade-left" data-aos-delay="750">
                         <div class="simple-block__list-caption"><p>Trade with leverage</p>
 </div>
-                                                <div class="simple-block__list-text"><p>When you trade bond CFDs with swiftedgeoption, you can open positions with leverage as high as 1:20, which means only 5% margin is required to maintain the position. Investing in bonds requires the entire value of the position is put down.</p>
+                                                <div class="simple-block__list-text"><p>When you trade bond CFDs with crestlineedge, you can open positions with leverage as high as 1:20, which means only 5% margin is required to maintain the position. Investing in bonds requires the entire value of the position is put down.</p>
 </div>
                         
                                             </li>
@@ -146,7 +146,7 @@ style=""
                                         <li class="simple-block__list-item style2" data-aos="fade-left" data-aos-delay="1050">
                         <div class="simple-block__list-caption"><p>Reasonable minimum order sizes</p>
 </div>
-                                                <div class="simple-block__list-text"><p>To purchase bonds from brokers dealing in the secondary market, you’ll find yourself faced with minimum order sizes ranging from $10,000 to $100,000 and greater. The minimum order size to trade bond CFDs with swiftedgeoption is …(TBC)...</p>
+                                                <div class="simple-block__list-text"><p>To purchase bonds from brokers dealing in the secondary market, you’ll find yourself faced with minimum order sizes ranging from $10,000 to $100,000 and greater. The minimum order size to trade bond CFDs with crestlineedge is …(TBC)...</p>
 </div>
                         
                                             </li>
@@ -210,14 +210,14 @@ style=""
                                         <li class="simple-block__list-item style3" data-aos="fade-left" data-aos-delay="750">
                         <div class="simple-block__list-caption"><p>Low spreads &amp; commission</p>
 </div>
-                                                <div class="simple-block__list-text"><p>Trade bonds without paying fixed fees per trade, maintenance fees or custody fees. At swiftedgeoption, we charge a variable fee depending on the size of your order. If your trade is small, the fee should be small.</p>
+                                                <div class="simple-block__list-text"><p>Trade bonds without paying fixed fees per trade, maintenance fees or custody fees. At crestlineedge, we charge a variable fee depending on the size of your order. If your trade is small, the fee should be small.</p>
 </div>
                         
                                             </li>
                                         <li class="simple-block__list-item style3" data-aos="fade-left" data-aos-delay="900">
                         <div class="simple-block__list-caption"><p>Get professional insights and analysis</p>
 </div>
-                                                <div class="simple-block__list-text"><p>The news cycle regularly features information concerning bond yields; our analysts filter out the noise and distribute helpful insights to all clients of swiftedgeoption.</p>
+                                                <div class="simple-block__list-text"><p>The news cycle regularly features information concerning bond yields; our analysts filter out the noise and distribute helpful insights to all clients of crestlineedge.</p>
 </div>
                         
                                             </li>
@@ -238,7 +238,7 @@ style=""
 
     <div class="container">
                 <div class="tariffs__title title title_center" data-aos="fade-up"><p>Trading <span style="font-weight:800;color:#aa8a5c;">Accounts</span></p></div>
-                                <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>Choose the right trading account to match your investment goals. Whether you’re a day-trader looking to profit from short term price movements or a position trader, looking to benefit from the long-term appreciation or depreciation of precious metals, then swiftedgeoption probably has a suitable account for you.</p>
+                                <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>Choose the right trading account to match your investment goals. Whether you’re a day-trader looking to profit from short term price movements or a position trader, looking to benefit from the long-term appreciation or depreciation of precious metals, then crestlineedge probably has a suitable account for you.</p>
 
 <p><strong>Here are the four most popular trading accounts for precious metals traders.</strong></p></div>
         
@@ -246,7 +246,7 @@ style=""
         
                 <div class="tariffs__list">
                                     <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#B14421;">BRONZE</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#B14421;">BRONZE</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariff__bronze.jpg)"></div>
@@ -271,7 +271,7 @@ style=""
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#D8B177;">GOLD</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#D8B177;">GOLD</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/gold.jpg)"></div>
@@ -296,7 +296,7 @@ style=""
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#aaabad;">PREMIUM</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#aaabad;">PREMIUM</strong></p>
 </div>
                 <div class="tariffs__item-content style2">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariffs-premium-2.png)"></div>
@@ -321,7 +321,7 @@ style=""
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong>SILVER</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong>SILVER</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariff__silver.jpg)"></div>
@@ -358,13 +358,13 @@ style=""
 
 <p>If you can’t find the right trading account, don’t worry. We’ve got more options waiting for you.</p>
 
-<p><span style="color:#aa8a5c;"><strong>View all swiftedgeoption trading accounts details</strong></span></p></div>
+<p><span style="color:#aa8a5c;"><strong>View all crestlineedge trading accounts details</strong></span></p></div>
     </div>
 </div>        
             <div id="how-open-trading-account" class="numeral-links style2" style="background-image: url(images/Rectangle%201000-min.png)">
     <div class="container">
                 <div class="numeral-links__title title title_center"  data-aos="fade-up"><p><span style="font-weight:800;color:#aa8a5c;">How To Open</span> A Trading Account?</p></div>
-                        <div class="numeral-links__text"  data-aos="fade-up"><p><span class="fr-tmp fr-sm">F</span>Open your swiftedgeoption trading account in <strong>four simple steps.<span class="fr-tmp fr-em">F</span></strong></p></div>
+                        <div class="numeral-links__text"  data-aos="fade-up"><p><span class="fr-tmp fr-sm">F</span>Open your crestlineedge trading account in <strong>four simple steps.<span class="fr-tmp fr-em">F</span></strong></p></div>
         
                 <div class="numeral-links__link" data-aos="fade-up" data-aos-delay="200">
             <a href="register"  class="btn btn-orange btn-little">Sign up</a>
@@ -399,7 +399,7 @@ style=""
                     <div class="numeral-links__item-number">03</div>
                     <div class="numeral-links__item-content">
                         <div class="numeral-links__item-title">Choose</div>
-                        <div class="numeral-links__item-subtitle">Once your swiftedgeoption trading account is verified, it’s time to choose your trading platform and your preferred trading account.</div>
+                        <div class="numeral-links__item-subtitle">Once your crestlineedge trading account is verified, it’s time to choose your trading platform and your preferred trading account.</div>
                     </div>
                 </a>
             </li>
@@ -439,9 +439,9 @@ style=""
 
     <div class="container">
                 <div class="tariffs__title title title_center" data-aos="fade-up"><p>Trade <span style="font-weight:800;color:#cbac63;">Bonds CFDs Online</span></p></div>
-                        <div class="tariffs__subtitle" data-aos="fade-up" data-aos-delay="100"><p><span class="fr-tmp fr-sm">F</span>swiftedgeoption offers two premium online trading platforms to analyse and trade bonds issued by the world’s most reliable governments. You can expect to find detailed charts showing years of historic price information for all available products when you sign in. The most traded bonds amongst Dalix traders are UK Gilts, Japanese Bonds, US Treasury Notes, Bonds and Bills, German Bund, Euro Bund, and many more.</p>
+                        <div class="tariffs__subtitle" data-aos="fade-up" data-aos-delay="100"><p><span class="fr-tmp fr-sm">F</span>crestlineedge offers two premium online trading platforms to analyse and trade bonds issued by the world’s most reliable governments. You can expect to find detailed charts showing years of historic price information for all available products when you sign in. The most traded bonds amongst Dalix traders are UK Gilts, Japanese Bonds, US Treasury Notes, Bonds and Bills, German Bund, Euro Bund, and many more.</p>
 
-<p>We offer MetaTrader 4, the world’s most popular and advanced trading platform with endless capabilities, and our very own swiftedgeoption trading platform, which is ideal for beginners looking for a modern trading interface.<span class="fr-tmp fr-em">F</span></p></div>
+<p>We offer MetaTrader 4, the world’s most popular and advanced trading platform with endless capabilities, and our very own crestlineedge trading platform, which is ideal for beginners looking for a modern trading interface.<span class="fr-tmp fr-em">F</span></p></div>
                 
         
         
@@ -478,7 +478,7 @@ style=""
             </div>
 
                                     <div class="tariffs__equal-list-item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__equal-list-title"><p>swiftedgeoption Trader</p>
+                <div class="tariffs__equal-list-title"><p>crestlineedge Trader</p>
 </div>
                 <div class="tariffs__equal-list-content style2">
                     <ul>
@@ -525,7 +525,7 @@ style=""
         <div class="simple-text__title title title_center" data-aos="fade-up"><p>Trade Bonds Issued By
 	<br><span style="font-weight:800;color:#aa8a5c;">The Most Stable Governments</span></p></div>        <div class="simple-text__text text" data-aos="fade-up"><div style="max-width: 844px; margin: 0 auto;">
 
-	<p style="text-align: center;">Thousands of government and corporate bonds are floating around the investment marketplace, making it hard to know what to trade. At swiftedgeoption, our team of investment analysts have cherry-picked the most noteworthy bonds issued by the most reliable governments in the world. In our trading platform, you can find bonds from the US, UK, Japan and Germany.</p>
+	<p style="text-align: center;">Thousands of government and corporate bonds are floating around the investment marketplace, making it hard to know what to trade. At crestlineedge, our team of investment analysts have cherry-picked the most noteworthy bonds issued by the most reliable governments in the world. In our trading platform, you can find bonds from the US, UK, Japan and Germany.</p>
 </div></div>
 
                 <div class="simple-text__button" data-aos="fade-up" data-aos-delay="400">

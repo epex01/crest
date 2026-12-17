@@ -293,13 +293,13 @@ style=""
 
     
     <div class="container">
-        <div class="simple-text__title title title_center" data-aos="fade-up"><p>How To Trade <span style="font-weight:800;color:#aa8a5c;">Forex</span>?</p></div>        <div class="simple-text__text text" data-aos="fade-up"><p>When new traders hear about forex trading, their mind naturally drifts to the idea of exchanging banknotes at a bureau-de-change or a currency exchange kiosk at an airport, shopping centre, city centre or at the bank. While this is technically forex, i.e. foreign exchange, it’s not the same as what we do here at swiftedgeoption.</p>
+        <div class="simple-text__title title title_center" data-aos="fade-up"><p>How To Trade <span style="font-weight:800;color:#aa8a5c;">Forex</span>?</p></div>        <div class="simple-text__text text" data-aos="fade-up"><p>When new traders hear about forex trading, their mind naturally drifts to the idea of exchanging banknotes at a bureau-de-change or a currency exchange kiosk at an airport, shopping centre, city centre or at the bank. While this is technically forex, i.e. foreign exchange, it’s not the same as what we do here at crestlineedge.</p>
 
 <p><img src="images/uploaded-files/logo_color2.png" style="width: 300px;" class="fr-fic fr-fil fr-dii" data-result="success"></p>
 
-<p>What we do at swiftedgeoption is offer a platform to speculate on currency exchange rates with a type of derivative known as a contract for difference (CFD). When you open a position with a forex broker, they offer the ability to speculate on price movements without ever delivering physical money, either in the form of cash or electronic money (i.e. to your bank account). That statement may raise more questions than it answers, so let’s continue to explain what forex trading is and how it's possible to trade currencies that you never actually own.</p>
+<p>What we do at crestlineedge is offer a platform to speculate on currency exchange rates with a type of derivative known as a contract for difference (CFD). When you open a position with a forex broker, they offer the ability to speculate on price movements without ever delivering physical money, either in the form of cash or electronic money (i.e. to your bank account). That statement may raise more questions than it answers, so let’s continue to explain what forex trading is and how it's possible to trade currencies that you never actually own.</p>
 
-<p>In order to trade forex, you need a broker (that’s swiftedgeoption), a trading platform (we’ve got a great platform you can use) and some money (never risk more than you can afford to lose).&nbsp;</p>
+<p>In order to trade forex, you need a broker (that’s crestlineedge), a trading platform (we’ve got a great platform you can use) and some money (never risk more than you can afford to lose).&nbsp;</p>
 
 <p>Once you have those three things, you can open positions in the forex market. A position is a contract to buy and then to sell and vice versa, without having an obligation to settle the trade physically. A contract-for-difference is always made up of two components; an opening deal and a closing deal. The purpose of this type of transaction is that it makes it far easier to speculate on various securities without ever having to take physical ownership of them.</p>
 
@@ -313,7 +313,7 @@ style=""
     <div class="container">
         <div class="card-bg__block" data-aos="fade-up">
             <div class="card-bg__title title"><p>hypothetical <span style="font-weight:800;color:#aa8a5c;">Example #2</span></p></div>
-            <div class="card-bg__text"><p><em>A trader funds their swiftedgeoption trading account with 1,000 USD and chooses to have a leverage setting of 1:30, which means the trader only needs to provide a 3.33% margin for any trade they make.</em></p>
+            <div class="card-bg__text"><p><em>A trader funds their crestlineedge trading account with 1,000 USD and chooses to have a leverage setting of 1:30, which means the trader only needs to provide a 3.33% margin for any trade they make.</em></p>
 
 <p><em>The current price of the currency pair EUR/USD is 1.18150. The trader’s technical analysis determines the currency pair will break out into an uptrend and reach the price 1.18800. The trader enters a long position and sets a take-profit target of 1.18750, &nbsp;just below the target price to increase the likelihood of the take-profit from getting hit, if the analysis is correct.</em></p>
 
@@ -357,7 +357,7 @@ style=""
                         
                         
                         <div class="simple-text-cols__content-text">
-                        <p><strong>Forex is traded as a CFD.</strong> The example which was used earlier to describe a forex trade was, in fact, a CFD trade. The term forex clearly defines which financial markets are involved in a CFD trade. However, any financial market can theoretically be traded as a CFD, and many are. At swiftedgeoption, we offer CFD products for commodities like gold, silver and energy products, stock market indexes like the Dow Jones 30 and the NASDAQ 100, Digital Currencies like <span style="font-weight:800;color:#aa8a5c;">Bitcoin&nbsp;</span>and <span style="font-weight:800;color:#aa8a5c;">Ethereum</span>, and more.</p>
+                        <p><strong>Forex is traded as a CFD.</strong> The example which was used earlier to describe a forex trade was, in fact, a CFD trade. The term forex clearly defines which financial markets are involved in a CFD trade. However, any financial market can theoretically be traded as a CFD, and many are. At crestlineedge, we offer CFD products for commodities like gold, silver and energy products, stock market indexes like the Dow Jones 30 and the NASDAQ 100, Digital Currencies like <span style="font-weight:800;color:#aa8a5c;">Bitcoin&nbsp;</span>and <span style="font-weight:800;color:#aa8a5c;">Ethereum</span>, and more.</p>
 
                         </div>
 

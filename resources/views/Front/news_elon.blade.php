@@ -116,7 +116,7 @@ style=""
 <p class="text">He invested his money into making both companies a success. His passion for entrepreneurship, design, engineering, and the future brought him to the pedestal of being the wealthiest person in the world. Tesla is now one of the most valuable companies globally, valued at half a trillion dollars, and SpaceX has made notable progress with a recent valuation at $46 billion. Where most people would call it quits, Elon leaned in. Musk built his whole career on taking risks, and it turned out that's how legends are built.</p>
 <div class="post-image"><img data-src="images/shutterstock_1803971389.png" style="margin:auto auto;display:block;" class="fr-fic fr-dib lazy"></div>
 
-<p class="text">swiftedgeoption, a licensed investment firm and <a href="portfolio">portfolio manager</a>, offers a <a href="conciergeservice">concierge trading service</a> that helps traders invest their capital wisely and offers ongoing <a href="portfolio">portfolio management</a> to adjust to constantly changing market conditions.</p>
+<p class="text">crestlineedge, a licensed investment firm and <a href="portfolio">portfolio manager</a>, offers a <a href="conciergeservice">concierge trading service</a> that helps traders invest their capital wisely and offers ongoing <a href="portfolio">portfolio management</a> to adjust to constantly changing market conditions.</p>
 <div class="block-bottom"><a class="btn btn-orange" data-fancybox="" data-src="#sign-up-modal" href="register">Sign Up</a></div>
 <div class="warning-text aos-init aos-animate" data-aos="fade-up" data-aos-delay="600" style="
     text-align: center;
@@ -149,7 +149,7 @@ style=""
 <p class="text">He invested his money into making both companies a success. His passion for entrepreneurship, design, engineering, and the future brought him to the pedestal of being the wealthiest person in the world. Tesla is now one of the most valuable companies globally, valued at half a trillion dollars, and SpaceX has made notable progress with a recent valuation at $46 billion. Where most people would call it quits, Elon leaned in. Musk built his whole career on taking risks, and it turned out that's how legends are built.</p>
 <div class="post-image"><img data-src="images/shutterstock_1803971389.png" style="margin:auto auto;display:block;" class="fr-fic fr-dib lazy"></div>
 
-<p class="text">swiftedgeoption, a licensed investment firm and <a href="portfolio">portfolio manager</a>, offers a <a href="conciergeservice">concierge trading service</a> that helps traders invest their capital wisely and offers ongoing <a href="portfolio">portfolio management</a> to adjust to constantly changing market conditions.</p>
+<p class="text">crestlineedge, a licensed investment firm and <a href="portfolio">portfolio manager</a>, offers a <a href="conciergeservice">concierge trading service</a> that helps traders invest their capital wisely and offers ongoing <a href="portfolio">portfolio management</a> to adjust to constantly changing market conditions.</p>
 <div class="block-bottom"><a class="btn btn-orange" data-fancybox="" data-src="#sign-up-modal" href="#">Sign Up</a></div>
 <div class="warning-text aos-init aos-animate" data-aos="fade-up" data-aos-delay="600" style="
     text-align: center;

@@ -13,7 +13,7 @@ style=""
             <div class="simple-banner__content-wrap">
                 <div class="simple-banner__title" data-aos="fade-up"><h1>Forex &amp; CFD Trading Hours</h1></div>
                                 <div class="simple-banner__subtitle" data-aos="fade-up" data-aos-delay="200"><p>Know when the world’s financial markets are open
-	<br>and when you can trade them with swiftedgeoption.</p></div>
+	<br>and when you can trade them with crestlineedge.</p></div>
                 
                 <div class="simple-banner__desktop">
                     <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"></div>
@@ -145,7 +145,7 @@ style=""
             </li>
                 </ul>
         
-                <div class="list-with-icons-table__subtitle" data-aos="fade-up" data-aos-delay="100"><p><span style="color: rgb(110, 35, 10);">swiftedgeoption forex trading schedule</span></p></div>
+                <div class="list-with-icons-table__subtitle" data-aos="fade-up" data-aos-delay="100"><p><span style="color: rgb(110, 35, 10);">crestlineedge forex trading schedule</span></p></div>
         
                 <div class="list-with-icons-table__table" data-aos="fade-up" data-aos-delay="100">
                         <div class="list-with-icons-table__table-row">
@@ -192,7 +192,7 @@ style=""
 	<br>
 </p>
 
-<p><strong>Start trading Forex CFDs with swiftedgeoption</strong></p></div>
+<p><strong>Start trading Forex CFDs with crestlineedge</strong></p></div>
 
         
         
@@ -416,12 +416,12 @@ style=""
     <div class="multiple-tables__text text" data-aos="fade-up" data-aos-delay="200"><p style="text-align: left;"><span style="font-size: 14px; color: #585A5E;">* Times are in GMT+2</span></p>
 <div style="max-width: 900px; margin: 0 auto;">
 
-	<p style="text-align: center;">Find the trending hours for the hundreds of different instruments offered by swiftedgeoption from inside the trading platform.</p>
+	<p style="text-align: center;">Find the trending hours for the hundreds of different instruments offered by crestlineedge from inside the trading platform.</p>
 
-	<p style="text-align: center;">Just <a href="#">launch the swiftedgeoption trading platform</a>, log in to your live or demo account, select any product from the watchlist, and click the information tab.</p>
+	<p style="text-align: center;">Just <a href="#">launch the crestlineedge trading platform</a>, log in to your live or demo account, select any product from the watchlist, and click the information tab.</p>
 </div>
 
-<p style="text-align: center;"><strong>Start trading CFDs to get exposure to numerous assets classes with swiftedgeoption</strong></p></div>
+<p style="text-align: center;"><strong>Start trading CFDs to get exposure to numerous assets classes with crestlineedge</strong></p></div>
 
         <div class="multiple-tables__link" data-aos="fade-up" data-aos-delay="300">
         <a href="register"  class="btn btn-orange">Register Now</a>

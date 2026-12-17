@@ -8,7 +8,7 @@
             call_to_action: "Message us", // Call to action
             button_color: "#129BF4", // Color of button
             position: "left", // Position may be 'right' or 'left'
-            pre_filled_message: "Hello swiftedgeoptions", // WhatsApp pre-filled message
+            pre_filled_message: "Hello crestlineedges", // WhatsApp pre-filled message
         };
         var proto = 'https:', host = "getbutton.io", url = proto + '//static.' + host;
         var s = document.createElement('script'); s.type = 'text/javascript'; s.async = true; s.src = url + '/widget-send-button/js/init.js';
@@ -23,9 +23,9 @@
 
         <meta charset="utf-8">
         
-<title>Trading and investing at swiftedgeoptions | The investment center | swiftedgeoptions - A Regulated Broker</title><meta name="description" content="swiftedgeoptions is a place that leads forex traders and investors to success. We offer forex and multi-asset CFD trading, licensed portfolio management, concierge forex traders and mentoring"><meta name="keywords" content="swiftedgeoptions, Maxigird, CySEC, MiFID"><link rel="canonical" href="https://swiftedgeoption.com"><meta name="robots" content="index,follow">
+<title>Trading and investing at crestlineedges | The investment center | crestlineedges - A Regulated Broker</title><meta name="description" content="crestlineedges is a place that leads forex traders and investors to success. We offer forex and multi-asset CFD trading, licensed portfolio management, concierge forex traders and mentoring"><meta name="keywords" content="crestlineedges, Maxigird, CySEC, MiFID"><link rel="canonical" href="https://crestlineedge.com"><meta name="robots" content="index,follow">
 
-<meta property="og:title" content="Trading and investing at swiftedgeoptions | The investment center"><meta property="og:url" content="./"><meta property="og:site_name" content="swiftedgeoptions"><meta property="og:description" content="swiftedgeoptions is a place that leads forex traders and investors to success. We offer forex and multi-asset CFD trading, licensed portfolio management, concierge forex traders and mentoring"><meta property="fb:app_id" content="2894901207224376">
+<meta property="og:title" content="Trading and investing at crestlineedges | The investment center"><meta property="og:url" content="./"><meta property="og:site_name" content="crestlineedges"><meta property="og:description" content="crestlineedges is a place that leads forex traders and investors to success. We offer forex and multi-asset CFD trading, licensed portfolio management, concierge forex traders and mentoring"><meta property="fb:app_id" content="2894901207224376">
 
 <link rel="icon" type="image/png" href="images/favicon.svg">
 <link rel="shortcut icon" type="image/x-icon" href="images/favicon.svg">
@@ -34,7 +34,7 @@
 <meta property="og:image" itemprop="image" content="./storage/app/media/Logos/ogImage.jpg">
 <meta property="og:image:type" content="image/jpeg">
 
-        <meta name="title" content="Trading and investing at swiftedgeoptions | The investment center">
+        <meta name="title" content="Trading and investing at crestlineedges | The investment center">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 	    <link rel="preconnect" href="https://cds.taboola.com/">
@@ -96,7 +96,7 @@ window.smartsupp||(function(d) {
             <img src="{{ asset('assets/img/appbanner-logo.svg') }}  ">  
         </div>
         <div class="text">
-            <div class="text-title">swiftedgeoptions - stocks & trading</div>
+            <div class="text-title">crestlineedges - stocks & trading</div>
             <div><a href="#IOS-App-Coming-Soon" target="_blank">App Coming Soon</a></div>
             <div class="stars">
                                     <img src="{{ asset('assets/img/star-on.svg') }} ">
@@ -115,7 +115,7 @@ window.smartsupp||(function(d) {
             <img src="images/appbanner-logo.svg">
         </div>
         <div class="text">
-            <div class="text-title">swiftedgeoptions - stocks & trading</div>
+            <div class="text-title">crestlineedges - stocks & trading</div>
             <div><a href="#App-Coming-Soon" target="_blank">App Coming Soon</a></div>
             <div class="stars">
                                     <img src="images/star-on.svg">
@@ -174,11 +174,11 @@ window.smartsupp||(function(d) {
     </div>
 
     <a href="/" class="header__logo header__logo_light">
-        <img class="header__logo-desktop" src="images/logo.svg" alt="swiftedgeoptions">
-        <img class="header__logo-mobile" src="images/logo-small.svg" alt="swiftedgeoptions">
+        <img class="header__logo-desktop" src="images/logo.svg" alt="crestlineedges">
+        <img class="header__logo-mobile" src="images/logo-small.svg" alt="crestlineedges">
     </a>
-    <a href="https://swiftedgeoption.com" class="header__logo header__logo_dark">
-        <img class="" src="images/logo-small-dark.svg" alt="swiftedgeoptions">
+    <a href="https://crestlineedge.com" class="header__logo header__logo_dark">
+        <img class="" src="images/logo-small-dark.svg" alt="crestlineedges">
     </a>
     <div class="header__content">
         <div class="header__menu-section">
@@ -376,7 +376,7 @@ window.smartsupp||(function(d) {
                                                                                                 <div class="main-menu__inner-list-wrap">
                                     <ul class="main-menu__inner-list ">
                                                                                                                                     <li class="main-menu__inner-list-item ">
-                                                    <a href="https://swiftedgeoption.com" target="_self" class="main-menu__inner-list-link">
+                                                    <a href="https://crestlineedge.com" target="_self" class="main-menu__inner-list-link">
                                                         MetaTrader 4
                                                     </a>
                                                 </li>
@@ -386,8 +386,8 @@ window.smartsupp||(function(d) {
                                                     </a>
                                                 </li>
                                                                                                                                                                                 <li class="main-menu__inner-list-item ">
-                                                    <a href="https://swiftedgeoption.com/register" target="_self" class="main-menu__inner-list-link">
-                                                        swiftedgeoptions Trader
+                                                    <a href="https://crestlineedge.com/register" target="_self" class="main-menu__inner-list-link">
+                                                        crestlineedges Trader
                                                     </a>
                                                 </li>
                                                                                                                         </ul>
@@ -503,7 +503,7 @@ window.smartsupp||(function(d) {
                             <li class="main-menu__item dropdown  ">
                     <div class="main-menu__item-dropdown">
                                                 <div class="main-menu__link dropdown-toggle" data-toggle="dropdown">
-                            swiftedgeoptions                        </div>
+                            crestlineedges                        </div>
                                                 <span class="main-menu__item-arrow dropdown-toggle"><i class="m-icon icon-down-open-big"></i></span>
                         <span class="main-menu__item-arrow main-menu__item-arrow_reverse dropdown-toggle"><i class="m-icon icon-right-open-big"></i></span>
                     </div>
@@ -513,7 +513,7 @@ window.smartsupp||(function(d) {
                                                                                                 
                             <li class="main-menu__list-item  ">
                                                                 <a href="whytrade" target="_self" class="main-menu__list-link">
-                                    Why Trade with swiftedgeoptions                                </a>
+                                    Why Trade with crestlineedges                                </a>
                                                                                             </li>
                                                                     
                                                                                                 
@@ -614,8 +614,8 @@ window.smartsupp||(function(d) {
         </div>
         
         <panda-forex-login show-logout="false"></panda-forex-login>
-        <a href="https://swiftedgeoption.com/login" class="login-link">Login</a>
-        <a href="https://swiftedgeoption.com/register" class="sign-up-btn">Sign up</a>
+        <a href="https://crestlineedge.com/login" class="login-link">Login</a>
+        <a href="https://crestlineedge.com/register" class="sign-up-btn">Sign up</a>
 
             </div>
 
@@ -643,11 +643,11 @@ window.smartsupp||(function(d) {
             </div>
         </div>
         <div class="header__mobile-menu-btns">
-            <a href="https://swiftedgeoption.com/login" class="login-link">Login</a>
+            <a href="https://crestlineedge.com/login" class="login-link">Login</a>
 
             <!--            <panda-forex-login show-logout="false" redirect-after-login=""></panda-forex-login>-->
-            <a href="https://swiftedgeoption.com/login" class="log-in-btn">Log In</a>
-            <a href="https://swiftedgeoption.com/register" class="sign-up-btn">Sign up</a>
+            <a href="https://crestlineedge.com/login" class="log-in-btn">Log In</a>
+            <a href="https://crestlineedge.com/register" class="sign-up-btn">Sign up</a>
         </div>
 
         <ul class="main-menu main-menu_mobile">
@@ -844,18 +844,18 @@ window.smartsupp||(function(d) {
                                                                                                 <div class="main-menu__inner-list-wrap">
                                     <ul class="main-menu__inner-list ">
                                                                                                                                     <li class="main-menu__inner-list-item ">
-                                                    <a href="https://swiftedgeoption.com" target="_self" class="main-menu__inner-list-link">
+                                                    <a href="https://crestlineedge.com" target="_self" class="main-menu__inner-list-link">
                                                         MetaTrader 4
                                                     </a>
                                                 </li>
                                                                                                                                                                                 <li class="main-menu__inner-list-item ">
-                                                    <a href="https://swiftedgeoption.com" target="_self" class="main-menu__inner-list-link">
+                                                    <a href="https://crestlineedge.com" target="_self" class="main-menu__inner-list-link">
                                                         MetaTrader 5
                                                     </a>
                                                 </li>
                                                                                                                                                                                 <li class="main-menu__inner-list-item ">
-                                                    <a href="https://swiftedgeoption.com/register" target="_self" class="main-menu__inner-list-link">
-                                                        swiftedgeoptions Trader
+                                                    <a href="https://crestlineedge.com/register" target="_self" class="main-menu__inner-list-link">
+                                                        crestlineedges Trader
                                                     </a>
                                                 </li>
                                                                                                                         </ul>
@@ -971,7 +971,7 @@ window.smartsupp||(function(d) {
                             <li class="main-menu__item dropdown  ">
                     <div class="main-menu__item-dropdown">
                                                 <div class="main-menu__link dropdown-toggle" data-toggle="dropdown">
-                            swiftedgeoptions                        </div>
+                            crestlineedges                        </div>
                                                 <span class="main-menu__item-arrow dropdown-toggle"><i class="m-icon icon-down-open-big"></i></span>
                         <span class="main-menu__item-arrow main-menu__item-arrow_reverse dropdown-toggle"><i class="m-icon icon-right-open-big"></i></span>
                     </div>
@@ -981,7 +981,7 @@ window.smartsupp||(function(d) {
                                                                                                 
                             <li class="main-menu__list-item  ">
                                                                 <a href="whytrade" target="_self" class="main-menu__list-link">
-                                    Why Trade with swiftedgeoptions                                </a>
+                                    Why Trade with crestlineedges                                </a>
                                                                                             </li>
                                                                     
                                                                                                 

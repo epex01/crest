@@ -28,7 +28,7 @@
 </div>        
             <div id="why-block"  class="why-block">
     <div class="container">
-        <div class="why-block__title" data-aos="fade-up"><p>Why&nbsp;<span style="color:#aa8a5c;"><strong>swiftedgeoption?</strong></span></p></div>
+        <div class="why-block__title" data-aos="fade-up"><p>Why&nbsp;<span style="color:#aa8a5c;"><strong>crestlineedge?</strong></span></p></div>
         <div class="why-block__image" data-aos="fade-up" data-aos-delay="200">
             <img src="images/why-block__image-min.png" alt="" class="lazy">
         </div>
@@ -42,7 +42,7 @@
 
                 </div>
                 <div class="why-block__list-text">
-                    <p>swiftedgeoption is regulated by <span style="font-weight:500;"><em>CySEC</em></span> and in full compliance with <span style="font-weight:500;"><em>MiFID II</em></span>.</p>
+                    <p>crestlineedge is regulated by <span style="font-weight:500;"><em>CySEC</em></span> and in full compliance with <span style="font-weight:500;"><em>MiFID II</em></span>.</p>
 
                 </div>
             </li>
@@ -300,11 +300,11 @@
                     <div class="numbers__list-title">Trading Platforms</div>
                     <div class="numbers__list-text"><p>Choose, analyse, and trade over 1,000 financial instruments anytime, anywhere via single platform.&nbsp;</p>
 
-<p><strong>swiftedgeoption Metatrader</strong> 4 is available as web trader, mobile trading app, and desktop platform.</p>
+<p><strong>crestlineedge Metatrader</strong> 4 is available as web trader, mobile trading app, and desktop platform.</p>
 </div>
 
                     
-                                        <a href="https://download.mql5.com/cdn/web/14742/mt4/swiftedgeoption4setup.exe" class="btn btn-white btn-big">Download Now</a>
+                                        <a href="https://download.mql5.com/cdn/web/14742/mt4/crestlineedge4setup.exe" class="btn btn-white btn-big">Download Now</a>
                                     </div>
                 <div class="numbers__list-image">
                     <img src="images/number1.svg" alt="Trading Platforms">

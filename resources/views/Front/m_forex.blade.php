@@ -11,16 +11,16 @@ style=""
     <div class="container">
                 <div class="simple-banner__content">
             <div class="simple-banner__content-wrap">
-                <div class="simple-banner__title" data-aos="fade-up"><h1>Trade Forex with swiftedgeoption</h1></div>
+                <div class="simple-banner__title" data-aos="fade-up"><h1>Trade Forex with crestlineedge</h1></div>
                                 <div class="simple-banner__subtitle" data-aos="fade-up" data-aos-delay="200"><p>Trade with a broker that provides you with the right environment to help you prosper in the turbulent forex market.</p></div>
                 
                 <div class="simple-banner__desktop">
-                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><div style="max-width: 515px;">With a swiftedgeoption CFD trading account, you can access <strong>more than fifty
+                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><div style="max-width: 515px;">With a crestlineedge CFD trading account, you can access <strong>more than fifty
 forex pairs</strong> to speculate on the global currency exchange markets.</div>
 <div style="max-width: 515px;">
 	<br>
 </div>
-<div style="max-width: 515px;"><strong>Start trading forex with swiftedgeoption</strong></div></div>
+<div style="max-width: 515px;"><strong>Start trading forex with crestlineedge</strong></div></div>
 
                     
                     
@@ -54,12 +54,12 @@ forex pairs</strong> to speculate on the global currency exchange markets.</div>
                 
         <div class="simple-banner__content simple-banner__mobile">
             <div class="simple-banner__content-wrap">
-                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><div style="max-width: 515px;">With a swiftedgeoption CFD trading account, you can access <strong>more than fifty
+                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><div style="max-width: 515px;">With a crestlineedge CFD trading account, you can access <strong>more than fifty
 forex pairs</strong> to speculate on the global currency exchange markets.</div>
 <div style="max-width: 515px;">
 	<br>
 </div>
-<div style="max-width: 515px;"><strong>Start trading forex with swiftedgeoption</strong></div></div>
+<div style="max-width: 515px;"><strong>Start trading forex with crestlineedge</strong></div></div>
 
                             <!---->
                                 <div class="simple-banner__combined-links">
@@ -131,7 +131,7 @@ forex pairs</strong> to speculate on the global currency exchange markets.</div>
 
                     </div>
                     <div class="list-with-icons__list-text">
-                        <p>Trade your favourite currency pairs on either MetaTrader 4, MetaTrader 5 or our very own swiftedgeoption web trading platform.</p>
+                        <p>Trade your favourite currency pairs on either MetaTrader 4, MetaTrader 5 or our very own crestlineedge web trading platform.</p>
 
                     </div>
                                     </div>
@@ -176,7 +176,7 @@ forex pairs</strong> to speculate on the global currency exchange markets.</div>
 
                     </div>
                     <div class="list-with-icons__list-text">
-                        <p>Every swiftedgeoption customer receives the same premium support from our specialists. Some accounts qualify for relationship managers and mentorship.</p>
+                        <p>Every crestlineedge customer receives the same premium support from our specialists. Some accounts qualify for relationship managers and mentorship.</p>
 
                     </div>
                                     </div>
@@ -190,7 +190,7 @@ forex pairs</strong> to speculate on the global currency exchange markets.</div>
 
     <div class="container">
                 <div class="tariffs__title title title_center" data-aos="fade-up"><p>Trading <span style="font-weight:800;color:#aa8a5c;">Accounts</span></p></div>
-                                <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>Choose the right trading account to match your investment goals. Whether you’re a day-trader looking to profit from short term price movements or a position trader, looking to benefit from the long-term appreciation or depreciation of precious metals, then swiftedgeoption probably has a suitable account for you.</p>
+                                <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>Choose the right trading account to match your investment goals. Whether you’re a day-trader looking to profit from short term price movements or a position trader, looking to benefit from the long-term appreciation or depreciation of precious metals, then crestlineedge probably has a suitable account for you.</p>
 
 <p><strong>Here are the four most popular trading accounts for precious metals traders.</strong></p></div>
         
@@ -198,7 +198,7 @@ forex pairs</strong> to speculate on the global currency exchange markets.</div>
         
                 <div class="tariffs__list">
                                     <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#B14421;">BRONZE</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#B14421;">BRONZE</strong></p>
 </div>
                 <div class="tariffs__item-content ">
                     <div class="tariffs__item-bg" style="background-image: url(../storage/app/media/portfolio-page/tariff__bronze.jpg)"></div>
@@ -223,7 +223,7 @@ forex pairs</strong> to speculate on the global currency exchange markets.</div>
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#D8B177;">GOLD</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#D8B177;">GOLD</strong></p>
 </div>
                 <div class="tariffs__item-content ">
                     <div class="tariffs__item-bg" style="background-image: url(../storage/app/media/agriculture/gold.jpg)"></div>
@@ -248,7 +248,7 @@ forex pairs</strong> to speculate on the global currency exchange markets.</div>
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#aaabad;">PREMIUM</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#aaabad;">PREMIUM</strong></p>
 </div>
                 <div class="tariffs__item-content style2">
                     <div class="tariffs__item-bg" style="background-image: url(../storage/app/media/agriculture/tariffs-premium-2.png)"></div>
@@ -273,7 +273,7 @@ forex pairs</strong> to speculate on the global currency exchange markets.</div>
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong>SILVER</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong>SILVER</strong></p>
 </div>
                 <div class="tariffs__item-content ">
                     <div class="tariffs__item-bg" style="background-image: url(../storage/app/media/portfolio-page/tariff__silver.jpg)"></div>
@@ -309,13 +309,13 @@ forex pairs</strong> to speculate on the global currency exchange markets.</div>
 </p>
 
 <p>If you can’t find the right trading account, don’t worry. We’ve got more options waiting for you.
-	<br><strong style="color:#aa8a5c;">View all swiftedgeoption trading accounts</strong></p></div>
+	<br><strong style="color:#aa8a5c;">View all crestlineedge trading accounts</strong></p></div>
     </div>
 </div>        
             <div id="How -open-account" class="numeral-links style2" style="background-image: url(../storage/app/media/indices/stocks-benefits-min.jpg)">
     <div class="container">
                 <div class="numeral-links__title title title_center"  data-aos="fade-up"><p><span style="font-weight:800;color:#aa8a5c;">How To Open</span> A Trading Account?</p></div>
-                        <div class="numeral-links__text"  data-aos="fade-up"><p>Open your swiftedgeoption trading account in <strong>four simple steps.</strong></p></div>
+                        <div class="numeral-links__text"  data-aos="fade-up"><p>Open your crestlineedge trading account in <strong>four simple steps.</strong></p></div>
         
                 <div class="numeral-links__link" data-aos="fade-up" data-aos-delay="200">
             <a href="register"  class="btn btn-orange btn-little">Open a Trading Account</a>
@@ -350,7 +350,7 @@ forex pairs</strong> to speculate on the global currency exchange markets.</div>
                     <div class="numeral-links__item-number">03</div>
                     <div class="numeral-links__item-content">
                         <div class="numeral-links__item-title">Choose</div>
-                        <div class="numeral-links__item-subtitle">Once your swiftedgeoption trading account is verified, it’s time to choose your trading platform and your preferred trading account. </div>
+                        <div class="numeral-links__item-subtitle">Once your crestlineedge trading account is verified, it’s time to choose your trading platform and your preferred trading account. </div>
                     </div>
                 </a>
             </li>
@@ -410,12 +410,12 @@ forex pairs</strong> to speculate on the global currency exchange markets.</div>
 
     <div class="container">
                 <div class="tariffs__title title title_center" data-aos="fade-up"><p>Trade Forex On The <span style="font-weight:800;color:#cbac63;">Most Reliable Trading Platforms</span></p></div>
-                        <div class="tariffs__subtitle" data-aos="fade-up" data-aos-delay="100"><p>swiftedgeoption offers two premium trading platforms to analyse and trade on the global foreign exchange market.</p>
+                        <div class="tariffs__subtitle" data-aos="fade-up" data-aos-delay="100"><p>crestlineedge offers two premium trading platforms to analyse and trade on the global foreign exchange market.</p>
 
 <p>
 	<br>
 </p></div>
-                        <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>We offer MetaTrader 4, the world’s most popular and advanced trading platform with endless capabilities, and our very own swiftedgeoption trading platform, which is ideal for beginners looking for a modern trading interface.</p></div>
+                        <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>We offer MetaTrader 4, the world’s most popular and advanced trading platform with endless capabilities, and our very own crestlineedge trading platform, which is ideal for beginners looking for a modern trading interface.</p></div>
         
         
         
@@ -452,7 +452,7 @@ forex pairs</strong> to speculate on the global currency exchange markets.</div>
             </div>
 
                                     <div class="tariffs__equal-list-item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__equal-list-title"><p>swiftedgeoption Trader</p>
+                <div class="tariffs__equal-list-title"><p>crestlineedge Trader</p>
 </div>
                 <div class="tariffs__equal-list-content style2">
                     <ul>

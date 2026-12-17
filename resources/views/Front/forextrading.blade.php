@@ -153,11 +153,11 @@ style="background-image: url(images/banner-bg-personal-trader-min.jpg);"
             <div id="forex-trading-with-dualix" class="list-with-icons style4 theme2"
      style="background-image: url(images/ForexTrading-bg-min.jpg);">
     <div class="container">
-        <div class="list-with-icons__title title title_center" data-aos="fade-up"><p>Forex Trading <span style="font-weight:800;color:#cbac63;">with swiftedgeoption</span></p></div>
+        <div class="list-with-icons__title title title_center" data-aos="fade-up"><p>Forex Trading <span style="font-weight:800;color:#cbac63;">with crestlineedge</span></p></div>
 
                 <div class="list-with-icons__subtitle" data-aos="fade-up" data-aos-delay="100"><p style="text-align: center;">Participate in the massive $6.6 trillion forex market.</p></div>
         
-                <div class="list-with-icons__text" data-aos="fade-up" data-aos-delay="100"><p style="text-align: center;">In the world’s most prominent financial battlefield, your armour and weapons decide if you win or lose. swiftedgeoption equips you with competitive trading conditions, a wide range of intuitive trading tools, and full education packages. Get outstanding support, sharpen your forex trading skills and knowledge, and trade your way to prosperity!</p></div>
+                <div class="list-with-icons__text" data-aos="fade-up" data-aos-delay="100"><p style="text-align: center;">In the world’s most prominent financial battlefield, your armour and weapons decide if you win or lose. crestlineedge equips you with competitive trading conditions, a wide range of intuitive trading tools, and full education packages. Get outstanding support, sharpen your forex trading skills and knowledge, and trade your way to prosperity!</p></div>
         
         <ul class="list-with-icons__list">
                     <li class="list-with-icons__list-item" data-aos="fade-right" data-aos-delay="550">
@@ -171,7 +171,7 @@ style="background-image: url(images/banner-bg-personal-trader-min.jpg);"
 
                     </div>
                     <div class="list-with-icons__list-text">
-                        <p>The swiftedgeoption customer support team is ready to help you five days a week, 24 hours a day via chat, phone, and email in multiple languages.</p>
+                        <p>The crestlineedge customer support team is ready to help you five days a week, 24 hours a day via chat, phone, and email in multiple languages.</p>
 
                     </div>
                                     </div>
@@ -187,7 +187,7 @@ style="background-image: url(images/banner-bg-personal-trader-min.jpg);"
 
                     </div>
                     <div class="list-with-icons__list-text">
-                        <p>swiftedgeoption is licensed and regulated by the Cyprus Securities and Exchange Commission (CySEC).</p>
+                        <p>crestlineedge is licensed and regulated by the Cyprus Securities and Exchange Commission (CySEC).</p>
 
                     </div>
                                     </div>
@@ -216,12 +216,12 @@ style="background-image: url(images/banner-bg-personal-trader-min.jpg);"
     <div class="container">
 
                 <div class="trade-currency__title title title_center" data-aos="fade-up"><p>Forex <span style="font-weight:800;color:#aa8a5c;">Trading Conditions</span></p></div>
-                        <div class="trade-currency__text title_center" data-aos="fade-up" data-aos-delay="100"><p>View the competitive trading conditions for the currency-pairs offered by swiftedgeoption below.</p></div>
+                        <div class="trade-currency__text title_center" data-aos="fade-up" data-aos-delay="100"><p>View the competitive trading conditions for the currency-pairs offered by crestlineedge below.</p></div>
         
         <div class="trade-currency__table" data-aos="fade-up">
             <script src="https://widget.bm-tech.co/trade-currency-table?token=yAzuswUOKfRn46ofvCSkal1HYhwclV3mYODeHXOYTA5mGX" crossorigin="anonymous"></script>
         </div>
-                <div class="trade-currency__bottom-text" data-aos="fade-up" data-aos-delay="200"><p>* Based on swiftedgeoption Gold Account for Professional Traders following MiFID II regulation.</p></div>
+                <div class="trade-currency__bottom-text" data-aos="fade-up" data-aos-delay="200"><p>* Based on crestlineedge Gold Account for Professional Traders following MiFID II regulation.</p></div>
         
         
                 <div class="combined-links-container">
@@ -268,21 +268,21 @@ style="background-image: url(images/banner-bg-personal-trader-min.jpg);"
             <div>
                                                 <div class="simple-block__subtitle" data-aos="fade-left"><p><strong style="color: #aa8a5c;">Trading Platforms</strong></p></div>
                 
-                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>A full-featured trading terminal is a necessity for a successful CFD trading experience. swiftedgeoption Traders enjoy the versatility of the world-renowned trading platform MetaTrader 4.</p></div>
+                <div class="simple-block__text text" data-aos="fade-left" data-aos-delay="100"><p>A full-featured trading terminal is a necessity for a successful CFD trading experience. crestlineedge Traders enjoy the versatility of the world-renowned trading platform MetaTrader 4.</p></div>
 
                                 <ul class="simple-block__list">
                                         <li class="simple-block__list-item style2" data-aos="fade-left" data-aos-delay="450">
-                        <div class="simple-block__list-caption"><p>swiftedgeoption MT4 Web Trading: <span style="font-weight: normal;">Desktop versatility infused into web browser accessibility.</span></p>
+                        <div class="simple-block__list-caption"><p>crestlineedge MT4 Web Trading: <span style="font-weight: normal;">Desktop versatility infused into web browser accessibility.</span></p>
 </div>
                         
                                             </li>
                                         <li class="simple-block__list-item style2" data-aos="fade-left" data-aos-delay="600">
-                        <div class="simple-block__list-caption"><p>swiftedgeoption MT4 Desktop: <span style="font-weight: normal;">The most favoured platform for traders who seek enhanced tools and customisation.</span></p>
+                        <div class="simple-block__list-caption"><p>crestlineedge MT4 Desktop: <span style="font-weight: normal;">The most favoured platform for traders who seek enhanced tools and customisation.</span></p>
 </div>
                         
                                             </li>
                                         <li class="simple-block__list-item style2" data-aos="fade-left" data-aos-delay="750">
-                        <div class="simple-block__list-caption"><p>swiftedgeoption MT4 Mobile: <span style="font-weight: normal;">Trade on the go, access the markets wherever you are, whenever you want.</span></p>
+                        <div class="simple-block__list-caption"><p>crestlineedge MT4 Mobile: <span style="font-weight: normal;">Trade on the go, access the markets wherever you are, whenever you want.</span></p>
 </div>
                         
                                             </li>
@@ -362,7 +362,7 @@ style="background-image: url(images/banner-bg-personal-trader-min.jpg);"
             <div class="offer__block-top">
                 <div class="offer__title title title_center"><p>Forex <strong style="color: #aa8a5c;">Education</strong></p></div>
                 <div class="offer__subtitle text"></div>
-                <div class="offer__text text"><p>At swiftedgeoption, we believe freedom comes with power, and power comes with knowledge. To support your personal growth as a trader, our market professionals have curated a wide range of educational materials for you.</p></div>
+                <div class="offer__text text"><p>At crestlineedge, we believe freedom comes with power, and power comes with knowledge. To support your personal growth as a trader, our market professionals have curated a wide range of educational materials for you.</p></div>
 
                 <div class="offer__list">
                                         <div class="offer__list-title">Introductory courses</div>
@@ -422,7 +422,7 @@ style="background-image: url(images/banner-bg-personal-trader-min.jpg);"
      style="background-image: url(images/cfd/licensed-blocks-bg-min.png);">
     <div class="container">
         <div class="licenced-blocks__title title title_center" data-aos="fade-up"><p>Licensed
-	<br><span style="font-weight:800;color:#aa8a5c;">Portfolio Management</span></p></div>        <div class="licenced-blocks__text" data-aos="fade-up"><p style="text-align: center;">Do you want to trade or invest in the financial markets but don’t have enough time? The swiftedgeoption portfolio management service might be the solution you’re looking for.</p></div>    </div>
+	<br><span style="font-weight:800;color:#aa8a5c;">Portfolio Management</span></p></div>        <div class="licenced-blocks__text" data-aos="fade-up"><p style="text-align: center;">Do you want to trade or invest in the financial markets but don’t have enough time? The crestlineedge portfolio management service might be the solution you’re looking for.</p></div>    </div>
 
         <ul class="licensed-blocks__list">
                 <li class="licensed-blocks__list-item style1" data-aos="fade-left" data-aos-delay="450">
@@ -430,7 +430,7 @@ style="background-image: url(images/banner-bg-personal-trader-min.jpg);"
                 <div class="licensed-blocks__list-wrap">
                     <div class="licensed-blocks__list-caption"><p>What is a <span style="color:#aa8a5c;">Licensed Portfolio Management (LPM)?</span></p>
 </div>
-                                        <div class="licensed-blocks__list-text"><p>swiftedgeoption Licensed Portfolio Management is a unique VIP trading service with a limited number of participants. The LPM service allows you to recruit a professional portfolio manager from the team of market professionals and swiftedgeoption to manage your trading portfolio.</p>
+                                        <div class="licensed-blocks__list-text"><p>crestlineedge Licensed Portfolio Management is a unique VIP trading service with a limited number of participants. The LPM service allows you to recruit a professional portfolio manager from the team of market professionals and crestlineedge to manage your trading portfolio.</p>
 </div>
                                     </div>
             </div>
@@ -457,13 +457,13 @@ style="background-image: url(images/banner-bg-personal-trader-min.jpg);"
     </div>        
             <div id="how-can-you-join-the-dualix-LPM-service" class="arrows style2 disable_hover  four_cols " style="background-image: url(images/arrow-bg.png)">
     <div class="container">
-        <div class="arrows__title title title_center" data-aos="fade-up"><p>How can you <span style="font-weight:800;color:#aa8a5c;">join the swiftedgeoption<br>LPM service?</span></p></div>
+        <div class="arrows__title title title_center" data-aos="fade-up"><p>How can you <span style="font-weight:800;color:#aa8a5c;">join the crestlineedge<br>LPM service?</span></p></div>
 
         <ul class="arrows__list">
                     <li class="arrows__item" data-aos="fade-left" data-aos-delay="450" style="z-index: 4">
                 <div class="arrows__item-block">
                                         <div class="arrows__item-number">1</div>
-                                        <div class="arrows__item-title"><p>Sign up with swiftedgeoption, verify
+                                        <div class="arrows__item-title"><p>Sign up with crestlineedge, verify
 	<br>your identity and open
 	<br>a Silver Account by depositing
 	<br>a minimum of $2,500.</p>
@@ -553,7 +553,7 @@ style="background-image: url(images/banner-bg-personal-trader-min.jpg);"
                                         <li class="simple-block__list-item style3" data-aos="fade-left" data-aos-delay="1050">
                         <div class="simple-block__list-caption"><p>How to trade forex?</p>
 </div>
-                                                <div class="simple-block__list-text"><p>Forex trading is performed through forex brokers. swiftedgeoption is a regulated forex broker and offers forex CFDs on EUR/USD, GBP/USD, USD/JPY and many other major, minor, cross, and exotic currency pairs. Moreover, when you trade forex with swiftedgeoption, you can utilise leverage to increase the size of your positions and increase your potential to profit on the forex market.</p>
+                                                <div class="simple-block__list-text"><p>Forex trading is performed through forex brokers. crestlineedge is a regulated forex broker and offers forex CFDs on EUR/USD, GBP/USD, USD/JPY and many other major, minor, cross, and exotic currency pairs. Moreover, when you trade forex with crestlineedge, you can utilise leverage to increase the size of your positions and increase your potential to profit on the forex market.</p>
 </div>
                         
                                             </li>
@@ -648,7 +648,7 @@ style="background-image: url(images/banner-bg-personal-trader-min.jpg);"
                         <div class="faq__list-header-icon"></div>
                     </div>
                     <div class="accordion__item-body-wrapper faq__list-body">
-                        <div class="accordion__item-body text"><p>Spread is the difference between the selling price and the buying price of a currency pair. In Forex trading platforms, each pair would have two prices: Bid is the selling price and Ask is the buying price. Spread is calculated in pips and represents the broker’s commission. It is charged automatically when a position is opened. As a forex broker, part of the profit which swiftedgeoption makes is based on the spreads from traders’ transactions.</p>
+                        <div class="accordion__item-body text"><p>Spread is the difference between the selling price and the buying price of a currency pair. In Forex trading platforms, each pair would have two prices: Bid is the selling price and Ask is the buying price. Spread is calculated in pips and represents the broker’s commission. It is charged automatically when a position is opened. As a forex broker, part of the profit which crestlineedge makes is based on the spreads from traders’ transactions.</p>
 </div>
                     </div>
                 </div>
@@ -658,7 +658,7 @@ style="background-image: url(images/banner-bg-personal-trader-min.jpg);"
                         <div class="faq__list-header-icon"></div>
                     </div>
                     <div class="accordion__item-body-wrapper faq__list-body">
-                        <div class="accordion__item-body text"><p dir="ltr">At swiftedgeoption, we are committed to ensuring our clients are equipped with everything they need for success by providing them with the best forex trading tools available. Visit our education section to learn what circumstances move currency prices, use our trader’s toolkit to analyse the forex market, and execute your trades on our state-of-the-art trading platforms with the most competitive trading conditions.</p>
+                        <div class="accordion__item-body text"><p dir="ltr">At crestlineedge, we are committed to ensuring our clients are equipped with everything they need for success by providing them with the best forex trading tools available. Visit our education section to learn what circumstances move currency prices, use our trader’s toolkit to analyse the forex market, and execute your trades on our state-of-the-art trading platforms with the most competitive trading conditions.</p>
 </div>
                     </div>
                 </div>

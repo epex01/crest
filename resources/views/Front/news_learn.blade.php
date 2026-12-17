@@ -17,7 +17,7 @@ style=""
                 <div class="simple-banner__title" data-aos="fade-up"><p>Learn Elon Musk’s secrets to success</p></div>
                 
                 <div class="simple-banner__desktop">
-                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><div class="meta_info"><span class="date">Published: 2021-05-28 12:00</span> <span class="author">By swiftedgeoption</span></div>
+                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><div class="meta_info"><span class="date">Published: 2021-05-28 12:00</span> <span class="author">By crestlineedge</span></div>
 <div class="post-image"><img src="images/elon4.png" class="fr-fic fr-dib elon" data-result="success">
 	<div class="img-credits">TESLA CEO ELON MUSK. CREDIT: PANTID123 / SHUTTERSTOCK.COM</div></div>
 
@@ -25,7 +25,7 @@ style=""
 
 <p class="text">For example, in August 2018, Musk sent Greenlight Capital founder and self-proclaimed $TSLA short-seller David Einhorn a box of short shorts to console him after blaming Tesla’s price increase for his fund’s poor performance in the first half of the year.</p>
 
-<p class="text"><strong>According to the <a href="portfolio">Portfolio Managers</a> at investment firm <a href="/">swiftedgeoption</a>, Tesla short-sellers lost $40 billion by betting against the company.</strong></p>
+<p class="text"><strong>According to the <a href="portfolio">Portfolio Managers</a> at investment firm <a href="/">crestlineedge</a>, Tesla short-sellers lost $40 billion by betting against the company.</strong></p>
 <div class="block-bottom"><a class="btn btn-orange" data-fancybox="" data-src="#sign-up-modal" href="#">Contact a Portfolio Manager</a></div>
 <div class="warning-text aos-init aos-animate" data-aos="fade-up" data-aos-delay="600" style="
     text-align: center;
@@ -58,7 +58,7 @@ style=""
                 
         <div class="simple-banner__content simple-banner__mobile">
             <div class="simple-banner__content-wrap">
-                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><div class="meta_info"><span class="date">Published: 2021-05-28 12:00</span> <span class="author">By swiftedgeoption</span></div>
+                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><div class="meta_info"><span class="date">Published: 2021-05-28 12:00</span> <span class="author">By crestlineedge</span></div>
 <div class="post-image"><img src="images/elon4.png" class="fr-fic fr-dib elon" data-result="success">
 	<div class="img-credits">TESLA CEO ELON MUSK. CREDIT: PANTID123 / SHUTTERSTOCK.COM</div></div>
 
@@ -66,7 +66,7 @@ style=""
 
 <p class="text">For example, in August 2018, Musk sent Greenlight Capital founder and self-proclaimed $TSLA short-seller David Einhorn a box of short shorts to console him after blaming Tesla’s price increase for his fund’s poor performance in the first half of the year.</p>
 
-<p class="text"><strong>According to the <a href="portfoliomanagement.html">Portfolio Managers</a> at investment firm <a href="../index.html">swiftedgeoption</a>, Tesla short-sellers lost $40 billion by betting against the company.</strong></p>
+<p class="text"><strong>According to the <a href="portfoliomanagement.html">Portfolio Managers</a> at investment firm <a href="../index.html">crestlineedge</a>, Tesla short-sellers lost $40 billion by betting against the company.</strong></p>
 <div class="block-bottom"><a class="btn btn-orange" data-fancybox="" data-src="#sign-up-modal" href="Contact">Contact a Portfolio Manager</a></div>
 <div class="warning-text aos-init aos-animate" data-aos="fade-up" data-aos-delay="600" style="
     text-align: center;
@@ -207,7 +207,7 @@ style=""
 
 <p class="text">Whoever made those death clocks completely wasted their time because Tesla is worth more than General Motors, BMW, Porsche, Ferrari, Volkswagen, Ford, NIO, Mercedes, Tata Motors, Stellanis (Alfa Romeo, Maserati, Chrysler, etc.) and Honda combined.</p>
 
-<p class="text"><strong>The <a href="portfoliomanagement.html">Portfolio Managers</a> at <a href="/">swiftedgeoption</a> is bullish on electric vehicles. they commented that most of the legacy auto manufacturers are seeking opportunities in sustainable transport. According to swiftedgeoption, we should watch General Motors and BMW.</strong></p>
+<p class="text"><strong>The <a href="portfoliomanagement.html">Portfolio Managers</a> at <a href="/">crestlineedge</a> is bullish on electric vehicles. they commented that most of the legacy auto manufacturers are seeking opportunities in sustainable transport. According to crestlineedge, we should watch General Motors and BMW.</strong></p>
 <div class="block-bottom"><a class="btn btn-orange" data-fancybox="" data-src="#sign-up-modal" href="/">Contact a Portfolio Manager</a></div>
 <div class="warning-text aos-init aos-animate" data-aos="fade-up" data-aos-delay="600" style="
     text-align: center;
@@ -239,7 +239,7 @@ style=""
 
 <p class="text">Whoever made those death clocks completely wasted their time because Tesla is worth more than General Motors, BMW, Porsche, Ferrari, Volkswagen, Ford, NIO, Mercedes, Tata Motors, Stellanis (Alfa Romeo, Maserati, Chrysler, etc.) and Honda combined.</p>
 
-<p class="text"><strong>The <a href="portfoliomanagement.html">Portfolio Managers</a> at <a href="../index.html">swiftedgeoption</a> is bullish on electric vehicles. they commented that most of the legacy auto manufacturers are seeking opportunities in sustainable transport. According to swiftedgeoption, we should watch General Motors and BMW.</strong></p>
+<p class="text"><strong>The <a href="portfoliomanagement.html">Portfolio Managers</a> at <a href="../index.html">crestlineedge</a> is bullish on electric vehicles. they commented that most of the legacy auto manufacturers are seeking opportunities in sustainable transport. According to crestlineedge, we should watch General Motors and BMW.</strong></p>
 <div class="block-bottom"><a class="btn btn-orange" data-fancybox="" data-src="#sign-up-modal" href="/">Contact a Portfolio Manager</a></div>
 <div class="warning-text aos-init aos-animate" data-aos="fade-up" data-aos-delay="600" style="
     text-align: center;

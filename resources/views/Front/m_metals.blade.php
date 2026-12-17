@@ -12,14 +12,14 @@ style=""
                 <div class="simple-banner__content">
             <div class="simple-banner__content-wrap">
                 <div class="simple-banner__title" data-aos="fade-up"><h1>Speculate on Precious Metals
-	<br>with swiftedgeoption</h1></div>
+	<br>with crestlineedge</h1></div>
                                 <div class="simple-banner__subtitle" data-aos="fade-up" data-aos-delay="200"><p>Trade CFDs online for a convenient way to speculate on the price of precious metals. like gold, silver and more.</p></div>
                 
                 <div class="simple-banner__desktop">
-                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p>with swiftedgeoption, you can trade CFDs of the <strong>most popular precious
+                    <div class="simple-banner__text text" data-aos="fade-up" data-aos-delay="400"><p>with crestlineedge, you can trade CFDs of the <strong>most popular precious
 metals</strong> via a convenient online trading platform.</p>
 
-<p><strong>Start Trading Precious Metals with swiftedgeoption</strong></p></div>
+<p><strong>Start Trading Precious Metals with crestlineedge</strong></p></div>
 
                     
                     
@@ -53,10 +53,10 @@ metals</strong> via a convenient online trading platform.</p>
                 
         <div class="simple-banner__content simple-banner__mobile">
             <div class="simple-banner__content-wrap">
-                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p>with swiftedgeoption, you can trade CFDs of the <strong>most popular precious
+                <div class="simple-banner__text" data-aos="fade-up" data-aos-delay="400"><p>with crestlineedge, you can trade CFDs of the <strong>most popular precious
 metals</strong> via a convenient online trading platform.</p>
 
-<p><strong>Start Trading Precious Metals with swiftedgeoption</strong></p></div>
+<p><strong>Start Trading Precious Metals with crestlineedge</strong></p></div>
 
                             <!---->
                                 <div class="simple-banner__combined-links">
@@ -126,7 +126,7 @@ metals</strong> via a convenient online trading platform.</p>
                                                 <div class="offer__enumeration-item">
                             <div class="offer__enumeration-icon"></div>
                             <div class="offer__enumeration-title">Trade precious metals at any time of the day</div>
-                            <div class="offer__enumeration-text">swiftedgeoption is an international broker providing online trading services across all time zones Monday thru Friday. Never worry about when you can open and close your trades.</div>
+                            <div class="offer__enumeration-text">crestlineedge is an international broker providing online trading services across all time zones Monday thru Friday. Never worry about when you can open and close your trades.</div>
                         </div>
                                                 <div class="offer__enumeration-item">
                             <div class="offer__enumeration-icon"></div>
@@ -176,21 +176,21 @@ metals</strong> via a convenient online trading platform.</p>
                                         <li class="simple-block__list-item style3" data-aos="fade-left" data-aos-delay="600">
                         <div class="simple-block__list-caption"><p><span style="color: rgb(110, 35, 10);">A variety of precious metals</span></p>
 </div>
-                                                <div class="simple-block__list-text"><p>You can trade four different precious metals CFDs with swiftedgeoption; gold, silver, platinum and palladium, all quoted against the US dollar.</p>
+                                                <div class="simple-block__list-text"><p>You can trade four different precious metals CFDs with crestlineedge; gold, silver, platinum and palladium, all quoted against the US dollar.</p>
 </div>
                         
                                             </li>
                                         <li class="simple-block__list-item style3" data-aos="fade-left" data-aos-delay="750">
                         <div class="simple-block__list-caption"><p><span style="color: rgb(110, 35, 10);">Low spreads</span></p>
 </div>
-                                                <div class="simple-block__list-text"><p>Take advantage of low spreads and low commissions when you trade precious metals with swiftedgeoption.</p>
+                                                <div class="simple-block__list-text"><p>Take advantage of low spreads and low commissions when you trade precious metals with crestlineedge.</p>
 </div>
                         
                                             </li>
                                         <li class="simple-block__list-item style3" data-aos="fade-left" data-aos-delay="900">
                         <div class="simple-block__list-caption"><p><span style="color: rgb(110, 35, 10);">The best support and guidance</span></p>
 </div>
-                                                <div class="simple-block__list-text"><p>Every swiftedgeoption customer receives the same premium support from our specialists. Some accounts qualify for relationship managers and mentorship.</p>
+                                                <div class="simple-block__list-text"><p>Every crestlineedge customer receives the same premium support from our specialists. Some accounts qualify for relationship managers and mentorship.</p>
 </div>
                         
                                             </li>
@@ -211,7 +211,7 @@ metals</strong> via a convenient online trading platform.</p>
 
     <div class="container">
                 <div class="tariffs__title title title_center" data-aos="fade-up"><p>Trading <span style="font-weight:800;color:#aa8a5c;">Accounts</span></p></div>
-                                <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>Choose the right trading account to match your investment goals. Whether you’re a day-trader looking to profit from short term price movements or a position trader, looking to benefit from the long-term appreciation or depreciation of precious metals, then swiftedgeoption probably has a suitable account for you.</p>
+                                <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>Choose the right trading account to match your investment goals. Whether you’re a day-trader looking to profit from short term price movements or a position trader, looking to benefit from the long-term appreciation or depreciation of precious metals, then crestlineedge probably has a suitable account for you.</p>
 
 <p><strong>Here are the four most popular trading accounts for precious metals traders.</strong></p></div>
         
@@ -219,7 +219,7 @@ metals</strong> via a convenient online trading platform.</p>
         
                 <div class="tariffs__list">
                                     <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#B14421;">BRONZE</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#B14421;">BRONZE</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariff__bronze.jpg)"></div>
@@ -244,7 +244,7 @@ metals</strong> via a convenient online trading platform.</p>
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#D8B177;">GOLD</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#D8B177;">GOLD</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/gold.jpg)"></div>
@@ -269,7 +269,7 @@ metals</strong> via a convenient online trading platform.</p>
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong style="color:#aaabad;">PREMIUM</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong style="color:#aaabad;">PREMIUM</strong></p>
 </div>
                 <div class="tariffs__item-content style2">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariffs-premium-2.png)"></div>
@@ -294,7 +294,7 @@ metals</strong> via a convenient online trading platform.</p>
             
             
                         <div class="tariffs__item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__item-title"><p>swiftedgeoption <strong>SILVER</strong></p>
+                <div class="tariffs__item-title"><p>crestlineedge <strong>SILVER</strong></p>
 </div>
                 <div class="tariffs__item-content style1">
                     <div class="tariffs__item-bg" style="background-image: url(images/tariff__silver.jpg)"></div>
@@ -331,13 +331,13 @@ metals</strong> via a convenient online trading platform.</p>
 
 <p>If you can’t find the right trading account, don’t worry. We’ve got more options waiting for you.</p>
 
-<p><span style="color:#aa8a5c;"><strong>View all swiftedgeoption trading accounts</strong></span></p></div>
+<p><span style="color:#aa8a5c;"><strong>View all crestlineedge trading accounts</strong></span></p></div>
     </div>
 </div>        
             <div id="how-open-trading-account" class="numeral-links style2" style="background-image: url(images/open-account-min.jpg)">
     <div class="container">
                 <div class="numeral-links__title title title_center"  data-aos="fade-up"><p><span style="font-weight:800;color:#aa8a5c;">How To Open</span> A Trading Account?</p></div>
-                        <div class="numeral-links__text"  data-aos="fade-up"><p>Open your swiftedgeoption trading account in <strong>four simple steps.</strong></p></div>
+                        <div class="numeral-links__text"  data-aos="fade-up"><p>Open your crestlineedge trading account in <strong>four simple steps.</strong></p></div>
         
                 <div class="numeral-links__link" data-aos="fade-up" data-aos-delay="200">
             <a href="register"  class="btn btn-orange btn-little">Open a Trading Account</a>
@@ -372,7 +372,7 @@ metals</strong> via a convenient online trading platform.</p>
                     <div class="numeral-links__item-number">03</div>
                     <div class="numeral-links__item-content">
                         <div class="numeral-links__item-title">Choose</div>
-                        <div class="numeral-links__item-subtitle">Once your swiftedgeoption trading account is verified, it’s time to choose your trading platform and your preferred trading account. </div>
+                        <div class="numeral-links__item-subtitle">Once your crestlineedge trading account is verified, it’s time to choose your trading platform and your preferred trading account. </div>
                     </div>
                 </a>
             </li>
@@ -412,8 +412,8 @@ metals</strong> via a convenient online trading platform.</p>
 
     <div class="container">
                 <div class="tariffs__title title title_center" data-aos="fade-up"><p>Trade <span style="font-weight:800;color:#cbac63;">Precious Metals Online</span></p></div>
-                        <div class="tariffs__subtitle" data-aos="fade-up" data-aos-delay="100"><p>swiftedgeoption offers two premium online trading platforms to analyse and trade precious metals. Detailed charts can show years of historical price information for all available precious metals trading pairs.</p></div>
-                        <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>We offer MetaTrader 4, the world’s most popular and advanced trading platform with endless capabilities, and our very own swiftedgeoption trading platform, which is ideal for beginners looking for a modern trading interface.</p></div>
+                        <div class="tariffs__subtitle" data-aos="fade-up" data-aos-delay="100"><p>crestlineedge offers two premium online trading platforms to analyse and trade precious metals. Detailed charts can show years of historical price information for all available precious metals trading pairs.</p></div>
+                        <div class="tariffs__text" data-aos="fade-up" data-aos-delay="100"><p>We offer MetaTrader 4, the world’s most popular and advanced trading platform with endless capabilities, and our very own crestlineedge trading platform, which is ideal for beginners looking for a modern trading interface.</p></div>
         
         
         
@@ -450,7 +450,7 @@ metals</strong> via a convenient online trading platform.</p>
             </div>
 
                                     <div class="tariffs__equal-list-item" data-aos="fade-up" data-aos-delay="100">
-                <div class="tariffs__equal-list-title"><p>swiftedgeoption Trader</p>
+                <div class="tariffs__equal-list-title"><p>crestlineedge Trader</p>
 </div>
                 <div class="tariffs__equal-list-content style2">
                     <ul>
