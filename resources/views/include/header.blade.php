@@ -174,7 +174,7 @@ window.smartsupp||(function(d) {
     </div>
 
     <a href="/" class="header__logo header__logo_light">
-        <img class="header__logo-desktop" src="images/logo.png" alt="crestlineedges">
+        <img class="header__logo-desktop" src="images/logo.png" alt="crestlineedges" style="height: 36px; width: auto; object-fit: contain;">
         <img class="header__logo-mobile" src="images/logo-small.png" alt="crestlineedges">
     </a>
     <a href="https://crest.wasmer.app" class="header__logo header__logo_dark">
